@@ -1,299 +1,223 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#102B32">
-<meta name="description" content="سياسة الخصوصية لمنصة مدار MADAR.">
-<title>سياسة الخصوصية | مدار MADAR</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-<style>
-:root{
-  --green:#102B32;
-  --turquoise:#65D6C1;
-  --cream:#F5F3EC;
-  --coral:#E9A477;
-  --text:#20383A;
-  --muted:#718080;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{
-  font-family:'Cairo',sans-serif;
-  background:var(--cream);
-  color:var(--text);
-  line-height:2;
-}
-header{
-  background:var(--green);
-  color:white;
-  padding:16px 7%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:15px;
-}
-.logo{
-  color:var(--turquoise);
-  font-size:26px;
-  font-weight:900;
-  text-decoration:none;
-}
-.logo small{
-  display:block;
-  color:white;
-  font-size:11px;
-  letter-spacing:4px;
-  text-align:center;
-}
-nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
-nav a:hover{color:var(--turquoise)}
-.hero{
-  background:linear-gradient(135deg,#102B32,#19434A);
-  color:white;
-  text-align:center;
-  padding:55px 20px;
-}
-.hero .icon{font-size:38px;color:var(--turquoise)}
-.hero h1{font-size:32px;margin:8px 0}
-.hero p{color:#D8E8E3;font-size:14px}
-.container{
-  max-width:900px;
-  margin:40px auto;
-  padding:0 18px;
-}
-.content{
-  background:white;
-  border-radius:20px;
-  padding:35px;
-  box-shadow:0 8px 30px #102B3210;
-}
-.intro{
-  background:#EAF5EF;
-  border-right:4px solid var(--turquoise);
-  border-radius:12px;
-  padding:17px;
-  margin-bottom:25px;
-  font-size:14px;
-}
-section{margin-bottom:25px}
-section h2{
-  color:var(--green);
-  font-size:19px;
-  margin-bottom:8px;
-}
-section p,section li{
-  color:#566966;
-  font-size:14px;
-}
-ul{padding-right:25px}
-.updated{
-  border-top:1px solid #E5EAE5;
-  padding-top:18px;
-  margin-top:25px;
-  color:var(--muted);
-  font-size:12px;
-}
-.back{
-  display:inline-block;
-  margin-top:22px;
-  background:var(--green);
-  color:white;
-  padding:10px 24px;
-  border-radius:10px;
-  text-decoration:none;
-  font-weight:800;
-}
-footer{
-  background:#0B2025;
-  color:#D4E2DD;
-  text-align:center;
-  padding:25px 15px;
-  font-size:13px;
-}
-footer a{color:var(--turquoise);text-decoration:none}
-.theme-btn{
-  background:transparent;
-  color:var(--turquoise);
-  border:1px solid var(--turquoise);
-  border-radius:9px;
-  padding:7px 12px;
-  font-family:inherit;
-  cursor:pointer;
-}
-body.dark-mode{background:#101C20;color:#F1F5F1}
-body.dark-mode .content{background:#1A2B30}
-body.dark-mode section h2{color:var(--turquoise)}
-body.dark-mode section p,body.dark-mode section li{color:#CBD8D3}
-body.dark-mode .intro{background:#243B3D;color:#D5E5DF}
-@media(max-width:600px){
-  header{justify-content:center;text-align:center}
-  nav{justify-content:center;gap:13px}
-  .hero h1{font-size:26px}
-  .content{padding:22px 17px}
-}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية | مَدار</title>
+<meta name="description" content="سياسة خصوصية مَدار: ما نجمعه، وكيف نستخدمه، والخدمات الخارجية، والتخزين المحلي، وحقوق المحتوى.">
+<link rel="canonical" href="https://gwgdggeh-hue.github.io/almaestro-website/privacy.html">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1d21" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مَدار | MADAR">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="سياسة الخصوصية | مَدار">
+<meta property="og:description" content="سياسة خصوصية مَدار: ما نجمعه، وكيف نستخدمه، والخدمات الخارجية، والتخزين المحلي، وحقوق المحتوى.">
+<meta property="og:url" content="https://gwgdggeh-hue.github.io/almaestro-website/privacy.html">
+<meta property="og:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="مَدار — متجر التطبيقات والمكتبة التعليمية">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="سياسة الخصوصية | مَدار">
+<meta name="twitter:description" content="سياسة خصوصية مَدار: ما نجمعه، وكيف نستخدمه، والخدمات الخارجية، والتخزين المحلي، وحقوق المحتوى.">
+<meta name="twitter:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>
+  /* Apply the saved theme before the first paint so dark mode never flashes. */
+  (function () {
+    var stored = null;
+    try { stored = localStorage.getItem("madar-theme"); } catch (e) {}
+    var dark = stored ? stored === "dark" : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    if (dark) document.documentElement.classList.add("dark-mode");
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="assets/style.css">
 </head>
-
 <body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 
-<header>
-  <a href="index.html" class="logo">
-    مَدار
-    <small>MADAR</small>
-  </a>
-
-  <nav>
-    <a href="index.html">الرئيسية</a>
-    <a href="store.html">التطبيقات</a>
-    <a href="library.html">المكتبة</a>
-    <a href="contact.html">تواصل معنا</a>
-  </nav>
-
-  <button class="theme-btn" onclick="toggleTheme()">◐ الوضع الليلي</button>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html" aria-label="مَدار — الصفحة الرئيسية">
+      <span class="brand__mark"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
+      <span class="brand__text">
+        <span class="brand__name">مَدار</span>
+        <span class="brand__latin">MADAR</span>
+      </span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="store.html">المتجر</a></li>
+        <li><a href="library.html">المكتبة</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="تفعيل الوضع الليلي" title="الوضع الليلي">
+        <i class="fa-solid fa-moon" data-theme-icon aria-hidden="true"></i>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="فتح القائمة">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
 </header>
-
-<div class="hero">
-  <div class="icon">🔒</div>
-  <h1>سياسة الخصوصية</h1>
-  <p>خصوصيتك وأمان معلوماتك أمر مهم بالنسبة لنا</p>
-</div>
-
-<main class="container">
-<div class="content">
-
-  <div class="intro">
-    توضح هذه الصفحة المبادئ العامة للتعامل مع المعلومات
-    عند استخدام موقع مدار. يجب مراجعة هذه السياسة وتحديثها
-    بما يتوافق مع الخدمات الفعلية قبل اعتمادها نهائيًا.
+<main id="main">
+  <div class="page-head">
+    <div class="container">
+      <nav aria-label="مسار التنقل">
+        <ol class="breadcrumb">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li aria-current="page">سياسة الخصوصية</li>
+        </ol>
+      </nav>
+      <h1>سياسة الخصوصية</h1>
+      <p>ما نجمعه، ولماذا، ومن يملكه. مكتوبة لتُقرأ، لا لتُتجاوز.</p>
+    </div>
   </div>
 
-  <section>
-    <h2>1. المعلومات التي قد يتم جمعها</h2>
-    <p>
-      قد يتم جمع المعلومات التي يقدمها الزائر طواعية عند استخدام
-      نماذج الموقع، مثل اسم التطبيق أو البرنامج، واسم المطور،
-      والوصف، وروابط المحتوى، وبيانات التواصل المطلوبة لمعالجة الطلب.
-    </p>
+  <section class="section--tight">
+    <div class="container container--narrow">
+      <div class="toc">
+        <h2>المحتويات</h2>
+        <ol>
+          <li><a href="#who">من نحن</a></li>
+          <li><a href="#collect">ما نجمعه</a></li>
+          <li><a href="#use">كيف نستخدمه</a></li>
+          <li><a href="#third">خدمات خارجية</a></li>
+          <li><a href="#storage">ملفات التخزين المحلي</a></li>
+          <li><a href="#rights">حقوق المحتوى والإزالة</a></li>
+          <li><a href="#children">الأطفال والزوار الصغار</a></li>
+          <li><a href="#changes">التغييرات على هذه السياسة</a></li>
+          <li><a href="#contact">التواصل</a></li>
+        </ol>
+      </div>
+
+      <div class="prose mt-8">
+        <h2 id="who">1. من نحن</h2>
+        <p>
+          مَدار موقع لعرض التطبيقات والبرامج والمحتوى التعليمي بعد مراجعته.
+          الموقع ثابت (static) ويُستضاف على GitHub Pages، ولا يملك قاعدة بيانات
+          للمستخدمين ولا حسابات ولا تسجيل دخول.
+        </p>
+
+        <h2 id="collect">2. ما نجمعه</h2>
+        <p>
+          لا نجمع بيانات شخصية عند تصفح الموقع. البيانات الوحيدة التي تصلنا هي
+          ما ترسله أنت بنفسك عبر نموذج التقديم أو البريد الإلكتروني، مثل:
+        </p>
+        <ul>
+          <li>اسم التطبيق أو المحتوى ووصفه.</li>
+          <li>اسم المطور أو المؤلف ووسيلة تواصل معه.</li>
+          <li>روابط التحميل أو الملفات المرفقة.</li>
+          <li>أي تفاصيل تختار كتابتها في رسالة.</li>
+        </ul>
+
+        <h2 id="use">3. كيف نستخدمه</h2>
+        <ul>
+          <li>مراجعة الطلبات والتحقق من حق النشر.</li>
+          <li>الرد على الاستفسارات والإبلاغات.</li>
+          <li>إضافة المحتوى المعتمد إلى المتجر أو المكتبة.</li>
+        </ul>
+        <p>لا نبيع البيانات ولا نشاركها لأغراض تسويقية.</p>
+
+        <h2 id="third">4. خدمات خارجية</h2>
+        <p>
+          نستخدم <strong>Google Forms</strong> لاستقبال الطلبات، وتخضع البيانات
+          المرسلة عبره لسياسة خصوصية Google. ونستخدم شبكة عرض خطوط
+          (<strong>Google Fonts</strong>) ومكتبة أيقونات (<strong>Font Awesome</strong> عبر cdnjs)،
+          وقد تُسجّل هذه الخدمات عنوان IP الخاص بك عند تحميلها.
+          لا توجد حاليًا أدوات تحليل زيارات ولا إعلانات.
+        </p>
+
+        <h2 id="storage">5. ملفات التخزين المحلي</h2>
+        <p>
+          يحفظ الموقع تفضيلك للوضع الليلي أو الفاتح في
+          <strong>localStorage</strong> داخل متصفحك فقط، بمفتاح <code>madar-theme</code>.
+          هذه القيمة لا تُرسل إلى أي خادم، ويمكنك حذفها بمسح بيانات الموقع من متصفحك.
+          لا نستخدم ملفات تعريف ارتباط (cookies) خاصة بنا.
+        </p>
+
+        <h2 id="rights">6. حقوق المحتوى والإزالة</h2>
+        <p>
+          يجب أن يكون مقدم أي تطبيق أو كتاب مالكًا للمحتوى أو حاصلًا على إذن بنشره.
+          يحق لإدارة مَدار رفض أي طلب أو إزالة أي محتوى ينتهك حقوق الآخرين.
+          إذا كنت صاحب حق وتعتقد أن محتوى في الموقع ينتهك حقوقك، راسلنا مع إثبات
+          الملكية وسنتعامل مع الطلب بأسرع وقت.
+        </p>
+
+        <h2 id="children">7. الأطفال والزوار الصغار</h2>
+        <p>
+          الموقع موجّه لجمهور عام، ولا يطلب بيانات شخصية من الزوار.
+          على من هم دون سن الرشد عدم إرسال معلومات شخصية أو ملفات دون موافقة
+          أحد الوالدين.
+        </p>
+
+        <h2 id="changes">8. التغييرات على هذه السياسة</h2>
+        <p>
+          قد تتغير هذه السياسة عند إضافة خدمة جديدة. تظهر النسخة الحالية دائمًا
+          على هذه الصفحة، مع تاريخ آخر تحديث أدناه.
+        </p>
+
+        <h2 id="contact">9. التواصل</h2>
+        <p>
+          لأي سؤال يتعلق بالخصوصية أو لطلب إزالة محتوى، استخدم
+          <a href="mailto:gwgdggeh@gmail.com">gwgdggeh@gmail.com</a> أو <a href="contact.html">صفحة التواصل</a>.
+        </p>
+
+        <p class="badge badge--start">آخر تحديث: 20 ديسمبر 2026</p>
+      </div>
+    </div>
   </section>
-
-  <section>
-    <h2>2. كيفية استخدام المعلومات</h2>
-    <p>قد تُستخدم المعلومات المقدمة للأغراض التالية:</p>
-    <ul>
-      <li>مراجعة طلبات إضافة التطبيقات والبرامج.</li>
-      <li>التواصل بشأن الطلبات والاستفسارات.</li>
-      <li>تحسين تجربة استخدام الموقع وخدماته.</li>
-      <li>التحقق من ملاءمة المحتوى قبل نشره.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>3. الروابط والخدمات الخارجية</h2>
-    <p>
-      قد يحتوي الموقع على روابط لخدمات ومواقع خارجية،
-      مثل Google Forms وGoogle Sheets وروابط تحميل التطبيقات.
-      تخضع هذه الخدمات لسياسات الخصوصية الخاصة بمقدميها،
-      ولا يتحكم موقع مدار في ممارساتها.
-    </p>
-  </section>
-
-  <section>
-    <h2>4. ملفات تعريف الارتباط</h2>
-    <p>
-      قد تستخدم بعض الخدمات الخارجية ملفات تعريف الارتباط
-      أو تقنيات مشابهة. ويعتمد ذلك على الخدمات التي يتم
-      تشغيلها فعليًا داخل الموقع.
-    </p>
-  </section>
-
-  <section>
-    <h2>5. الإعلانات</h2>
-    <p>
-      إذا تم تفعيل خدمات إعلانية مستقبلًا، فقد تستخدم الجهات
-      المقدمة للإعلانات تقنيات لجمع بعض المعلومات وفقًا
-      لسياساتها وإعدادات المستخدم. سيتم تحديث هذه السياسة
-      عند تفعيل أي خدمة إعلانية.
-    </p>
-  </section>
-
-  <section>
-    <h2>6. حماية المعلومات</h2>
-    <p>
-      نسعى إلى التعامل بحرص مع المعلومات المقدمة عبر الموقع،
-      لكن لا يمكن ضمان أمان نقل البيانات أو تخزينها بشكل مطلق.
-      يُرجى عدم إرسال كلمات المرور أو بيانات الدفع أو المعلومات السرية.
-    </p>
-  </section>
-
-  <section>
-    <h2>7. حقوق الملكية والمحتوى</h2>
-    <p>
-      يجب أن يكون مقدم أي تطبيق أو كتاب أو مذكرة مالكًا للمحتوى
-      أو حاصلًا على إذن يسمح له بنشره. ويحق لإدارة مدار مراجعة
-      الطلبات ورفض المحتوى المخالف أو غير المناسب.
-    </p>
-  </section>
-
-  <section>
-    <h2>8. خصوصية الأطفال والزوار</h2>
-    <p>
-      يجب استخدام الموقع بطريقة آمنة ومناسبة للعمر.
-      لا ينبغي تقديم معلومات شخصية حساسة من خلال النماذج
-      أو الروابط العامة.
-    </p>
-  </section>
-
-  <section>
-    <h2>9. التعديلات على السياسة</h2>
-    <p>
-      قد يتم تحديث سياسة الخصوصية عند إضافة خدمات أو ميزات جديدة.
-      سيتم نشر النسخة المعدلة على هذه الصفحة.
-    </p>
-  </section>
-
-  <section>
-    <h2>10. التواصل والاستفسارات</h2>
-    <p>
-      للاستفسارات المتعلقة بالخصوصية، يمكنك زيارة
-      <a href="contact.html" style="color:#167D70;font-weight:800">
-        صفحة التواصل
-      </a>
-      .
-    </p>
-  </section>
-
-  <div class="updated">
-    تاريخ إعداد هذه النسخة: 27 نوفمبر 2026
-  </div>
-
-  <a href="index.html" class="back">العودة للرئيسية</a>
-
-</div>
 </main>
 
-<footer>
-  <h2 style="color:#65D6C1">مَدار | MADAR</h2>
-  <p>المعرفة والتكنولوجيا في مكان واحد</p>
-  <p>تطوير وإشراف: محمود كليب</p>
-  <p>
-    <a href="index.html">الرئيسية</a> |
-    <a href="store.html">التطبيقات</a> |
-    <a href="library.html">المكتبة</a> |
-    <a href="contact.html">تواصل معنا</a>
-  </p>
-  <p>جميع الحقوق محفوظة © MADAR 2026</p>
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <span class="brand__name">مَدار</span>
+        <p>متجر عربي للتطبيقات والبرامج المراجَعة، ومكتبة للمحتوى التعليمي.</p>
+      </div>
+      <div class="site-footer__cols">
+        <div>
+          <h3>المنصة</h3>
+          <ul>
+            <li><a href="store.html">المتجر</a></li>
+            <li><a href="library.html">المكتبة</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>المساهمة</h3>
+          <ul>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSflaHJIGbEhtZip6PhW0ZidCC1ifAKGcmTOhY6Q13h7xww1Qg/viewform?usp=sharing&ouid=100827571577331139700" target="_blank" rel="noopener noreferrer">تقديم تطبيق</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>قانوني</h3>
+          <ul>
+            <li><a href="privacy.html">سياسة الخصوصية</a></li>
+            <li><a href="contact.html">الإبلاغ عن محتوى</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© <span data-year>2026</span> مَدار. جميع الحقوق محفوظة.</p>
+      <p>تطوير وإشراف: محمود كليب</p>
+    </div>
+  </div>
 </footer>
 
-<script>
-function toggleTheme(){
-  document.body.classList.toggle('dark-mode');
-}
-</script>
-
+<script src="assets/apps.js"></script>
+<script src="assets/library.js"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>

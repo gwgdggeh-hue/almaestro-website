@@ -1,0 +1,429 @@
+/* ==========================================================================
+   MADAR — shared behaviour
+   Theme persistence, mobile nav, catalog rendering and filtering.
+   No dependencies, no build step. Every page loads this file last.
+   ========================================================================== */
+(function () {
+  "use strict";
+
+  var THEME_KEY = "madar-theme";
+  var CATEGORIES = [
+    { slug: "education", name: "تعليم", icon: "fa-graduation-cap" },
+    { slug: "productivity", name: "إنتاجية", icon: "fa-list-check" },
+    { slug: "tools", name: "أدوات", icon: "fa-screwdriver-wrench" },
+    { slug: "design", name: "تصميم", icon: "fa-palette" },
+    { slug: "development", name: "برمجة", icon: "fa-code" },
+    { slug: "media", name: "صوت وفيديو", icon: "fa-play" }
+  ];
+  var PLATFORMS = {
+    android: { name: "أندرويد", icon: "fa-brands fa-android", badge: "badge--android" },
+    windows: { name: "ويندوز", icon: "fa-brands fa-windows", badge: "badge--windows" }
+  };
+
+  /* ---------- tiny DOM helpers ---------- */
+  function el(tag, attrs, children) {
+    var node = document.createElement(tag);
+    if (attrs) {
+      Object.keys(attrs).forEach(function (key) {
+        if (key === "class") node.className = attrs[key];
+        else if (key === "text") node.textContent = attrs[key];
+        else if (key === "html") node.innerHTML = attrs[key];
+        else node.setAttribute(key, attrs[key]);
+      });
+    }
+    (children || []).forEach(function (child) {
+      if (child) node.appendChild(typeof child === "string" ? document.createTextNode(child) : child);
+    });
+    return node;
+  }
+  function icon(className, extraClass) {
+    return el("i", { class: (extraClass ? extraClass + " " : "") + className, "aria-hidden": "true" });
+  }
+  function safeUrl(value) {
+    if (typeof value !== "string") return "";
+    var trimmed = value.trim();
+    return /^(https?:\/\/|\/|\.\/|assets\/)/i.test(trimmed) ? trimmed : "";
+  }
+  function categoryName(slug) {
+    for (var i = 0; i < CATEGORIES.length; i++) if (CATEGORIES[i].slug === slug) return CATEGORIES[i].name;
+    return slug || "";
+  }
+  function apps() {
+    var list = window.MADAR_APPS;
+    return Array.isArray(list) ? list.filter(function (a) { return a && a.id && a.name && !a.hidden; }) : [];
+  }
+
+  /* ---------- theme ---------- */
+  function syncTheme() {
+    var dark = document.documentElement.classList.contains("dark-mode");
+    document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", dark ? "true" : "false");
+      btn.setAttribute("aria-label", dark ? "تفعيل الوضع الفاتح" : "تفعيل الوضع الليلي");
+      btn.setAttribute("title", dark ? "الوضع الفاتح" : "الوضع الليلي");
+      var glyph = btn.querySelector("[data-theme-icon]");
+      if (glyph) glyph.className = dark ? "fa-solid fa-sun" : "fa-solid fa-moon";
+    });
+  }
+  function initTheme() {
+    syncTheme();
+    document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var next = document.documentElement.classList.contains("dark-mode") ? "light" : "dark";
+        document.documentElement.classList.toggle("dark-mode", next === "dark");
+        try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+        syncTheme();
+      });
+    });
+    if (window.matchMedia) {
+      var mq = window.matchMedia("(prefers-color-scheme: dark)");
+      var onChange = function (event) {
+        var stored = null;
+        try { stored = localStorage.getItem(THEME_KEY); } catch (e) {}
+        if (!stored) {
+          document.documentElement.classList.toggle("dark-mode", event.matches);
+          syncTheme();
+        }
+      };
+      if (mq.addEventListener) mq.addEventListener("change", onChange);
+    }
+  }
+
+  /* ---------- mobile navigation ---------- */
+  function initNav() {
+    var toggle = document.querySelector("[data-nav-toggle]");
+    var nav = document.getElementById("site-nav");
+    if (!toggle || !nav) return;
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    nav.addEventListener("click", function (event) {
+      if (event.target.closest("a") && window.innerWidth <= 960) {
+        nav.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  /* ---------- app card ---------- */
+  function appCard(app) {
+    var platform = PLATFORMS[app.platform] || { name: app.platform || "", icon: "fa-solid fa-cube", badge: "" };
+    var iconBox = el("div", { class: "app-card__icon" });
+    var iconSrc = safeUrl(app.icon);
+    if (iconSrc) iconBox.appendChild(el("img", { src: iconSrc, alt: "", loading: "lazy" }));
+    else iconBox.appendChild(icon(platform.icon));
+
+    var title = el("h3", { class: "app-card__title" }, [
+      el("a", { href: "app.html?id=" + encodeURIComponent(app.id), text: app.name })
+    ]);
+    var head = el("div", { class: "app-card__head" }, [
+      iconBox,
+      el("div", {}, [title, el("p", { class: "app-card__dev", text: app.developer || "مطور مستقل" })])
+    ]);
+
+    var tags = el("div", { class: "app-card__tags" }, [
+      el("span", { class: "badge " + platform.badge }, [icon(platform.icon), platform.name]),
+      app.category ? el("span", { class: "badge", text: categoryName(app.category) }) : null
+    ]);
+
+    var metaParts = [app.version, app.size].filter(Boolean);
+    var meta = el("span", { class: "app-card__meta" }, []);
+    metaParts.forEach(function (value, index) {
+      if (index) meta.appendChild(document.createTextNode("·"));
+      meta.appendChild(el("span", { text: value, dir: "ltr" }));
+    });
+    var download = safeUrl(app.downloadUrl)
+      ? el("a", { class: "btn btn--accent btn--sm", href: safeUrl(app.downloadUrl), target: "_blank", rel: "noopener noreferrer" }, [icon("fa-solid fa-download"), "تحميل"])
+      : el("a", { class: "btn btn--ghost btn--sm", href: "app.html?id=" + encodeURIComponent(app.id) }, ["التفاصيل"]);
+
+    return el("article", { class: "app-card" }, [
+      head,
+      el("p", { class: "app-card__desc", text: app.summary || "" }),
+      tags,
+      el("div", { class: "app-card__foot" }, [meta, download])
+    ]);
+  }
+
+  /* ---------- catalog page ---------- */
+  function initCatalog() {
+    var grid = document.querySelector("[data-app-grid]");
+    if (!grid) return;
+
+    var all = apps();
+    var state = { q: "", platform: "all", category: "all", sort: "newest" };
+    var params = new URLSearchParams(window.location.search);
+    if (params.get("q")) state.q = params.get("q");
+    if (params.get("platform")) state.platform = params.get("platform");
+    if (params.get("category")) state.category = params.get("category");
+
+    var searchInput = document.querySelector('[data-filter="q"]');
+    var sortSelect = document.querySelector('[data-filter="sort"]');
+    var categoryChips = document.querySelector('[data-filter-group="category"]');
+    var platformChips = document.querySelector('[data-filter-group="platform"]');
+    var status = document.querySelector("[data-results-status]");
+    var emptyFiltered = document.querySelector("[data-empty-filtered]");
+    var emptyStore = document.querySelector("[data-empty-store]");
+
+    if (searchInput) searchInput.value = state.q;
+    if (sortSelect) sortSelect.value = state.sort;
+
+    if (categoryChips) {
+      categoryChips.appendChild(chipButton("all", "كل التصنيفات", "fa-solid fa-layer-group"));
+      CATEGORIES.forEach(function (cat) {
+        categoryChips.appendChild(chipButton(cat.slug, cat.name, "fa-solid " + cat.icon));
+      });
+    }
+    function chipButton(value, label, iconClass) {
+      var btn = el("button", { class: "chip", type: "button", "data-value": value }, [
+        iconClass ? icon(iconClass) : null, label
+      ]);
+      btn.addEventListener("click", function () {
+        var group = btn.closest("[data-filter-group]");
+        state[group.getAttribute("data-filter-group")] = value;
+        render();
+      });
+      return btn;
+    }
+
+    if (platformChips) {
+      platformChips.querySelectorAll(".chip").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.platform = btn.getAttribute("data-value");
+          render();
+        });
+      });
+    }
+    if (searchInput) {
+      searchInput.addEventListener("input", function () {
+        state.q = searchInput.value.trim();
+        render();
+      });
+    }
+    if (sortSelect) {
+      sortSelect.addEventListener("change", function () {
+        state.sort = sortSelect.value;
+        render();
+      });
+    }
+
+    function matches(app) {
+      if (state.platform !== "all" && app.platform !== state.platform) return false;
+      if (state.category !== "all" && app.category !== state.category) return false;
+      if (!state.q) return true;
+      var haystack = [app.name, app.developer, app.summary, app.description, categoryName(app.category)].join(" ").toLowerCase();
+      return state.q.toLowerCase().split(/\s+/).every(function (word) { return haystack.indexOf(word) !== -1; });
+    }
+
+    function render() {
+      var list = all.filter(matches);
+      list.sort(function (a, b) {
+        if (state.sort === "name") return String(a.name).localeCompare(String(b.name), "ar");
+        return String(b.updated || "").localeCompare(String(a.updated || ""));
+      });
+
+      document.querySelectorAll("[data-filter-group]").forEach(function (group) {
+        var key = group.getAttribute("data-filter-group");
+        group.querySelectorAll(".chip").forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.getAttribute("data-value") === state[key] ? "true" : "false");
+        });
+      });
+
+      grid.textContent = "";
+      list.forEach(function (app) { grid.appendChild(appCard(app)); });
+
+      var storeEmpty = all.length === 0;
+      if (emptyStore) emptyStore.hidden = !storeEmpty;
+      if (emptyFiltered) emptyFiltered.hidden = storeEmpty || list.length > 0;
+      grid.hidden = list.length === 0;
+
+      if (status) {
+        status.textContent = storeEmpty
+          ? "لا توجد تطبيقات منشورة بعد"
+          : (list.length ? list.length + " تطبيق مطابق" : "لا توجد نتائج مطابقة");
+      }
+
+      var next = new URLSearchParams();
+      if (state.q) next.set("q", state.q);
+      if (state.platform !== "all") next.set("platform", state.platform);
+      if (state.category !== "all") next.set("category", state.category);
+      var query = next.toString();
+      try {
+        window.history.replaceState(null, "", query ? "?" + query : window.location.pathname);
+      } catch (e) {}
+    }
+
+    var reset = document.querySelector("[data-reset-filters]");
+    if (reset) {
+      reset.addEventListener("click", function () {
+        state.q = ""; state.platform = "all"; state.category = "all";
+        if (searchInput) searchInput.value = "";
+        render();
+      });
+    }
+
+    render();
+  }
+
+  /* ---------- home page ---------- */
+  function initHome() {
+    var grid = document.querySelector("[data-home-grid]");
+    if (!grid) return;
+    var all = apps().slice().sort(function (a, b) {
+      return String(b.updated || "").localeCompare(String(a.updated || ""));
+    });
+    var latest = all.slice(0, 6);
+    latest.forEach(function (app) { grid.appendChild(appCard(app)); });
+    grid.hidden = latest.length === 0;
+    var empty = document.querySelector("[data-home-empty]");
+    if (empty) empty.hidden = latest.length > 0;
+    var count = document.querySelector("[data-home-count]");
+    if (count) count.textContent = all.length ? all.length + " تطبيق" : "";
+
+    var cats = document.querySelector("[data-home-categories]");
+    if (cats) {
+      CATEGORIES.forEach(function (cat) {
+        var n = all.filter(function (a) { return a.category === cat.slug; }).length;
+        cats.appendChild(el("a", { class: "cat-card", href: "store.html?category=" + cat.slug }, [
+          el("span", { class: "cat-card__icon" }, [icon("fa-solid " + cat.icon)]),
+          el("span", {}, [
+            el("strong", { text: cat.name }),
+            el("span", { text: n ? n + " تطبيق" : "لا يوجد بعد" })
+          ])
+        ]));
+      });
+    }
+  }
+
+  /* ---------- detail page ---------- */
+  function initDetail() {
+    var root = document.querySelector("[data-app-detail]");
+    if (!root) return;
+    var id = new URLSearchParams(window.location.search).get("id") || "";
+    var app = apps().filter(function (item) { return item.id === id; })[0];
+    var missing = document.querySelector("[data-app-missing]");
+    if (!app) {
+      root.hidden = true;
+      if (missing) missing.hidden = false;
+      document.title = "التطبيق غير موجود | مَدار";
+      return;
+    }
+    if (missing) missing.hidden = true;
+    document.title = app.name + " — تحميل | مَدار";
+
+    var platform = PLATFORMS[app.platform] || { name: app.platform || "", icon: "fa-solid fa-cube", badge: "" };
+    var iconSrc = safeUrl(app.icon);
+
+    var heroIcon = root.querySelector("[data-detail-icon]");
+    heroIcon.textContent = "";
+    if (iconSrc) heroIcon.appendChild(el("img", { src: iconSrc, alt: "شعار " + app.name }));
+    else heroIcon.appendChild(icon(platform.icon));
+
+    root.querySelector("[data-detail-name]").textContent = app.name;
+    root.querySelector("[data-detail-dev]").textContent = app.developer || "مطور مستقل";
+    root.querySelector("[data-detail-summary]").textContent = app.summary || "";
+    root.querySelector("[data-detail-badges]").appendChild(
+      el("span", { class: "badge " + platform.badge }, [icon(platform.icon), platform.name])
+    );
+    if (app.category) {
+      root.querySelector("[data-detail-badges]").appendChild(
+        el("span", { class: "badge", text: categoryName(app.category) })
+      );
+    }
+
+    var crumb = document.querySelector("[data-detail-crumb]");
+    if (crumb) crumb.textContent = app.name;
+
+    var specs = root.querySelector("[data-detail-specs]");
+    [
+      ["الإصدار", app.version],
+      ["الحجم", app.size],
+      ["آخر تحديث", app.updated],
+      ["الترخيص", app.license],
+      ["التصنيف", categoryName(app.category)]
+    ].forEach(function (row) {
+      if (!row[1]) return;
+      specs.appendChild(el("tr", {}, [el("th", { text: row[0] }), el("td", {}, [el("bdi", { text: row[1] })])]));
+    });
+
+    var body = root.querySelector("[data-detail-description]");
+    String(app.description || "").split(/\n{2,}/).forEach(function (para) {
+      if (para.trim()) body.appendChild(el("p", { text: para.trim() }));
+    });
+
+    var gallery = root.querySelector("[data-detail-gallery]");
+    var shots = Array.isArray(app.screenshots) ? app.screenshots.map(safeUrl).filter(Boolean) : [];
+    if (gallery) {
+      var gallerySection = gallery.closest("[data-gallery-section]");
+      if (shots.length) {
+        shots.forEach(function (src, index) {
+          gallery.appendChild(el("figure", {}, [
+            el("img", { src: src, alt: "لقطة شاشة " + (index + 1) + " من " + app.name, loading: "lazy" })
+          ]));
+        });
+        if (gallerySection) gallerySection.hidden = false;
+      } else if (gallerySection) {
+        gallerySection.hidden = true;
+      }
+    }
+
+    var download = root.querySelector("[data-detail-download]");
+    var url = safeUrl(app.downloadUrl);
+    if (url) {
+      download.href = url;
+      download.setAttribute("target", "_blank");
+      download.setAttribute("rel", "noopener noreferrer");
+      download.hidden = false;
+    } else {
+      download.hidden = true;
+    }
+
+    var related = document.querySelector("[data-detail-related]");
+    if (related) {
+      var siblings = apps().filter(function (item) {
+        return item.id !== app.id && (item.category === app.category || item.platform === app.platform);
+      }).slice(0, 3);
+      siblings.forEach(function (item) { related.appendChild(appCard(item)); });
+      var relatedSection = related.closest("[data-related-section]");
+      if (relatedSection) relatedSection.hidden = siblings.length === 0;
+    }
+  }
+
+  /* ---------- library ---------- */
+  function initLibrary() {
+    var grid = document.querySelector("[data-library-grid]");
+    if (!grid) return;
+    var items = Array.isArray(window.MADAR_LIBRARY) ? window.MADAR_LIBRARY.filter(function (b) { return b && b.id && b.title; }) : [];
+    var empty = document.querySelector("[data-library-empty]");
+    var status = document.querySelector("[data-library-status]");
+    items.forEach(function (book) {
+      var cover = el("div", { class: "book-card__cover" });
+      var coverSrc = safeUrl(book.cover);
+      if (coverSrc) cover.appendChild(el("img", { src: coverSrc, alt: "", loading: "lazy" }));
+      else cover.appendChild(icon("fa-solid fa-book-open"));
+      grid.appendChild(el("article", { class: "book-card" }, [
+        cover,
+        el("h3", { text: book.title }),
+        el("p", { text: book.author || "" }),
+        el("span", { class: "badge badge--soon", text: "قريبًا" })
+      ]));
+    });
+    grid.hidden = items.length === 0;
+    if (empty) empty.hidden = items.length > 0;
+    if (status) status.textContent = items.length ? items.length + " عنصر" : "المكتبة قيد التجهيز";
+  }
+
+  /* ---------- boot ---------- */
+  function boot() {
+    initTheme();
+    initNav();
+    initHome();
+    initCatalog();
+    initDetail();
+    initLibrary();
+    document.querySelectorAll("[data-year]").forEach(function (node) {
+      node.textContent = String(new Date().getFullYear());
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();

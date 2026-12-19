@@ -1,409 +1,241 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#102B32">
-<meta name="description" content="مدار MADAR - منصة تجمع التطبيقات والبرامج والكتب والمحتوى التعليمي في مكان واحد.">
-<title>مدار | MADAR</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-<style>
-:root{
-  --green:#102B32;
-  --green2:#19434A;
-  --turquoise:#65D6C1;
-  --cream:#F5F3EC;
-  --coral:#E9A477;
-  --white:#fff;
-  --text:#20383A;
-  --muted:#718080;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  font-family:'Cairo',sans-serif;
-  background:var(--cream);
-  color:var(--text);
-}
-a{text-decoration:none}
-header{
-  background:var(--green);
-  padding:16px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
-  flex-wrap:wrap;
-}
-.logo{
-  color:var(--turquoise);
-  font-size:28px;
-  font-weight:900;
-  line-height:1.2;
-}
-.logo small{
-  display:block;
-  color:white;
-  font-size:12px;
-  letter-spacing:4px;
-  text-align:center;
-}
-nav{
-  display:flex;
-  align-items:center;
-  gap:22px;
-  flex-wrap:wrap;
-}
-nav a{
-  color:white;
-  font-size:14px;
-  transition:.2s;
-}
-nav a:hover{color:var(--turquoise)}
-.hero{
-  background:linear-gradient(135deg,var(--green),var(--green2));
-  color:white;
-  padding:95px 20px 100px;
-  text-align:center;
-  position:relative;
-  overflow:hidden;
-}
-.hero:before,.hero:after{
-  content:"";
-  position:absolute;
-  width:250px;
-  height:250px;
-  border:1px solid #65D6C125;
-  border-radius:50%;
-}
-.hero:before{top:-130px;right:-90px}
-.hero:after{bottom:-150px;left:-80px}
-.hero-content{position:relative;z-index:1}
-.hero-label{
-  display:inline-block;
-  border:1px solid #65D6C170;
-  color:var(--turquoise);
-  border-radius:30px;
-  padding:6px 17px;
-  font-size:13px;
-  margin-bottom:20px;
-}
-.hero h1{
-  font-size:48px;
-  font-weight:900;
-  margin-bottom:12px;
-}
-.hero h1 span{color:var(--turquoise)}
-.hero p{
-  color:#D8E8E3;
-  font-size:16px;
-  line-height:2.1;
-  max-width:650px;
-  margin:0 auto 28px;
-}
-.main-btn{
-  display:inline-block;
-  background:var(--turquoise);
-  color:var(--green);
-  padding:13px 32px;
-  border-radius:12px;
-  font-weight:900;
-  transition:.2s;
-}
-.main-btn:hover{transform:translateY(-3px)}
-.container{
-  max-width:1120px;
-  margin:auto;
-  padding:65px 20px;
-}
-.section-head{text-align:center;margin-bottom:35px}
-.section-head h2{
-  font-size:29px;
-  font-weight:900;
-  color:var(--green);
-}
-.section-head p{
-  color:var(--muted);
-  font-size:14px;
-  margin-top:7px;
-}
-.cards{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:20px;
-}
-.card{
-  background:white;
-  border:1px solid #E5EAE5;
-  border-radius:20px;
-  padding:28px 23px;
-  text-align:center;
-  box-shadow:0 8px 25px #102B3209;
-  transition:.25s;
-}
-.card:hover{
-  transform:translateY(-7px);
-  box-shadow:0 15px 35px #102B3218;
-}
-.card-icon{
-  width:68px;
-  height:68px;
-  margin:0 auto 17px;
-  border-radius:20px;
-  display:grid;
-  place-items:center;
-  font-size:30px;
-  background:#E8F6F1;
-}
-.card:nth-child(2) .card-icon{background:#FDF0E5}
-.card:nth-child(3) .card-icon{background:#E9EFF8}
-.card:nth-child(4) .card-icon{background:#F2EAF7}
-.card h3{
-  font-size:19px;
-  color:var(--green);
-  margin-bottom:8px;
-}
-.card p{
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.9;
-  margin-bottom:17px;
-}
-.card-link{
-  display:inline-block;
-  color:#167D70;
-  font-size:14px;
-  font-weight:800;
-}
-.about{
-  background:#E8EEE8;
-  padding:55px 20px;
-}
-.about-inner{
-  max-width:900px;
-  margin:auto;
-  text-align:center;
-}
-.about h2{
-  font-size:27px;
-  color:var(--green);
-  margin-bottom:13px;
-}
-.about p{
-  color:#526563;
-  font-size:15px;
-  line-height:2.2;
-}
-.developer{
-  max-width:750px;
-  margin:55px auto 0;
-  background:var(--green);
-  color:white;
-  border-radius:25px;
-  padding:35px 25px;
-  text-align:center;
-}
-.dev-avatar{
-  width:95px;
-  height:95px;
-  margin:0 auto 15px;
-  border-radius:50%;
-  border:3px solid var(--turquoise);
-  background:#214B50;
-  display:grid;
-  place-items:center;
-  color:var(--turquoise);
-  font-size:32px;
-  font-weight:900;
-  overflow:hidden;
-}
-.dev-avatar img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-.developer h2{font-size:24px;margin-bottom:5px}
-.developer .role{color:var(--turquoise);font-size:13px}
-.developer p{
-  color:#D5E5DF;
-  font-size:14px;
-  line-height:2;
-  margin-top:15px;
-}
-footer{
-  background:#0B2025;
-  color:#D4E2DD;
-  text-align:center;
-  padding:30px 15px;
-  font-size:13px;
-  line-height:2.2;
-}
-footer .footer-logo{
-  font-size:25px;
-  color:var(--turquoise);
-  font-weight:900;
-}
-footer a{color:var(--turquoise)}
-.footer-links{
-  display:flex;
-  justify-content:center;
-  gap:20px;
-  flex-wrap:wrap;
-  margin:12px 0;
-}
-.theme-btn{
-  background:transparent;
-  color:var(--turquoise);
-  border:1px solid var(--turquoise);
-  border-radius:9px;
-  padding:7px 12px;
-  font-family:inherit;
-  cursor:pointer;
-}
-body.dark-mode{background:#101C20;color:#F1F5F1}
-body.dark-mode .container{background:#101C20}
-body.dark-mode .section-head h2{color:var(--turquoise)}
-body.dark-mode .card{background:#1A2B30;border-color:#345057}
-body.dark-mode .card h3{color:white}
-body.dark-mode .card p{color:#B2C2BD}
-body.dark-mode .about{background:#17282D}
-body.dark-mode .about h2{color:var(--turquoise)}
-body.dark-mode .about p{color:#CBD8D3}
-@media(max-width:650px){
-  header{justify-content:center;text-align:center}
-  nav{justify-content:center;gap:14px}
-  .hero{padding:70px 18px}
-  .hero h1{font-size:34px}
-  .hero p{font-size:14px}
-  .container{padding:45px 15px}
-  .section-head h2{font-size:25px}
-}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مَدار — متجر تطبيقات وبرامج، ومكتبة تعليمية عربية</title>
+<meta name="description" content="مَدار متجر عربي لتطبيقات أندرويد وبرامج ويندوز التي تُراجع قبل النشر، مع مكتبة للكتب والمذكرات التعليمية، وبوابة لتقديم تطبيقك.">
+<link rel="canonical" href="https://gwgdggeh-hue.github.io/almaestro-website/">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1d21" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مَدار | MADAR">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="مَدار — متجر تطبيقات وبرامج، ومكتبة تعليمية عربية">
+<meta property="og:description" content="مَدار متجر عربي لتطبيقات أندرويد وبرامج ويندوز التي تُراجع قبل النشر، مع مكتبة للكتب والمذكرات التعليمية، وبوابة لتقديم تطبيقك.">
+<meta property="og:url" content="https://gwgdggeh-hue.github.io/almaestro-website/">
+<meta property="og:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="مَدار — متجر التطبيقات والمكتبة التعليمية">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="مَدار — متجر تطبيقات وبرامج، ومكتبة تعليمية عربية">
+<meta name="twitter:description" content="مَدار متجر عربي لتطبيقات أندرويد وبرامج ويندوز التي تُراجع قبل النشر، مع مكتبة للكتب والمذكرات التعليمية، وبوابة لتقديم تطبيقك.">
+<meta name="twitter:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>
+  /* Apply the saved theme before the first paint so dark mode never flashes. */
+  (function () {
+    var stored = null;
+    try { stored = localStorage.getItem("madar-theme"); } catch (e) {}
+    var dark = stored ? stored === "dark" : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    if (dark) document.documentElement.classList.add("dark-mode");
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="assets/style.css">
 </head>
-
 <body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 
-<header>
-  <a href="index.html" class="logo">
-    مَدار
-    <small>MADAR</small>
-  </a>
-
-  <nav>
-    <a href="index.html">الرئيسية</a>
-    <a href="store.html">التطبيقات</a>
-    <a href="library.html">المكتبة</a>
-    <a href="contact.html">تواصل معنا</a>
-    <button class="theme-btn" onclick="toggleTheme()">◐ الوضع الليلي</button>
-  </nav>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html" aria-label="مَدار — الصفحة الرئيسية">
+      <span class="brand__mark"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
+      <span class="brand__text">
+        <span class="brand__name">مَدار</span>
+        <span class="brand__latin">MADAR</span>
+      </span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+        <li><a href="store.html">المتجر</a></li>
+        <li><a href="library.html">المكتبة</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="تفعيل الوضع الليلي" title="الوضع الليلي">
+        <i class="fa-solid fa-moon" data-theme-icon aria-hidden="true"></i>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="فتح القائمة">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
 </header>
+<main id="main">
+  <section class="hero">
+    <div class="container hero__inner">
+      <span class="eyebrow">متجر التطبيقات والبرامج</span>
+      <h1>تطبيقات مختارة، <em>ومصادر تعليمية</em> في مكان واحد</h1>
+      <p class="hero__lead">
+        مَدار يجمع تطبيقات أندرويد وبرامج ويندوز التي راجعناها قبل نشرها،
+        مع مكتبة للكتب والمذكرات التعليمية. لا حشو، ولا روابط عشوائية.
+      </p>
+      <form class="hero__search search search--lg" action="store.html" method="get" role="search">
+        <label class="sr-only" for="hero-q">ابحث في المتجر</label>
+        <i class="fa-solid fa-magnifying-glass search__icon" aria-hidden="true"></i>
+        <input class="input" id="hero-q" name="q" type="search" placeholder="ابحث باسم التطبيق أو المطور…" autocomplete="off">
+      </form>
+      <div class="hero__actions">
+        <a class="btn btn--accent" href="store.html"><i class="fa-solid fa-compass" aria-hidden="true"></i> تصفّح المتجر</a>
+        <a class="btn btn--ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSflaHJIGbEhtZip6PhW0ZidCC1ifAKGcmTOhY6Q13h7xww1Qg/viewform?usp=sharing&ouid=100827571577331139700" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-circle-plus" aria-hidden="true"></i> قدّم تطبيقك</a>
+      </div>
+      <div class="hero__meta">
+        <span><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> كل تطبيق يُراجع قبل النشر</span>
+        <span><i class="fa-brands fa-android" aria-hidden="true"></i> أندرويد</span>
+        <span><i class="fa-brands fa-windows" aria-hidden="true"></i> ويندوز</span>
+      </div>
+    </div>
+  </section>
 
-<section class="hero">
-  <div class="hero-content">
-    <div class="hero-label">مرحبًا بك في عالم مدار</div>
-    <h1>اكتشف عالمًا <span>بلا حدود</span></h1>
-    <p>
-      مدار منصتك لاستكشاف التطبيقات والبرامج والكتب والمذكرات التعليمية.
-      كل ما تحتاجه من معرفة وأدوات في مكان واحد.
-    </p>
-    <a href="store.html" class="main-btn">اكتشف المنصة ←</a>
-  </div>
-</section>
+  <section class="section" aria-labelledby="latest-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">أحدث الإضافات</span>
+          <h2 id="latest-title">جديد المتجر</h2>
+          <p>ما نُشر مؤخرًا بعد المراجعة والموافقة.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="store.html">كل التطبيقات</a>
+      </div>
 
-<main class="container">
+      <div class="grid grid--apps" data-home-grid></div>
 
-  <div class="section-head">
-    <h2>استكشف مدار</h2>
-    <p>اختر وجهتك وابدأ رحلتك</p>
-  </div>
+      <div class="empty" data-home-empty>
+        <div class="empty__icon"><i class="fa-solid fa-box-open" aria-hidden="true"></i></div>
+        <h3>المتجر جاهز لأول تطبيق</h3>
+        <p>
+          لم يُنشر أي تطبيق بعد. كل ما يصلنا يُراجع أولًا، وبعد الموافقة
+          يظهر هنا مع صفحة تفاصيل ورابط تحميل.
+        </p>
+        <div class="empty__actions">
+          <a class="btn btn--accent" href="https://docs.google.com/forms/d/e/1FAIpQLSflaHJIGbEhtZip6PhW0ZidCC1ifAKGcmTOhY6Q13h7xww1Qg/viewform?usp=sharing&ouid=100827571577331139700" target="_blank" rel="noopener noreferrer">قدّم تطبيقك الآن</a>
+          <a class="btn btn--ghost" href="library.html">تصفّح المكتبة</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <div class="cards">
+  <section class="section section--band" aria-labelledby="cats-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">التصنيفات</span>
+          <h2 id="cats-title">ابحث عن ما تحتاجه</h2>
+          <p>ستة تصنيفات تغطي التطبيقات والبرامج في المتجر.</p>
+        </div>
+      </div>
+      <div class="grid grid--cats" data-home-categories></div>
+    </div>
+  </section>
 
-    <a href="store.html#add-app" class="card">
-      <div class="card-icon">➕</div>
-      <h3>إضافة تطبيق</h3>
-      <p>قدّم تطبيقك أو برنامجك لمراجعته وإضافته إلى منصة مدار.</p>
-      <span class="card-link">تقديم طلب ←</span>
-    </a>
+  <section class="section" aria-labelledby="how-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">كيف يعمل</span>
+          <h2 id="how-title">من الطلب إلى النشر في ثلاث خطوات</h2>
+        </div>
+      </div>
+      <div class="steps grid grid--two">
+        <div class="step">
+          <span class="step__num">1</span>
+          <h3>قدّم تطبيقك</h3>
+          <p>املأ النموذج باسم التطبيق والمطور ووصفه ورابط التحميل.</p>
+        </div>
+        <div class="step">
+          <span class="step__num">2</span>
+          <h3>نراجع المحتوى</h3>
+          <p>نتأكد من أن التطبيق يعمل، وأن صاحبه يملك حق نشره، وأن الوصف مطابق.</p>
+        </div>
+        <div class="step">
+          <span class="step__num">3</span>
+          <h3>ينشر في المتجر</h3>
+          <p>بعد الموافقة يظهر التطبيق مع صفحة تفاصيل ورابط تحميل مباشر.</p>
+        </div>
+      </div>
+      <div class="notice mt-5">
+        <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+        <p><strong>لا ننشر كل ما يصلنا.</strong> الطلبات التي لا يعمل فيها رابط التحميل، أو لا يملك صاحبها حق النشر، تُرفض.</p>
+      </div>
+    </div>
+  </section>
 
-    <a href="store.html" class="card">
-      <div class="card-icon">📱</div>
-      <h3>التطبيقات والبرامج</h3>
-      <p>اكتشف تطبيقات Android وبرامج Windows المعتمدة.</p>
-      <span class="card-link">استكشف التطبيقات ←</span>
-    </a>
+  <section class="section--tight" aria-label="مساحة إعلانية">
+    <div class="container">
+      <div class="ad-slot">
+        <span class="ad-slot__label">مساحة إعلانية</span>
+        <span class="ad-slot__note">هذه المساحة مخصّصة لإعلان لاحقًا بعد اعتماد شبكة إعلانات.</span>
+      </div>
+    </div>
+  </section>
 
-    <a href="library.html" class="card">
-      <div class="card-icon">📚</div>
-      <h3>المكتبة</h3>
-      <p>تعرّف على الكتب والمذكرات والمصادر التعليمية.</p>
-      <span class="card-link">افتح المكتبة ←</span>
-    </a>
-
-    <a href="#developer" class="card">
-      <div class="card-icon">⚙️</div>
-      <h3>الإعدادات والمطور</h3>
-      <p>تعرّف على المنصة ومعلومات المطور وطرق التواصل.</p>
-      <span class="card-link">اعرف المزيد ←</span>
-    </a>
-
-  </div>
-
+  <section class="section" aria-labelledby="library-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">المكتبة</span>
+          <h2 id="library-title">كتب ومذكرات تعليمية</h2>
+          <p>نفس قواعد المتجر: كل ما يُنشر يُراجع أولًا.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="library.html">افتح المكتبة</a>
+      </div>
+      <div class="notice notice--soon">
+        <i class="fa-solid fa-hourglass-half" aria-hidden="true"></i>
+        <p><strong>المكتبة قيد التجهيز.</strong> نستقبل الآن مساهمات المدرسين والمؤلفين، وسيظهر أول محتوى بعد المراجعة.</p>
+      </div>
+    </div>
+  </section>
 </main>
 
-<section class="about">
-  <div class="about-inner">
-    <h2>ما هي منصة مدار؟</h2>
-    <p>
-      مدار مساحة رقمية تهدف إلى جمع التطبيقات والبرامج
-      والمصادر التعليمية في تجربة واحدة سهلة ومنظمة.
-      نسعى إلى تقديم محتوى مفيد وتجربة استخدام بسيطة
-      تساعد الجميع على الوصول إلى ما يبحثون عنه.
-    </p>
-  </div>
-</section>
 
-<section class="container" id="developer">
-  <div class="developer">
-    <div class="dev-avatar">
-      <img src="mahmoud-kleib.jpg" alt="محمود كليب"
-           onerror="this.style.display='none'">
-      م
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <span class="brand__name">مَدار</span>
+        <p>متجر عربي للتطبيقات والبرامج المراجَعة، ومكتبة للمحتوى التعليمي.</p>
+      </div>
+      <div class="site-footer__cols">
+        <div>
+          <h3>المنصة</h3>
+          <ul>
+            <li><a href="store.html">المتجر</a></li>
+            <li><a href="library.html">المكتبة</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>المساهمة</h3>
+          <ul>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSflaHJIGbEhtZip6PhW0ZidCC1ifAKGcmTOhY6Q13h7xww1Qg/viewform?usp=sharing&ouid=100827571577331139700" target="_blank" rel="noopener noreferrer">تقديم تطبيق</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>قانوني</h3>
+          <ul>
+            <li><a href="privacy.html">سياسة الخصوصية</a></li>
+            <li><a href="contact.html">الإبلاغ عن محتوى</a></li>
+          </ul>
+        </div>
+      </div>
     </div>
-    <h2>محمود كليب</h2>
-    <div class="role">مؤسس ومطور منصة MADAR</div>
-    <p>
-      أعمل على تطوير مدار لتكون منصة تجمع المعرفة
-      والتكنولوجيا في تجربة رقمية مميزة.
-      شكرًا لزيارتكم وثقتكم.
-    </p>
+    <div class="site-footer__bottom">
+      <p>© <span data-year>2026</span> مَدار. جميع الحقوق محفوظة.</p>
+      <p>تطوير وإشراف: محمود كليب</p>
+    </div>
   </div>
-</section>
-
-<footer>
-  <div class="footer-logo">مَدار | MADAR</div>
-  <p>المعرفة والتكنولوجيا في مكان واحد</p>
-
-  <div class="footer-links">
-    <a href="index.html">الرئيسية</a>
-    <a href="store.html">التطبيقات</a>
-    <a href="library.html">المكتبة</a>
-    <a href="privacy.html">سياسة الخصوصية</a>
-    <a href="contact.html">تواصل معنا</a>
-  </div>
-
-  <p>تطوير وإشراف: محمود كليب</p>
-  <p>جميع الحقوق محفوظة © MADAR 2026</p>
 </footer>
 
-<script>
-function toggleTheme(){
-  document.body.classList.toggle('dark-mode');
-}
-</script>
-
+<script src="assets/apps.js"></script>
+<script src="assets/library.js"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>

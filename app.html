@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تفاصيل التطبيق | مَدار</title>
+<meta name="description" content="صفحة تفاصيل التطبيق في مَدار: الوصف الكامل، اللقطات، المواصفات، ورابط التحميل.">
+<link rel="canonical" href="https://gwgdggeh-hue.github.io/almaestro-website/app.html">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1d21" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مَدار | MADAR">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="تفاصيل التطبيق | مَدار">
+<meta property="og:description" content="صفحة تفاصيل التطبيق في مَدار: الوصف الكامل، اللقطات، المواصفات، ورابط التحميل.">
+<meta property="og:url" content="https://gwgdggeh-hue.github.io/almaestro-website/app.html">
+<meta property="og:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="مَدار — متجر التطبيقات والمكتبة التعليمية">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تفاصيل التطبيق | مَدار">
+<meta name="twitter:description" content="صفحة تفاصيل التطبيق في مَدار: الوصف الكامل، اللقطات، المواصفات، ورابط التحميل.">
+<meta name="twitter:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>
+  /* Apply the saved theme before the first paint so dark mode never flashes. */
+  (function () {
+    var stored = null;
+    try { stored = localStorage.getItem("madar-theme"); } catch (e) {}
+    var dark = stored ? stored === "dark" : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    if (dark) document.documentElement.classList.add("dark-mode");
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html" aria-label="مَدار — الصفحة الرئيسية">
+      <span class="brand__mark"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
+      <span class="brand__text">
+        <span class="brand__name">مَدار</span>
+        <span class="brand__latin">MADAR</span>
+      </span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="store.html" aria-current="page">المتجر</a></li>
+        <li><a href="library.html">المكتبة</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="تفعيل الوضع الليلي" title="الوضع الليلي">
+        <i class="fa-solid fa-moon" data-theme-icon aria-hidden="true"></i>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="فتح القائمة">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="page-head page-head--compact">
+    <div class="container">
+      <nav aria-label="مسار التنقل">
+        <ol class="breadcrumb">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="store.html">المتجر</a></li>
+          <li aria-current="page" data-detail-crumb>تفاصيل التطبيق</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <section class="section--tight">
+    <div class="container">
+      <div data-app-detail>
+        <div class="detail">
+          <div class="detail__main">
+            <div class="app-hero">
+              <div class="app-hero__icon" data-detail-icon aria-hidden="true"></div>
+              <div class="app-hero__body">
+                <h1 data-detail-name></h1>
+                <p class="app-hero__dev" data-detail-dev></p>
+                <p data-detail-summary></p>
+                <div class="app-hero__badges" data-detail-badges></div>
+              </div>
+            </div>
+
+            <div class="panel" data-gallery-section hidden>
+              <h2>لقطات من التطبيق</h2>
+              <div class="gallery" data-detail-gallery></div>
+            </div>
+
+            <div class="panel">
+              <h2>عن التطبيق</h2>
+              <div class="prose" data-detail-description></div>
+            </div>
+
+            <div class="panel">
+              <h2>المواصفات</h2>
+              <table class="specs">
+                <caption class="sr-only">مواصفات التطبيق</caption>
+                <tbody data-detail-specs></tbody>
+              </table>
+            </div>
+
+            <section data-related-section hidden>
+              <div class="section-head">
+                <h2>تطبيقات ذات صلة</h2>
+              </div>
+              <div class="grid grid--apps" data-detail-related></div>
+            </section>
+          </div>
+
+          <aside class="detail__aside">
+            <div class="panel panel--sticky">
+              <a class="btn btn--accent btn--block" data-detail-download hidden href="#">
+                <i class="fa-solid fa-download" aria-hidden="true"></i> تحميل
+              </a>
+              <div class="notice mt-4">
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                <p>هذا التطبيق مرّ بالمراجعة قبل نشره. إن وجدت رابطًا معطّلًا أو محتوى مخالفًا، <a href="contact.html">أبلغنا</a>.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="empty" data-app-missing hidden>
+        <div class="empty__icon"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i></div>
+        <h3>لم نجد هذا التطبيق</h3>
+        <p>قد يكون الرابط قديمًا أو أن التطبيق لم يُنشر بعد. تصفّح المتجر للوصول إلى كل التطبيقات المتاحة.</p>
+        <div class="empty__actions">
+          <a class="btn btn--accent" href="store.html">تصفّح المتجر</a>
+          <a class="btn btn--ghost" href="index.html">العودة للرئيسية</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <span class="brand__name">مَدار</span>
+        <p>متجر عربي للتطبيقات والبرامج المراجَعة، ومكتبة للمحتوى التعليمي.</p>
+      </div>
+      <div class="site-footer__cols">
+        <div>
+          <h3>المنصة</h3>
+          <ul>
+            <li><a href="store.html">المتجر</a></li>
+            <li><a href="library.html">المكتبة</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>المساهمة</h3>
+          <ul>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSflaHJIGbEhtZip6PhW0ZidCC1ifAKGcmTOhY6Q13h7xww1Qg/viewform?usp=sharing&ouid=100827571577331139700" target="_blank" rel="noopener noreferrer">تقديم تطبيق</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>قانوني</h3>
+          <ul>
+            <li><a href="privacy.html">سياسة الخصوصية</a></li>
+            <li><a href="contact.html">الإبلاغ عن محتوى</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© <span data-year>2026</span> مَدار. جميع الحقوق محفوظة.</p>
+      <p>تطوير وإشراف: محمود كليب</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/apps.js"></script>
+<script src="assets/library.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
