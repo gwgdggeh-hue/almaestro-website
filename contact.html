@@ -1,243 +1,176 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#102B32">
-<title>تواصل معنا | مدار MADAR</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-<style>
-:root{
-  --green:#102B32;
-  --turquoise:#65D6C1;
-  --cream:#F5F3EC;
-  --coral:#E9A477;
-  --text:#20383A;
-  --muted:#718080;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{
-  font-family:'Cairo',sans-serif;
-  background:var(--cream);
-  color:var(--text);
-}
-header{
-  background:var(--green);
-  color:white;
-  padding:16px 7%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:15px;
-  flex-wrap:wrap;
-}
-.logo{
-  color:var(--turquoise);
-  font-size:26px;
-  font-weight:900;
-}
-.logo small{
-  display:block;
-  color:white;
-  font-size:11px;
-  letter-spacing:4px;
-  text-align:center;
-}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
-nav a:hover{color:var(--turquoise)}
-.hero{
-  background:linear-gradient(135deg,#102B32,#19434A);
-  color:white;
-  text-align:center;
-  padding:65px 20px;
-}
-.hero .icon{font-size:40px;color:var(--turquoise)}
-.hero h1{font-size:35px;margin:10px 0}
-.hero p{color:#D8E8E3;font-size:14px;line-height:2}
-.container{
-  max-width:850px;
-  margin:45px auto;
-  padding:0 18px;
-}
-.contact-card{
-  background:white;
-  padding:35px;
-  border-radius:22px;
-  box-shadow:0 8px 30px #102B3210;
-  text-align:center;
-}
-.contact-card h2{
-  color:var(--green);
-  font-size:24px;
-  margin-bottom:12px;
-}
-.contact-card p{
-  color:var(--muted);
-  font-size:14px;
-  line-height:2;
-}
-.info{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-  gap:15px;
-  margin-top:28px;
-}
-.info-item{
-  background:#F0F7F3;
-  padding:20px;
-  border-radius:15px;
-}
-.info-item .icon{font-size:28px}
-.info-item h3{
-  color:var(--green);
-  font-size:17px;
-  margin:8px 0;
-}
-.info-item p{
-  color:#60736F;
-  font-size:13px;
-}
-.note{
-  margin-top:25px;
-  background:#FFF4E9;
-  padding:18px;
-  border-radius:13px;
-  color:#74543C;
-  font-size:13px;
-  line-height:2;
-}
-.back{
-  display:inline-block;
-  margin-top:25px;
-  background:var(--green);
-  color:white;
-  padding:12px 25px;
-  border-radius:11px;
-  text-decoration:none;
-  font-weight:800;
-}
-.back:hover{background:#19434A}
-footer{
-  background:#0B2025;
-  color:#D4E2DD;
-  text-align:center;
-  padding:25px 15px;
-  font-size:13px;
-  line-height:2.2;
-}
-footer a{color:var(--turquoise);text-decoration:none}
-.theme-btn{
-  background:transparent;
-  color:var(--turquoise);
-  border:1px solid var(--turquoise);
-  border-radius:9px;
-  padding:7px 12px;
-  font-family:inherit;
-  cursor:pointer;
-}
-body.dark-mode{background:#101C20;color:#F1F5F1}
-body.dark-mode .contact-card{background:#1A2B30}
-body.dark-mode .contact-card h2{color:var(--turquoise)}
-body.dark-mode .info-item{background:#243B3D}
-body.dark-mode .info-item h3{color:white}
-body.dark-mode .info-item p{color:#CBD8D3}
-@media(max-width:600px){
-  header{justify-content:center;text-align:center}
-  nav{justify-content:center;gap:13px}
-  .hero h1{font-size:28px}
-  .contact-card{padding:25px 18px}
-}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تواصل معنا | مَدار</title>
+<meta name="description" content="تواصل مع فريق مَدار: البريد الإلكتروني، نموذج تقديم التطبيقات، والإبلاغ عن محتوى.">
+<link rel="canonical" href="https://gwgdggeh-hue.github.io/almaestro-website/contact.html">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1d21" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مَدار | MADAR">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="تواصل معنا | مَدار">
+<meta property="og:description" content="تواصل مع فريق مَدار: البريد الإلكتروني، نموذج تقديم التطبيقات، والإبلاغ عن محتوى.">
+<meta property="og:url" content="https://gwgdggeh-hue.github.io/almaestro-website/contact.html">
+<meta property="og:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="مَدار — متجر التطبيقات والمكتبة التعليمية">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تواصل معنا | مَدار">
+<meta name="twitter:description" content="تواصل مع فريق مَدار: البريد الإلكتروني، نموذج تقديم التطبيقات، والإبلاغ عن محتوى.">
+<meta name="twitter:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>
+  /* Apply the saved theme before the first paint so dark mode never flashes. */
+  (function () {
+    var stored = null;
+    try { stored = localStorage.getItem("madar-theme"); } catch (e) {}
+    var dark = stored ? stored === "dark" : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    if (dark) document.documentElement.classList.add("dark-mode");
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="assets/style.css">
 </head>
-
 <body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 
-<header>
-  <a href="index.html" class="logo">
-    مَدار
-    <small>MADAR</small>
-  </a>
-
-  <nav>
-    <a href="index.html">الرئيسية</a>
-    <a href="store.html">التطبيقات</a>
-    <a href="library.html">المكتبة</a>
-    <a href="contact.html">تواصل معنا</a>
-  </nav>
-
-  <button class="theme-btn" onclick="toggleTheme()">◐ الوضع الليلي</button>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html" aria-label="مَدار — الصفحة الرئيسية">
+      <span class="brand__mark"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
+      <span class="brand__text">
+        <span class="brand__name">مَدار</span>
+        <span class="brand__latin">MADAR</span>
+      </span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="store.html">المتجر</a></li>
+        <li><a href="library.html">المكتبة</a></li>
+        <li><a href="contact.html" aria-current="page">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="تفعيل الوضع الليلي" title="الوضع الليلي">
+        <i class="fa-solid fa-moon" data-theme-icon aria-hidden="true"></i>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="فتح القائمة">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
 </header>
-
-<section class="hero">
-  <div class="icon">✉</div>
-  <h1>تواصل معنا</h1>
-  <p>نسعد باقتراحاتكم واستفساراتكم وملاحظاتكم حول منصة مدار.</p>
-</section>
-
-<main class="container">
-  <section class="contact-card">
-
-    <h2>يسعدنا التواصل معك</h2>
-
-    <p>
-      رأيك يهمنا ويساعدنا على تطوير مدار وتحسين خدماتها.
-      يمكنك استخدام قنوات التواصل المتاحة التي ستُضاف هنا.
-    </p>
-
-    <div class="info">
-
-      <div class="info-item">
-        <div class="icon">💡</div>
-        <h3>الاقتراحات</h3>
-        <p>شاركنا أفكارك لتطوير المنصة.</p>
-      </div>
-
-      <div class="info-item">
-        <div class="icon">🛠️</div>
-        <h3>الدعم الفني</h3>
-        <p>للملاحظات المتعلقة بالموقع وخدماته.</p>
-      </div>
-
-      <div class="info-item">
-        <div class="icon">📱</div>
-        <h3>طلبات النشر</h3>
-        <p>يمكنك تقديم طلب إضافة تطبيق من صفحة التطبيقات.</p>
-      </div>
-
+<main id="main">
+  <div class="page-head">
+    <div class="container">
+      <nav aria-label="مسار التنقل">
+        <ol class="breadcrumb">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li aria-current="page">تواصل معنا</li>
+        </ol>
+      </nav>
+      <h1>تواصل معنا</h1>
+      <p>سؤال، اقتراح، رابط معطّل، أو طلب إزالة محتوى؟ كل رسالة تصل إلى بريد واحد، ويُقرأ كل شيء.</p>
     </div>
+  </div>
 
-    <div class="note">
-      يتم تجهيز قنوات التواصل الرسمية. لا ترسل كلمات المرور
-      أو بيانات الدفع أو أي معلومات سرية عبر الرسائل.
+  <section class="section--tight">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="info-card">
+          <span class="info-card__icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+          <h2>البريد الإلكتروني</h2>
+          <p>الطريقة الأسرع للوصول إلينا. نرد عادة خلال يومين إلى ثلاثة أيام عمل.</p>
+          <a class="contact-email" href="mailto:gwgdggeh@gmail.com" data-contact-email>gwgdggeh@gmail.com</a>
+          <a class="btn btn--ghost btn--sm" href="mailto:gwgdggeh@gmail.com"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> أرسل بريدًا</a>
+        </div>
+
+        <div class="info-card">
+          <span class="info-card__icon"><i class="fa-solid fa-circle-plus" aria-hidden="true"></i></span>
+          <h2>تقديم تطبيق أو محتوى</h2>
+          <p>استخدم النموذج الرسمي. كل طلب يُراجع قبل النشر، وقد يُرفض إن لم يستوفِ الشروط.</p>
+          <a class="btn btn--accent btn--sm" href="https://docs.google.com/forms/d/e/1FAIpQLSflaHJIGbEhtZip6PhW0ZidCC1ifAKGcmTOhY6Q13h7xww1Qg/viewform?usp=sharing&ouid=100827571577331139700" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> افتح النموذج</a>
+        </div>
+
+        <div class="info-card">
+          <span class="info-card__icon"><i class="fa-solid fa-flag" aria-hidden="true"></i></span>
+          <h2>الإبلاغ عن محتوى</h2>
+          <p>إن وجدت تطبيقًا أو كتابًا ينتهك حقوقك أو لا يعمل، أرسل لنا الرابط ووصف المشكلة.</p>
+          <a class="btn btn--ghost btn--sm" href="mailto:gwgdggeh@gmail.com?subject=الإبلاغ%20عن%20محتوى"><i class="fa-solid fa-envelope-open-text" aria-hidden="true"></i> أبلغ عن محتوى</a>
+        </div>
+      </div>
+
+      <div class="notice mt-8">
+        <i class="fa-solid fa-lock" aria-hidden="true"></i>
+        <p>
+          <strong>لا ترسل كلمات المرور أو بيانات الدفع.</strong>
+          لا نحتاجها في أي طلب. إذا وصلك شيء يطلبها باسم مَدار فاعتبره مشبوهًا وأبلغنا عنه.
+        </p>
+      </div>
+
+      <div class="panel mt-8">
+        <h2>قبل أن ترسل</h2>
+        <div class="prose">
+          <ul>
+            <li>لتقديم تطبيق، استخدم النموذج الرسمي حتى لا يضيع الطلب بين الرسائل.</li>
+            <li>للإبلاغ عن رابط تحميل معطّل، أرسل رابط صفحة التطبيق في مَدار مع وصف المشكلة.</li>
+            <li>لطلب إزالة محتوى، أرسل إثبات ملكية المحتوى أو حق نشره.</li>
+          </ul>
+        </div>
+      </div>
     </div>
-
-    <a href="index.html" class="back">العودة للرئيسية</a>
-
   </section>
 </main>
 
-<footer>
-  <h2 style="color:#65D6C1">مَدار | MADAR</h2>
-  <p>المعرفة والتكنولوجيا في مكان واحد</p>
-  <p>تطوير وإشراف: محمود كليب</p>
-  <p>
-    <a href="index.html">الرئيسية</a> |
-    <a href="store.html">التطبيقات</a> |
-    <a href="library.html">المكتبة</a> |
-    <a href="privacy.html">سياسة الخصوصية</a>
-  </p>
-  <p>جميع الحقوق محفوظة © MADAR 2026</p>
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <span class="brand__name">مَدار</span>
+        <p>متجر عربي للتطبيقات والبرامج المراجَعة، ومكتبة للمحتوى التعليمي.</p>
+      </div>
+      <div class="site-footer__cols">
+        <div>
+          <h3>المنصة</h3>
+          <ul>
+            <li><a href="store.html">المتجر</a></li>
+            <li><a href="library.html">المكتبة</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>المساهمة</h3>
+          <ul>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSflaHJIGbEhtZip6PhW0ZidCC1ifAKGcmTOhY6Q13h7xww1Qg/viewform?usp=sharing&ouid=100827571577331139700" target="_blank" rel="noopener noreferrer">تقديم تطبيق</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>قانوني</h3>
+          <ul>
+            <li><a href="privacy.html">سياسة الخصوصية</a></li>
+            <li><a href="contact.html">الإبلاغ عن محتوى</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© <span data-year>2026</span> مَدار. جميع الحقوق محفوظة.</p>
+      <p>تطوير وإشراف: محمود كليب</p>
+    </div>
+  </div>
 </footer>
 
-<script>
-function toggleTheme(){
-  document.body.classList.toggle('dark-mode');
-}
-</script>
-
+<script src="assets/apps.js"></script>
+<script src="assets/library.js"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>

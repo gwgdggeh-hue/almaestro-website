@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gwgdggeh-hue.github.io/almaestro-website/sitemap.xml
