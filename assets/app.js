@@ -157,6 +157,24 @@
     if (params.get("category")) state.category = params.get("category");
 
     var searchInput = document.querySelector('[data-filter="q"]');
+    var viewButtons = document.querySelectorAll("[data-view]");
+    var VIEW_KEY = "madar-library-view";
+    var view = "grid";
+    try { view = localStorage.getItem(VIEW_KEY) || "grid"; } catch (e) {}
+    if (params.get("view") === "list" || params.get("view") === "grid") view = params.get("view");
+    function applyView() {
+      grid.classList.toggle("is-list", view === "list");
+      viewButtons.forEach(function (btn) {
+        btn.setAttribute("aria-pressed", btn.getAttribute("data-view") === view ? "true" : "false");
+      });
+    }
+    viewButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        view = btn.getAttribute("data-view");
+        try { localStorage.setItem(VIEW_KEY, view); } catch (e) {}
+        applyView();
+      });
+    });
     var sortSelect = document.querySelector('[data-filter="sort"]');
     var categoryChips = document.querySelector('[data-filter-group="category"]');
     var platformChips = document.querySelector('[data-filter-group="platform"]');
@@ -407,21 +425,32 @@
   }
 
   function bookCard(book) {
-    var cover = el("div", { class: "book-card__cover" }, [icon("fa-solid fa-book-open")]);
-    var coverSrc = safeUrl(book.cover);
-    if (coverSrc) { cover.textContent = ""; cover.appendChild(el("img", { src: coverSrc, alt: "", loading: "lazy" })); }
-    return el("article", { class: "book-card" }, [
-      el("a", { class: "book-card__link", href: "book.html?id=" + encodeURIComponent(book.id) }, [
-        cover,
-        el("div", { class: "book-card__body" }, [
-          el("h3", { text: book.title }),
-          el("p", { class: "book-card__author", text: book.author + (book.death ? " · " + book.death : "") }),
-          el("p", { class: "book-card__summary", text: book.summary || "" }),
-          el("span", { class: "badge", text: bookCategoryName(book.category) }),
-          book.coverage ? el("p", { class: "book-card__note", text: book.coverage }) : null
-        ])
-      ])
+    var cover = el("span", { class: "book-card__cover", "aria-hidden": "true" }, [icon("fa-solid fa-book")]);
+    var body = el("div", { class: "book-card__body" }, [
+      el("h3", { text: book.title }),
+      el("p", { class: "book-card__author", text: book.author + (book.death ? " · " + book.death : "") }),
+      el("p", { class: "book-card__summary", text: book.summary || "" })
     ]);
+    var link = el("a", { class: "book-card__link", href: "book.html?id=" + encodeURIComponent(book.id) }, [cover, body]);
+
+    var foot = el("div", { class: "book-card__foot" }, [
+      el("span", { class: "badge", text: bookCategoryName(book.category) })
+    ]);
+    if (book.coverage === "complete") {
+      foot.appendChild(el("span", { class: "badge badge--pdf" }, [icon("fa-solid fa-file-pdf"), "PDF كامل"]));
+    } else if (book.coverage === "partial") {
+      foot.appendChild(el("span", { class: "badge badge--pdf" }, [icon("fa-solid fa-file-pdf"), book.pdfLabel || "أجزاء"]));
+    } else {
+      foot.appendChild(el("span", { class: "pdf-none", text: "لا يوجد PDF" }));
+    }
+    var dl = safeUrl(book.pdfUrl);
+    if (dl) {
+      foot.appendChild(el("a", {
+        class: "btn btn--sm btn--ghost", href: dl, target: "_blank", rel: "noopener noreferrer",
+        "aria-label": "تحميل PDF: " + book.title
+      }, [icon("fa-solid fa-download"), "PDF"]));
+    }
+    return el("article", { class: "book-card" }, [link, foot]);
   }
 
   function initLibrary() {
@@ -434,6 +463,24 @@
     if (params.get("category")) state.category = params.get("category");
 
     var searchInput = document.querySelector('[data-filter="q"]');
+    var viewButtons = document.querySelectorAll("[data-view]");
+    var VIEW_KEY = "madar-library-view";
+    var view = "grid";
+    try { view = localStorage.getItem(VIEW_KEY) || "grid"; } catch (e) {}
+    if (params.get("view") === "list" || params.get("view") === "grid") view = params.get("view");
+    function applyView() {
+      grid.classList.toggle("is-list", view === "list");
+      viewButtons.forEach(function (btn) {
+        btn.setAttribute("aria-pressed", btn.getAttribute("data-view") === view ? "true" : "false");
+      });
+    }
+    viewButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        view = btn.getAttribute("data-view");
+        try { localStorage.setItem(VIEW_KEY, view); } catch (e) {}
+        applyView();
+      });
+    });
     var chips = document.querySelector('[data-filter-group="category"]');
     var status = document.querySelector("[data-library-status]");
     var emptyAll = document.querySelector("[data-library-empty]");
@@ -455,6 +502,7 @@
       BOOK_CATEGORIES.forEach(function (cat) { chips.appendChild(mk(cat.slug, cat.name, counts[cat.slug] || 0)); });
     }
     if (searchInput) searchInput.addEventListener("input", function () { state.q = searchInput.value.trim(); render(); });
+    applyView();
 
     function matches(b) {
       if (state.category !== "all" && b.category !== state.category) return false;
@@ -511,9 +559,25 @@
     if (link && src) { link.href = src; link.hidden = false; }
     var label = root.querySelector("[data-book-source-label]");
     if (label) label.textContent = book.sourceLabel || "المصدر";
+    var dlBtn = root.querySelector("[data-book-download]");
+    var dlUrl = safeUrl(book.pdfUrl);
+    if (dlBtn) {
+      if (dlUrl) {
+        dlBtn.href = dlUrl;
+        dlBtn.setAttribute("target", "_blank");
+        dlBtn.setAttribute("rel", "noopener noreferrer");
+        dlBtn.hidden = false;
+        var dlNote = root.querySelector("[data-book-pdf-label]");
+        if (dlNote) dlNote.textContent = book.coverage === "complete" ? "ملف PDF كامل" : (book.pdfLabel || "أجزاء متاحة");
+      } else {
+        dlBtn.hidden = true;
+      }
+    }
+    var noPdf = root.querySelector("[data-book-no-pdf]");
+    if (noPdf) noPdf.hidden = !!dlUrl;
     var coverage = root.querySelector("[data-book-coverage]");
     if (coverage) {
-      if (book.coverage) { coverage.textContent = book.coverage; coverage.hidden = false; }
+      if (book.coverageNote) { coverage.textContent = book.coverageNote; coverage.hidden = false; }
       else { coverage.hidden = true; }
     }
     var desc = root.querySelector("[data-book-description]");
