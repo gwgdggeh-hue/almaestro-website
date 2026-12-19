@@ -417,7 +417,8 @@
           el("h3", { text: book.title }),
           el("p", { class: "book-card__author", text: book.author + (book.death ? " · " + book.death : "") }),
           el("p", { class: "book-card__summary", text: book.summary || "" }),
-          el("span", { class: "badge", text: bookCategoryName(book.category) })
+          el("span", { class: "badge", text: bookCategoryName(book.category) }),
+          book.coverage ? el("p", { class: "book-card__note", text: book.coverage }) : null
         ])
       ])
     ]);
@@ -510,10 +511,15 @@
     if (link && src) { link.href = src; link.hidden = false; }
     var label = root.querySelector("[data-book-source-label]");
     if (label) label.textContent = book.sourceLabel || "المصدر";
+    var coverage = root.querySelector("[data-book-coverage]");
+    if (coverage) {
+      if (book.coverage) { coverage.textContent = book.coverage; coverage.hidden = false; }
+      else { coverage.hidden = true; }
+    }
     var desc = root.querySelector("[data-book-description]");
     if (desc) {
       desc.appendChild(el("p", { text: "المؤلف: " + book.author + (book.death ? " (ت " + book.death + "هـ)" : "") + ". القسم: " + bookCategoryName(book.category) + "." }));
-      desc.appendChild(el("p", { text: "النسخة المتاحة نسخة كاملة مجانية على " + (book.sourceLabel || "archive.org") + "، ويمكن قراءتها أو تحميلها من الرابط في جانب الصفحة." }));
+      desc.appendChild(el("p", { text: "الرابط في جانب الصفحة يفتح نسخة مجانية من العمل على " + (book.sourceLabel || "archive.org") + "." }));
     }
     var related = document.querySelector("[data-book-related]");
     if (related) {

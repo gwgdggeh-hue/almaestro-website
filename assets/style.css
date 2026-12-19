@@ -1069,3 +1069,22 @@ html.dark-mode .book-card__link:hover h3 { color: var(--gold-400); }
   border: 2px solid var(--gold-500);
   border-radius: 1.4rem;
 }
+
+.book-card__note {
+  font-size: var(--fs-2xs);
+  color: var(--gold-ink);
+  background: color-mix(in srgb, var(--gold-500) 14%, transparent);
+  border-radius: var(--r-sm);
+  padding: 0.2rem 0.45rem;
+  justify-self: start;
+}
+html.dark-mode .book-card__note { color: var(--gold-400); }
+.book-coverage {
+  font-size: var(--fs-xs);
+  color: var(--gold-ink);
+  background: color-mix(in srgb, var(--gold-500) 14%, transparent);
+  border-inline-start: 3px solid var(--gold-500);
+  border-radius: var(--r-sm);
+  padding: var(--s-2) var(--s-3);
+}
+html.dark-mode .book-coverage { color: var(--gold-400); }

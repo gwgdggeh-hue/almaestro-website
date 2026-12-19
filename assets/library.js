@@ -72,7 +72,8 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "تفسير بلاغي يشرح وجوه الإعجاز وأسرار النظم القرآني، مع اعتزال ظاهر في مواضع.",
     source: "https://archive.org/details/AAlexandrina-146457",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "الرابط يفتح الجزء الأول والثاني من العمل فقط."
   },
   {
     id: "ibn-atiyya-al-muharrar",
@@ -412,7 +413,8 @@ window.MADAR_LIBRARY = [
     category: "history",
     summary: "تاريخ عام يعتمد منهج المحدّثين في النقد، من بدء الخلق إلى عصر المصنف.",
     source: "https://archive.org/details/elshandawily14921",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "الرابط يفتح الجزء السادس من العمل فقط."
   },
   {
     id: "ibn-athir-al-kamil",
@@ -452,7 +454,8 @@ window.MADAR_LIBRARY = [
     category: "history",
     summary: "تراجم أعلام النبلاء من الصحابة إلى عصر المصنف، من أوسع كتب التراجم وأجودها تحقيقًا.",
     source: "https://archive.org/details/BBib-Alex-08039",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "الرابط يفتح الجزء السادس عشر من العمل فقط."
   },
   {
     id: "baladhuri-futuh-al-buldan",
@@ -482,6 +485,7 @@ window.MADAR_LIBRARY = [
     category: "history",
     summary: "تراجم للأعيان وأعلام الزمان مرتبة بالأسماء، من أهم كتب التراجم وأدقها.",
     source: "https://archive.org/details/ibn-khalkan-7",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "الرابط يفتح الجزء السابع من العمل فقط."
   },
 ];
