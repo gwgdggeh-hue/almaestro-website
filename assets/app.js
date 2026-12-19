@@ -389,27 +389,139 @@
   }
 
   /* ---------- library ---------- */
+  var BOOK_CATEGORIES = [
+    { slug: "tafsir", name: "تفسير", icon: "fa-book-open-reader" },
+    { slug: "hadith", name: "حديث", icon: "fa-scroll" },
+    { slug: "fiqh", name: "فقه", icon: "fa-scale-balanced" },
+    { slug: "arabic", name: "لغة عربية", icon: "fa-feather-pointed" },
+    { slug: "history", name: "تاريخ", icon: "fa-landmark" }
+  ];
+
+  function books() {
+    var list = window.MADAR_LIBRARY;
+    return Array.isArray(list) ? list.filter(function (b) { return b && b.id && b.title; }) : [];
+  }
+  function bookCategoryName(slug) {
+    for (var i = 0; i < BOOK_CATEGORIES.length; i++) if (BOOK_CATEGORIES[i].slug === slug) return BOOK_CATEGORIES[i].name;
+    return slug || "";
+  }
+
+  function bookCard(book) {
+    var cover = el("div", { class: "book-card__cover" }, [icon("fa-solid fa-book-open")]);
+    var coverSrc = safeUrl(book.cover);
+    if (coverSrc) { cover.textContent = ""; cover.appendChild(el("img", { src: coverSrc, alt: "", loading: "lazy" })); }
+    return el("article", { class: "book-card" }, [
+      el("a", { class: "book-card__link", href: "book.html?id=" + encodeURIComponent(book.id) }, [
+        cover,
+        el("div", { class: "book-card__body" }, [
+          el("h3", { text: book.title }),
+          el("p", { class: "book-card__author", text: book.author + (book.death ? " · " + book.death : "") }),
+          el("p", { class: "book-card__summary", text: book.summary || "" }),
+          el("span", { class: "badge", text: bookCategoryName(book.category) })
+        ])
+      ])
+    ]);
+  }
+
   function initLibrary() {
     var grid = document.querySelector("[data-library-grid]");
     if (!grid) return;
-    var items = Array.isArray(window.MADAR_LIBRARY) ? window.MADAR_LIBRARY.filter(function (b) { return b && b.id && b.title; }) : [];
-    var empty = document.querySelector("[data-library-empty]");
+    var all = books();
+    var state = { q: "", category: "all" };
+    var params = new URLSearchParams(window.location.search);
+    if (params.get("q")) state.q = params.get("q");
+    if (params.get("category")) state.category = params.get("category");
+
+    var searchInput = document.querySelector('[data-filter="q"]');
+    var chips = document.querySelector('[data-filter-group="category"]');
     var status = document.querySelector("[data-library-status]");
-    items.forEach(function (book) {
-      var cover = el("div", { class: "book-card__cover" });
-      var coverSrc = safeUrl(book.cover);
-      if (coverSrc) cover.appendChild(el("img", { src: coverSrc, alt: "", loading: "lazy" }));
-      else cover.appendChild(icon("fa-solid fa-book-open"));
-      grid.appendChild(el("article", { class: "book-card" }, [
-        cover,
-        el("h3", { text: book.title }),
-        el("p", { text: book.author || "" }),
-        el("span", { class: "badge badge--soon", text: "قريبًا" })
-      ]));
-    });
-    grid.hidden = items.length === 0;
-    if (empty) empty.hidden = items.length > 0;
-    if (status) status.textContent = items.length ? items.length + " عنصر" : "المكتبة قيد التجهيز";
+    var emptyAll = document.querySelector("[data-library-empty]");
+    var emptyNone = document.querySelector("[data-library-none]");
+
+    if (searchInput) searchInput.value = state.q;
+
+    if (chips) {
+      var counts = {};
+      all.forEach(function (b) { counts[b.category] = (counts[b.category] || 0) + 1; });
+      var mk = function (value, label, count) {
+        var btn = el("button", { class: "chip", type: "button", "data-value": value, "aria-pressed": "false" }, [
+          label, count != null ? el("span", { class: "chip__count", text: String(count) }) : null
+        ]);
+        btn.addEventListener("click", function () { state.category = value; render(); });
+        return btn;
+      };
+      chips.appendChild(mk("all", "كل الأقسام", all.length));
+      BOOK_CATEGORIES.forEach(function (cat) { chips.appendChild(mk(cat.slug, cat.name, counts[cat.slug] || 0)); });
+    }
+    if (searchInput) searchInput.addEventListener("input", function () { state.q = searchInput.value.trim(); render(); });
+
+    function matches(b) {
+      if (state.category !== "all" && b.category !== state.category) return false;
+      if (!state.q) return true;
+      var hay = [b.title, b.author, b.summary, bookCategoryName(b.category)].join(" ").toLowerCase();
+      return state.q.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) !== -1; });
+    }
+
+    function render() {
+      var list = all.filter(matches);
+      if (chips) chips.querySelectorAll(".chip").forEach(function (btn) {
+        btn.setAttribute("aria-pressed", btn.getAttribute("data-value") === state.category ? "true" : "false");
+      });
+      grid.textContent = "";
+      list.forEach(function (b) { grid.appendChild(bookCard(b)); });
+      grid.hidden = list.length === 0;
+      if (emptyAll) emptyAll.hidden = all.length > 0;
+      if (emptyNone) emptyNone.hidden = all.length === 0 || list.length > 0;
+      if (status) status.textContent = all.length === 0 ? "لا توجد كتب بعد" : (list.length ? list.length + " عملًا" : "لا توجد نتائج مطابقة");
+      var next = new URLSearchParams();
+      if (state.q) next.set("q", state.q);
+      if (state.category !== "all") next.set("category", state.category);
+      try { window.history.replaceState(null, "", next.toString() ? "?" + next.toString() : window.location.pathname); } catch (e) {}
+    }
+
+    var reset = document.querySelector("[data-library-reset]");
+    if (reset) reset.addEventListener("click", function () { state.q = ""; state.category = "all"; if (searchInput) searchInput.value = ""; render(); });
+    render();
+  }
+
+  /* ---------- book detail ---------- */
+  function initBook() {
+    var root = document.querySelector("[data-book-detail]");
+    if (!root) return;
+    var id = new URLSearchParams(window.location.search).get("id") || "";
+    var book = books().filter(function (b) { return b.id === id; })[0];
+    var missing = document.querySelector("[data-book-missing]");
+    if (!book) {
+      root.hidden = true;
+      if (missing) missing.hidden = false;
+      document.title = "العمل غير موجود | مَدار";
+      return;
+    }
+    if (missing) missing.hidden = true;
+    document.title = book.title + " — " + book.author + " | مَدار";
+    root.querySelector("[data-book-title]").textContent = book.title;
+    root.querySelector("[data-book-author]").textContent = book.author + (book.death ? " (ت " + book.death + ")" : "");
+    root.querySelector("[data-book-summary]").textContent = book.summary || "";
+    root.querySelector("[data-book-category]").textContent = bookCategoryName(book.category);
+    var crumb = document.querySelector("[data-book-crumb]");
+    if (crumb) crumb.textContent = book.title;
+    var src = safeUrl(book.source);
+    var link = root.querySelector("[data-book-source]");
+    if (link && src) { link.href = src; link.hidden = false; }
+    var label = root.querySelector("[data-book-source-label]");
+    if (label) label.textContent = book.sourceLabel || "المصدر";
+    var desc = root.querySelector("[data-book-description]");
+    if (desc) {
+      desc.appendChild(el("p", { text: "المؤلف: " + book.author + (book.death ? " (ت " + book.death + "هـ)" : "") + ". القسم: " + bookCategoryName(book.category) + "." }));
+      desc.appendChild(el("p", { text: "النسخة المتاحة نسخة كاملة مجانية على " + (book.sourceLabel || "archive.org") + "، ويمكن قراءتها أو تحميلها من الرابط في جانب الصفحة." }));
+    }
+    var related = document.querySelector("[data-book-related]");
+    if (related) {
+      var sib = books().filter(function (b) { return b.id !== book.id && b.category === book.category; }).slice(0, 3);
+      sib.forEach(function (b) { related.appendChild(bookCard(b)); });
+      var sec = related.closest("[data-book-related-section]");
+      if (sec) sec.hidden = sib.length === 0;
+    }
   }
 
   /* ---------- boot ---------- */
@@ -420,6 +532,7 @@
     initCatalog();
     initDetail();
     initLibrary();
+    initBook();
     document.querySelectorAll("[data-year]").forEach(function (node) {
       node.textContent = String(new Date().getFullYear());
     });
