@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>تقديم تطبيق | مَدار</title>
-<meta name="description" content="قدّم تطبيق أندرويد أو برنامج ويندوز لنشره في مَدار: املأ بيانات التطبيق والروابط، ونراجع كل طلب قبل النشر.">
+<meta name="description" content="قدّم تطبيق أندرويد أو برنامج ويندوز لنشره في مَدار: ارفع ملف التطبيق واكتب بياناته، ونراجع كل طلب قبل النشر.">
 <link rel="canonical" href="https://gwgdggeh-hue.github.io/almaestro-website/submit.html">
 <meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c1d21" media="(prefers-color-scheme: dark)">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="مَدار | MADAR">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:title" content="تقديم تطبيق | مَدار">
-<meta property="og:description" content="قدّم تطبيق أندرويد أو برنامج ويندوز لنشره في مَدار: املأ بيانات التطبيق والروابط، ونراجع كل طلب قبل النشر.">
+<meta property="og:description" content="قدّم تطبيق أندرويد أو برنامج ويندوز لنشره في مَدار: ارفع ملف التطبيق واكتب بياناته، ونراجع كل طلب قبل النشر.">
 <meta property="og:url" content="https://gwgdggeh-hue.github.io/almaestro-website/submit.html">
 <meta property="og:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="مَدار — متجر التطبيقات والمكتبة التعليمية">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="تقديم تطبيق | مَدار">
-<meta name="twitter:description" content="قدّم تطبيق أندرويد أو برنامج ويندوز لنشره في مَدار: املأ بيانات التطبيق والروابط، ونراجع كل طلب قبل النشر.">
+<meta name="twitter:description" content="قدّم تطبيق أندرويد أو برنامج ويندوز لنشره في مَدار: ارفع ملف التطبيق واكتب بياناته، ونراجع كل طلب قبل النشر.">
 <meta name="twitter:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -84,7 +84,7 @@
       <span class="eyebrow">تقديم تطبيق</span>
       <h1>قدّم تطبيقك إلى <em>مَدار</em></h1>
       <p class="store-hero__lead">
-        املأ الحقول التالية، واكتب وصفًا واضحًا لما يفعله تطبيقك. نفتح كل طلب، ونتأكد أن رابط التحميل يعمل وأن صاحبه يملك حق نشره، ثم يُنشر في المتجر.
+        ارفع ملف تطبيقك، واكتب وصفًا واضحًا لما يفعله. نفتح كل طلب ونتأكد أنه يعمل كما وصفته وأن صاحبه يملك حق نشره، ثم يُنشر في المتجر.
       </p>
       <div class="store-hero__trust">
         <span><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> مراجعة قبل النشر</span>
@@ -96,49 +96,75 @@
 
   <section class="section">
     <div class="container submit-layout">
-      <form class="submit-form panel" action="https://docs.google.com/forms/d/e/1FAIpQLSflaHJIGbEhtZip6PhW0ZidCC1ifAKGcmTOhY6Q13h7xww1Qg/formResponse" method="post" target="_blank" rel="noopener" data-submit-form>
+      <form class="submit-form panel" method="post" enctype="multipart/form-data" accept-charset="UTF-8" data-submit-form>
+        <div class="sr-only" aria-hidden="true"><label for="hp-site">اترك هذا الحقل فارغًا</label><input id="hp-site" name="fi-text-website" type="text" tabindex="-1" autocomplete="off"></div>
         <div class="form-section">
           <div class="form-section__head">
-            <h2>بيانات الطلب</h2>
+            <h2>بيانات التطبيق</h2>
           </div>
           <div class="form-grid">
-            <div class="field field--wide">
-              <label class="field__label" for="app-link">رابط تحميل التطبيق أو البرنامج <span class="req">مطلوب</span></label>
-              <input class="input" id="app-link" name="entry.1065244512" type="url" inputmode="url" dir="ltr" required placeholder="https://…">
-              <p class="field__hint">رابط مباشر للملف (APK أو مثبّت ويندوز) يعمل بدون تسجيل دخول.</p>
-            </div>
-            <div class="field field--wide">
-              <label class="field__label" for="app-icon">رابط صورة التطبيق <span class="opt">اختياري</span></label>
-              <input class="input" id="app-icon" name="entry.550049039" type="url" inputmode="url" dir="ltr" placeholder="https://…">
-              <p class="field__hint">أيقونة مربّعة أو صورة واضحة. بدونها يظهر التطبيق بأيقونة النظام الافتراضية.</p>
-            </div>
-            <div class="field field--wide">
-              <label class="field__label" for="app-desc">وصف التطبيق أو البرنامج <span class="req">مطلوب</span></label>
-              <textarea class="input textarea" id="app-desc" name="entry.237502138" rows="6" required placeholder="ما الذي يفعله التطبيق؟ لمن هو؟ ما الذي يميّزه؟"></textarea>
-              <p class="field__hint">هذا الوصف يظهر في صفحة التطبيق داخل المتجر، فاكتبه كما تحب أن يقرأه الناس.</p>
+            <div class="field">
+              <label class="field__label" for="app-name">اسم التطبيق أو البرنامج <span class="req">مطلوب</span></label>
+              <input class="input" id="app-name" name="fi-text-appName" type="text" autocomplete="off" required placeholder="مثال: El maestro">
             </div>
             <div class="field">
-              <label class="field__label" for="app-name">اسم التطبيق أو البرنامج</label>
-              <input class="input" id="app-name" name="entry.1994993510" type="text" autocomplete="off" placeholder="مثال: El maestro">
-            </div>
-            <div class="field">
-              <label class="field__label" for="app-dev">اسم المطوّر أو صاحب التطبيق</label>
-              <input class="input" id="app-dev" name="entry.10892596" type="text" autocomplete="name" placeholder="الاسم الذي يظهر تحت اسم التطبيق">
+              <label class="field__label" for="app-dev">اسم المطوّر أو صاحب التطبيق <span class="req">مطلوب</span></label>
+              <input class="input" id="app-dev" name="fi-text-developer" type="text" autocomplete="name" required placeholder="الاسم الذي يظهر تحت اسم التطبيق">
             </div>
             <fieldset class="field field--wide">
               <legend class="field__label">نوع التطبيق أو البرنامج</legend>
               <div class="choices">
-                <label class="choice"><input type="radio" name="entry.1131976324" value="تطبيق Android"><span><i class="fa-brands fa-android" aria-hidden="true"></i> تطبيق أندرويد</span></label>
-                <label class="choice"><input type="radio" name="entry.1131976324" value="رنامج Windows"><span><i class="fa-brands fa-windows" aria-hidden="true"></i> برنامج ويندوز</span></label>
-                <label class="choice"><input type="radio" name="entry.1131976324" value="أداة تعليمية"><span><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> أداة تعليمية</span></label>
-                <label class="choice"><input type="radio" name="entry.1131976324" value="لعبة"><span><i class="fa-solid fa-gamepad" aria-hidden="true"></i> لعبة</span></label>
-                <label class="choice"><input type="radio" name="entry.1131976324" value="اخرى"><span><i class="fa-solid fa-ellipsis" aria-hidden="true"></i> أخرى</span></label>
+                <label class="choice"><input type="radio" name="fi-radio-type" value="تطبيق أندرويد"><span><i class="fa-brands fa-android" aria-hidden="true"></i> تطبيق أندرويد</span></label>
+                <label class="choice"><input type="radio" name="fi-radio-type" value="برنامج ويندوز"><span><i class="fa-brands fa-windows" aria-hidden="true"></i> برنامج ويندوز</span></label>
+                <label class="choice"><input type="radio" name="fi-radio-type" value="أداة تعليمية"><span><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> أداة تعليمية</span></label>
+                <label class="choice"><input type="radio" name="fi-radio-type" value="لعبة"><span><i class="fa-solid fa-gamepad" aria-hidden="true"></i> لعبة</span></label>
+                <label class="choice"><input type="radio" name="fi-radio-type" value="أخرى"><span><i class="fa-solid fa-ellipsis" aria-hidden="true"></i> أخرى</span></label>
               </div>
             </fieldset>
             <div class="field field--wide">
-              <label class="field__label" for="app-email">البريد الإلكتروني للتواصل مع صاحب التطبيق</label>
-              <input class="input" id="app-email" name="entry.1656285964" type="email" inputmode="email" dir="ltr" autocomplete="email" placeholder="name@example.com">
-              <p class="field__hint">نستخدمه للرد على الطلب أو لسؤال عن الملف قبل النشر.</p>
+              <label class="field__label" for="app-desc">وصف التطبيق أو البرنامج <span class="req">مطلوب</span></label>
+              <textarea class="input textarea" id="app-desc" name="fi-text-description" rows="6" required placeholder="ما الذي يفعله التطبيق؟ لمن هو؟ ما الذي يميّزه؟"></textarea>
+              <p class="field__hint">هذا الوصف يظهر في صفحة التطبيق داخل المتجر، فاكتبه كما تحب أن يقرأه الناس.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <div class="form-section__head">
+            <h2>ملف التطبيق</h2>
+          </div>
+          <div class="form-grid">
+            <div class="field field--wide">
+              <label class="field__label" for="app-file">ملف التطبيق (APK أو مثبّت ويندوز) <span class="req">مطلوب</span></label>
+              <label class="dropzone" for="app-file" data-dropzone>
+                <i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i>
+                <span class="dropzone__title">اسحب الملف هنا أو اضغط للاختيار</span>
+                <span class="dropzone__hint">حتى ٢٥ ميجابايت للملف الواحد</span>
+                <input class="dropzone__input" id="app-file" name="fi-file-app" type="file" required>
+              </label>
+              <p class="field__hint" data-file-status>لم يُختر ملف بعد.</p>
+            </div>
+            <div class="field field--wide">
+              <label class="field__label" for="app-icon">صورة التطبيق أو أيقونته <span class="opt">اختياري</span></label>
+              <label class="dropzone dropzone--small" for="app-icon">
+                <i class="fa-solid fa-image" aria-hidden="true"></i>
+                <span class="dropzone__title">صورة مربّعة أو أيقونة واضحة</span>
+                <span class="dropzone__hint">PNG أو JPG</span>
+                <input class="dropzone__input" id="app-icon" name="fi-file-icon" type="file" accept="image/*">
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <div class="form-section__head">
+            <h2>التواصل</h2>
+          </div>
+          <div class="form-grid">
+            <div class="field field--wide">
+              <label class="field__label" for="app-email">بريدك الإلكتروني <span class="req">مطلوب</span></label>
+              <input class="input" id="app-email" name="fi-sender-email" type="email" inputmode="email" dir="ltr" autocomplete="email" required placeholder="name@example.com">
+              <p class="field__hint">نرد على هذا العنوان إن احتجنا سؤالًا قبل النشر.</p>
             </div>
           </div>
         </div>
@@ -149,19 +175,17 @@
             أرسل الطلب
           </button>
           <p class="form-actions__note">
-            الإرسال يفتح صفحة تأكيد من Google في تبويب جديد، وتبقى هذه الصفحة كما هي. إن ظهرت رسالة خطأ، ارجع وصحّح الحقول المطلوبة.
+            يُرسل الملف مع الطلب مرة واحدة. لا ترسل كلمات المرور أو بيانات الدفع.
           </p>
         </div>
-        <p class="form-status" data-submit-status role="status" hidden>
-          فُتحت صفحة التأكيد في تبويب جديد. إن لم تظهر، أوقف مانع النوافذ المنبثقة لهذا الموقع ثم أعد الإرسال.
-        </p>
+        <p class="form-status" data-submit-status role="status" hidden></p>
       </form>
 
       <aside class="submit-aside" aria-label="قبل أن ترسل">
         <div class="panel">
           <h2 class="aside-title"><i class="fa-solid fa-list-check" aria-hidden="true"></i> قبل أن ترسل</h2>
           <ul class="checklist">
-            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>رابط تحميل مباشر يعمل، ولا يطلب تسجيل دخول.</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>ملف التطبيق نفسه، بحجم أقل من ٢٥ ميجابايت.</span></li>
             <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>وصف يشرح ما يفعله التطبيق فعلًا، بلا مبالغة ولا وعود.</span></li>
             <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>صورة أو أيقونة واضحة — اختيارية، لكنها تسرّع النشر.</span></li>
             <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>أنك تملك حق نشر التطبيق أو البرنامج.</span></li>
@@ -172,7 +196,7 @@
           <h2 class="aside-title"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> كيف نراجع الطلب</h2>
           <ol class="steps">
             <li><span>نفتح الملف ونتأكد أنه يعمل كما وصفته.</span></li>
-            <li><span>نتحقق أن رابط التحميل يعمل وأن صاحبه يملك حق نشره.</span></li>
+            <li><span>نتأكد أن صاحب الطلب يملك حق نشر التطبيق.</span></li>
             <li><span>ننشره في المتجر ونضيفه إلى صفحته.</span></li>
           </ol>
           <p class="field__hint mt-4">لا نضيف كل ما يصلنا، وقد يُرفض طلب لا يستوفي هذه الشروط.</p>
@@ -236,12 +260,69 @@
 <script src="assets/app.js"></script>
 <script>
   (function () {
+    /* The Apps Script web app URL, ending in /exec. Set it when the deployment
+       exists; until then the page refuses to pretend it sent anything. */
+    var ENDPOINT = "";
+    var MAX_BYTES = 25 * 1024 * 1024;
+
     var form = document.querySelector("[data-submit-form]");
     var status = document.querySelector("[data-submit-status]");
-    if (!form || !status) return;
-    form.addEventListener("submit", function () {
-      /* The form posts to Google in a new tab; say so instead of faking a confirmation. */
+    var fileInput = document.getElementById("app-file");
+    var fileStatus = document.querySelector("[data-file-status]");
+    if (!form) return;
+
+    if (ENDPOINT) form.setAttribute("action", ENDPOINT);
+
+    function say(message, kind) {
+      if (!status) return;
+      status.textContent = message;
       status.hidden = false;
+      status.className = "form-status" + (kind ? " form-status--" + kind : "");
+    }
+
+    function human(bytes) {
+      if (bytes < 1024 * 1024) return Math.round(bytes / 1024) + " كيلوبايت";
+      return (bytes / (1024 * 1024)).toFixed(1) + " ميجابايت";
+    }
+
+    if (fileInput) {
+      fileInput.addEventListener("change", function () {
+        var f = fileInput.files && fileInput.files[0];
+        var box = fileInput.closest("[data-dropzone]");
+        if (box) box.classList.toggle("dropzone--filled", !!f);
+        if (!fileStatus) return;
+        if (!f) {
+          fileStatus.textContent = "لم يُختر ملف بعد.";
+          fileStatus.classList.remove("field__hint--error");
+          return;
+        }
+        if (f.size > MAX_BYTES) {
+          fileStatus.textContent = "الملف " + human(f.size) + "، والحد الأقصى ٢٥ ميجابايت. اختر ملفًا أصغر.";
+          fileStatus.classList.add("field__hint--error");
+        } else {
+          fileStatus.innerHTML = "<bdi>" + f.name.replace(/[<>&]/g, "") + "</bdi> — " + human(f.size);
+          fileStatus.classList.remove("field__hint--error");
+        }
+      });
+    }
+
+    form.addEventListener("submit", function (event) {
+      if (!ENDPOINT) {
+        event.preventDefault();
+        say("الاستقبال لم يُضبط بعد على هذه النسخة من الصفحة، فلم يُرسل شيء.", "error");
+        return;
+      }
+      var f = fileInput && fileInput.files && fileInput.files[0];
+      if (f && f.size > MAX_BYTES) {
+        event.preventDefault();
+        say("حجم الملف أكبر من الحد المسموح (٢٥ ميجابايت).", "error");
+        return;
+      }
+      /* A native form POST is the only path that reaches Apps Script reliably:
+         the browser follows the script's own confirmation page. */
+      say("جارٍ إرسال الطلب… قد يستغرق دقيقة مع ملف بهذا الحجم. لا تغلق الصفحة.");
+      var button = form.querySelector('button[type="submit"]');
+      if (button) button.disabled = true;
     });
   })();
 </script>

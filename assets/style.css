@@ -1405,3 +1405,30 @@ html.dark-mode .choice input:checked + span i { color: var(--brand-900); }
   .form-actions .btn { width: 100%; }
 }
 
+
+/* File picker --------------------------------------------------------------- */
+.dropzone {
+  display: grid;
+  justify-items: center;
+  gap: 0.35rem;
+  padding: var(--s-6) var(--s-4);
+  border: 1.5px dashed var(--border-strong);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.dropzone:hover { border-color: var(--gold-500); background: color-mix(in srgb, var(--gold-500) 8%, var(--surface)); }
+.dropzone i { font-size: 1.6rem; color: var(--accent-ink); }
+.dropzone__title { font-size: var(--fs-sm); font-weight: 600; color: var(--text); }
+.dropzone__hint { font-size: var(--fs-2xs); color: var(--text-muted); }
+.dropzone__input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.dropzone--small { padding: var(--s-4); }
+.dropzone--small i { font-size: 1.2rem; }
+.dropzone--filled { border-style: solid; border-color: color-mix(in srgb, var(--gold-500) 55%, var(--border)); background: color-mix(in srgb, var(--gold-500) 10%, var(--surface)); }
+.dropzone:focus-within { outline: 2px solid var(--focus); outline-offset: 2px; }
+.field__hint--error { color: #a4342b; font-weight: 600; }
+html.dark-mode .field__hint--error { color: #ff9d90; }
+.form-status--ok { border-color: color-mix(in srgb, #2f7d52 45%, var(--border)); background: color-mix(in srgb, #2f7d52 12%, var(--surface)); }
+.form-status--error { border-color: color-mix(in srgb, #a4342b 45%, var(--border)); background: color-mix(in srgb, #a4342b 10%, var(--surface)); }
