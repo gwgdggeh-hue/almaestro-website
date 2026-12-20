@@ -179,8 +179,29 @@
     var categoryChips = document.querySelector('[data-filter-group="category"]');
     var platformChips = document.querySelector('[data-filter-group="platform"]');
     var status = document.querySelector("[data-results-status]");
+    var tools = document.querySelector("[data-catalog-tools]");
+    var featured = document.querySelector("[data-featured]");
+    var featuredEmpty = document.querySelector("[data-featured-empty]");
+    var storeEmpty = document.querySelector("[data-empty-store]");
+    if (tools) tools.hidden = all.length === 0;
+    if (storeEmpty) storeEmpty.hidden = all.length > 0;
+    if (featured && featuredEmpty) {
+      if (all.length) {
+        all.slice(0, 3).forEach(function (app) { featured.appendChild(appCard(app)); });
+        featured.hidden = false;
+        featuredEmpty.hidden = true;
+      } else {
+        featured.hidden = true;
+        featuredEmpty.hidden = false;
+      }
+    }
+    ["android", "windows"].forEach(function (platform) {
+      var node = document.querySelector("[data-count-" + platform + "]");
+      if (!node) return;
+      var n = all.filter(function (a) { return a.platform === platform; }).length;
+      node.textContent = n ? n + " تطبيق" : "لا يوجد بعد";
+    });
     var emptyFiltered = document.querySelector("[data-empty-filtered]");
-    var emptyStore = document.querySelector("[data-empty-store]");
 
     if (searchInput) searchInput.value = state.q;
     if (sortSelect) sortSelect.value = state.sort;
@@ -250,7 +271,6 @@
       list.forEach(function (app) { grid.appendChild(appCard(app)); });
 
       var storeEmpty = all.length === 0;
-      if (emptyStore) emptyStore.hidden = !storeEmpty;
       if (emptyFiltered) emptyFiltered.hidden = storeEmpty || list.length > 0;
       grid.hidden = list.length === 0;
 
@@ -412,6 +432,7 @@
     { slug: "hadith", name: "حديث", icon: "fa-scroll" },
     { slug: "fiqh", name: "فقه", icon: "fa-scale-balanced" },
     { slug: "arabic", name: "لغة عربية", icon: "fa-feather-pointed" },
+    { slug: "adab", name: "أدب", icon: "fa-feather" },
     { slug: "history", name: "تاريخ", icon: "fa-landmark" }
   ];
 
