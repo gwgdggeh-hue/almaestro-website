@@ -35,6 +35,7 @@
      size: "18 MB",
      updated: "2026-12-20",
      license: "مجاني",
+    icon: "assets/icons/el-maestro.png",
      icon: "",
      screenshots: [],
      downloadUrl: "https://example.com/download",
@@ -54,6 +55,7 @@ window.MADAR_APPS = [
     version: "89.24.1",
     size: "21.6 MB",
     license: "مجاني",
+    icon: "assets/icons/el-maestro.png",
     updated: "2026-12-20",
     downloadUrl: "assets/apps/el-maestro.apk"
   }
