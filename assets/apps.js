@@ -35,6 +35,7 @@
      size: "18 MB",
      updated: "2026-12-20",
      license: "مجاني",
+    icon: "assets/icons/el-maestro.png",
      icon: "",
      screenshots: [],
      downloadUrl: "https://example.com/download",
@@ -42,4 +43,20 @@
      hidden: false
    }
    ========================================================================== */
-window.MADAR_APPS = [];
+window.MADAR_APPS = [
+  {
+    id: "el-maestro",
+    name: "El maestro",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "education",
+    summary: "تطبيق تعليمي في التاريخ",
+    description: "تطبيق تعليمي متاح للتحميل من مَدار.",
+    version: "89.24.1",
+    size: "21.6 MB",
+    license: "مجاني",
+    icon: "assets/icons/el-maestro.png",
+    updated: "2026-12-20",
+    downloadUrl: "assets/apps/el-maestro.apk"
+  }
+];
