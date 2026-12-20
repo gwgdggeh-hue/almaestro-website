@@ -22,7 +22,9 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "تفسير يجمع بين التفسير بالمأثور والاستدلال اللغوي والتحليل الأصولي، كثير الاستشهاد بالشعر.",
     source: "https://archive.org/details/bayan10-12",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "baydawi-anwar-al-tanzil",
@@ -32,7 +34,9 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "مختصر محرَّر في التفسير يجمع بين الإعراب والمعنى والبلاغة، شُرح في عشرات الحواشي.",
     source: "https://archive.org/details/tahirkhan576-23588",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "abu-hayyan-al-bahr",
@@ -42,7 +46,9 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "تفسير يعتني بالنحو واللغة والقراءات والبلاغة، من أوسع التفاسير اللغوية.",
     source: "https://archive.org/details/tahirkhan576-23591",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "ibn-ashur-tahrir-wa-tanwir",
@@ -52,7 +58,11 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "تفسير يجمع بين علوم البلاغة ومقاصد الشريعة والتحليل البياني، من أهم تفاسير القرن الرابع عشر.",
     source: "https://archive.org/details/AAlexandrina-025287",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/AAlexandrina-025287/025287%20-%20%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%20%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%88%D9%8A%D8%B1.pdf",
+    pdfName: "025287 - تفسير التحرير والتنوير.pdf"
   },
   {
     id: "qurtubi-jami-ahkam",
@@ -62,7 +72,12 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "تفسير يجمع معاني الآيات وأحكامها الفقهية ومذاهب العلماء فيها، مرجع في آيات الأحكام.",
     source: "https://archive.org/details/1_20260512_20260512_0602",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء 1–6",
+    pdfUrl: "https://archive.org/download/1_20260512_20260512_0602/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%201.pdf",
+    pdfName: "الجزء 1.pdf",
+    pdfFiles: ["https://archive.org/download/1_20260512_20260512_0602/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%201.pdf", "https://archive.org/download/1_20260512_20260512_0602/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%2010.pdf", "https://archive.org/download/1_20260512_20260512_0602/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%2011.pdf", "https://archive.org/download/1_20260512_20260512_0602/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%2012.pdf", "https://archive.org/download/1_20260512_20260512_0602/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%2013.pdf"]
   },
   {
     id: "zamakhshari-al-kashshaf",
@@ -73,7 +88,12 @@ window.MADAR_LIBRARY = [
     summary: "تفسير بلاغي يشرح وجوه الإعجاز وأسرار النظم القرآني، مع اعتزال ظاهر في مواضع.",
     source: "https://archive.org/details/AAlexandrina-146457",
     sourceLabel: "archive.org",
-    coverage: "الرابط يفتح الجزء الأول والثاني من العمل فقط."
+    coverage: "partial",
+    pdfLabel: "الجزءان 1–2",
+    pdfUrl: "https://archive.org/download/AAlexandrina-146457/146457_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A7%D9%88%D9%84_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%89_%D9%85%D9%86_%D8%A7%D9%84%D9%83%D8%B4%D8%A7%D9%81_%D8%B9%D9%86_%D8%AD%D9%82%D8%A7%D8%A6%D9%82_%D8%BA%D9%88%D8%A7%D9%85%D8%B6_%D8%A7%D9%84_%D9%84%D8%AA%D8%A3%D9%88%D9%8A%D9%84.pdf",
+    pdfName: "146457_الجزء_الاول_الثانى_من_الكشاف_عن_حقائق_غوامض_ال_لتأويل.pdf",
+    pdfFiles: ["https://archive.org/download/AAlexandrina-146457/146457_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A7%D9%88%D9%84_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%89_%D9%85%D9%86_%D8%A7%D9%84%D9%83%D8%B4%D8%A7%D9%81_%D8%B9%D9%86_%D8%AD%D9%82%D8%A7%D8%A6%D9%82_%D8%BA%D9%88%D8%A7%D9%85%D8%B6_%D8%A7%D9%84_%D9%84%D8%AA%D8%A3%D9%88%D9%8A%D9%84.pdf"],
+    coverage: "partial", coverageNote: "الرابط يفتح الجزء الأول والثاني من العمل فقط."
   },
   {
     id: "ibn-atiyya-al-muharrar",
@@ -83,7 +103,12 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "تفسير مغربي نفيس يجمع بين الرواية واللغة والقراءات، ويُنسب إلى منهجه النقدي لأقوال المفسرين.",
     source: "https://archive.org/details/20250822_20250822_2302",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء 1–3",
+    pdfUrl: "https://archive.org/download/20250822_20250822_2302/01_57554.pdf",
+    pdfName: "01_57554.pdf",
+    pdfFiles: ["https://archive.org/download/20250822_20250822_2302/01_57554.pdf", "https://archive.org/download/20250822_20250822_2302/01_69939s.pdf", "https://archive.org/download/20250822_20250822_2302/01_72411.pdf", "https://archive.org/download/20250822_20250822_2302/01_73651.pdf", "https://archive.org/download/20250822_20250822_2302/02_57555.pdf", "https://archive.org/download/20250822_20250822_2302/02_72412.pdf", "https://archive.org/download/20250822_20250822_2302/02_73652.pdf", "https://archive.org/download/20250822_20250822_2302/03_61452.pdf"]
   },
   {
     id: "ibn-kathir-tafsir",
@@ -93,7 +118,9 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "تفسير بالقرآن ثم بالسنة وأقوال السلف، مع تنقية الإسرائيليات وترجيح بين الأقوال، من أكثر التفاسير انتشارًا.",
     source: "https://archive.org/details/abdalnaser555_gmail_20140506_1711",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "jalalayn-tafsir",
@@ -103,7 +130,11 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "تفسير موجز محرَّر في غاية الاختصار، يقتصر على المعنى والإعراب، ويُقرأ في المبتدئين.",
     source: "https://archive.org/details/anouaroc",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/anouaroc/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D9%84%D9%8A%D9%86.pdf",
+    pdfName: "تفسير الجلالين.pdf"
   },
   {
     id: "saadi-taysir-al-karim",
@@ -113,7 +144,11 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "تفسير ميسّر بلفظ قريب وأسلوب مباشر، يعتني بالمعنى الإجمالي والفوائد دون تطويل.",
     source: "https://archive.org/details/tafser-alsa3di-1442",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/tafser-alsa3di-1442/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B3%D8%B9%D8%AF%D9%8A%20%D9%88%D8%A8%D8%AD%D8%A7%D8%B4%D9%8A%D8%AA%D9%87%20%D8%A7%D9%94%D8%B3%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D9%86%D8%B2%D9%88%D9%84%20%D9%88%D8%A8%D9%8A%D8%A7%D9%86%20%D8%BA%D8%B1%D9%8A%D8%A8%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%93%D9%86.pdf",
+    pdfName: "تفسير السعدي وبحاشيته أسباب النزول وبيان غريب القرآن.pdf"
   },
   {
     id: "tabari-jami-al-bayan",
@@ -123,7 +158,11 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "الجامع في التفسير بالمأثور، يجمع الأقوال والآثار عن السلف، ويُعدّ الأصل الذي بُنيت عليه كتب التفسير بعده.",
     source: "https://archive.org/details/talib-al-ilm-66a038ea-6f6f-4c80-8b4b-1a0f6d7aa5ae",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/talib-al-ilm-66a038ea-6f6f-4c80-8b4b-1a0f6d7aa5ae/talib-al-ilm-66a038ea-6f6f-4c80-8b4b-1a0f6d7aa5ae.pdf",
+    pdfName: "talib-al-ilm-66a038ea-6f6f-4c80-8b4b-1a0f6d7aa5ae.pdf"
   },
   {
     id: "ibn-jawzi-zad-al-masir",
@@ -133,7 +172,9 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "تفسير جامع لأقوال المفسرين مع اختيار وترجيح، وُضع ليكون زادًا لطالب التفسير.",
     source: "https://archive.org/details/tahirkhan576-23619",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "nasafi-madarik-al-tanzil",
@@ -143,7 +184,11 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "تفسير وسط يجمع بين الرواية والدراية، مع عناية بالإعراب وأسباب النزول.",
     source: "https://archive.org/details/menhagmuslim-book-18634-0e852aad05eb",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/menhagmuslim-book-18634-0e852aad05eb/vol-0001-id-32330-a2ac0b984f2812b20374.pdf",
+    pdfName: "vol-0001-id-32330-a2ac0b984f2812b20374.pdf"
   },
   {
     id: "razi-mafatih-al-ghayb",
@@ -153,7 +198,12 @@ window.MADAR_LIBRARY = [
     category: "tafsir",
     summary: "المعروف بالتفسير الكبير، يجمع علوم البلاغة والكلام ووجوه الإعجاز في آيات القرآن.",
     source: "https://archive.org/details/trazi00",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/trazi00/trazi00.pdf",
+    pdfName: "trazi00.pdf",
+    pdfFiles: ["https://archive.org/download/trazi00/trazi00.pdf", "https://archive.org/download/trazi00/trazi01.pdf", "https://archive.org/download/trazi00/trazi02.pdf", "https://archive.org/download/trazi00/trazi03.pdf"]
   },
   {
     id: "nawawi-arbain",
@@ -163,7 +213,9 @@ window.MADAR_LIBRARY = [
     category: "hadith",
     summary: "اثنان وأربعون حديثًا مختارة تجمع أصول الدين وقواعده، من أكثر الكتب انتشارًا في الحلقات.",
     source: "https://archive.org/details/40Nawawiah",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "nawawi-sharh-muslim",
@@ -173,7 +225,11 @@ window.MADAR_LIBRARY = [
     category: "hadith",
     summary: "شرح صحيح مسلم، يجمع معاني الحديث وفوائده ومسائل الفقه واللغة، من أدق الشروح.",
     source: "https://archive.org/details/anouaroc_hotmail_201607",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/anouaroc_hotmail_201607/%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%20%D8%B9%D9%84%D9%89%20%D9%85%D8%B3%D9%84%D9%85.pdf",
+    pdfName: "شرح النووي على مسلم.pdf"
   },
   {
     id: "ibn-majah-sunan",
@@ -183,7 +239,11 @@ window.MADAR_LIBRARY = [
     category: "hadith",
     summary: "أحد السنن الستة، يجمع أحاديث الأحكام مرتبة على الأبواب الفقهية.",
     source: "https://archive.org/details/1_20250811_20250811_1741",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/1_20250811_20250811_1741/%D8%B3%D9%86%D9%86-%D8%A7%D8%A8%D9%86-%D9%85%D8%A7%D8%AC%D9%87-%D8%B7.%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%86%D8%A7%D8%B4%D8%B1%D9%88%D9%86%20%281%29.pdf",
+    pdfName: "سنن-ابن-ماجه-ط.الرسالة-ناشرون (1).pdf"
   },
   {
     id: "darimi-sunan",
@@ -193,7 +253,11 @@ window.MADAR_LIBRARY = [
     category: "hadith",
     summary: "من كتب الحديث المسندة، مرتب على الأبواب، ويُعد من أوائل ما دُوّن في السنة.",
     source: "https://archive.org/details/20250811_20250811_1705",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/20250811_20250811_1705/%D9%85%D8%B3%D9%86%D8%AF-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1%D9%85%D9%8A-%D8%B7-%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9.pdf",
+    pdfName: "مسند-الدارمي-ط-الرسالة.pdf"
   },
   {
     id: "ibn-hibban-sahih",
@@ -203,7 +267,11 @@ window.MADAR_LIBRARY = [
     category: "hadith",
     summary: "صحيح مرتب على التقاسيم والأنواع، من كتب الحديث الصحيحة المعتمدة.",
     source: "https://archive.org/details/20240904_20240904_0233",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/20240904_20240904_0233/%D8%B5%D8%AD%D9%8A%D8%AD%20%D8%A7%D8%A8%D9%86%20%D8%AD%D8%A8%D8%A7%D9%86.pdf",
+    pdfName: "صحيح ابن حبان.pdf"
   },
   {
     id: "ibn-hajar-fath-al-bari",
@@ -213,7 +281,12 @@ window.MADAR_LIBRARY = [
     category: "hadith",
     summary: "أشهر شروح صحيح البخاري، يجمع شرح الحديث وفقهه وتراجم رجاله ومسائل اللغة.",
     source: "https://archive.org/details/2_20200203_20200203_1048",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء 1–6",
+    pdfUrl: "https://archive.org/download/2_20200203_20200203_1048/%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%B4%D8%B1%D8%AD%20%D8%B5%D8%AD%D9%8A%D8%AD%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%20%D8%AC%D9%84%D8%AF%201.pdf",
+    pdfName: "فتح الباري بشرح صحيح البخاري الريان جلد 1.pdf",
+    pdfFiles: ["https://archive.org/download/2_20200203_20200203_1048/%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%B4%D8%B1%D8%AD%20%D8%B5%D8%AD%D9%8A%D8%AD%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%20%D8%AC%D9%84%D8%AF%201.pdf", "https://archive.org/download/2_20200203_20200203_1048/%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%B4%D8%B1%D8%AD%20%D8%B5%D8%AD%D9%8A%D8%AD%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%20%D8%AC%D9%84%D8%AF%2010.pdf", "https://archive.org/download/2_20200203_20200203_1048/%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%B4%D8%B1%D8%AD%20%D8%B5%D8%AD%D9%8A%D8%AD%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%20%D8%AC%D9%84%D8%AF%2011.pdf", "https://archive.org/download/2_20200203_20200203_1048/%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%B4%D8%B1%D8%AD%20%D8%B5%D8%AD%D9%8A%D8%AD%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%20%D8%AC%D9%84%D8%AF%2012.pdf", "https://archive.org/download/2_20200203_20200203_1048/%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%B4%D8%B1%D8%AD%20%D8%B5%D8%AD%D9%8A%D8%AD%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%20%D8%AC%D9%84%D8%AF%2013.pdf", "https://archive.org/download/2_20200203_20200203_1048/%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%B4%D8%B1%D8%AD%20%D8%B5%D8%AD%D9%8A%D8%AD%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%20%D8%AC%D9%84%D8%AF%202.pdf", "https://archive.org/download/2_20200203_20200203_1048/%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%B4%D8%B1%D8%AD%20%D8%B5%D8%AD%D9%8A%D8%AD%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%20%D8%AC%D9%84%D8%AF%203.pdf", "https://archive.org/download/2_20200203_20200203_1048/%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%B4%D8%B1%D8%AD%20%D8%B5%D8%AD%D9%8A%D8%AD%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%20%D8%AC%D9%84%D8%AF%204.pdf"]
   },
   {
     id: "ahmad-musnad",
@@ -223,7 +296,9 @@ window.MADAR_LIBRARY = [
     category: "hadith",
     summary: "أكبر مسانيد الصحابة، رُتب على أسماء الرواة، وأصل من أصول السنة.",
     source: "https://archive.org/details/0158.-15172-15299_202206",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "tabrizi-mishkat",
@@ -233,7 +308,11 @@ window.MADAR_LIBRARY = [
     category: "hadith",
     summary: "كتاب جامع لأحاديث الأحكام والأخلاق، جمع بين مصابيح السنة وزيادات أضافها المصنف.",
     source: "https://archive.org/details/20200819_20200819_1016",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/20200819_20200819_1016/%D9%85%D8%B4%D9%83%D8%A7%D8%A9%20%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D8%AD%20%D8%AA%D8%A3%D9%84%D9%8A%D9%81%20%D8%A7%D9%84%D8%AE%D8%B7%D9%8A%D8%A8%20%D8%A7%D9%84%D8%AA%D8%A8%D8%B1%D9%8A%D8%B2%D9%8A%20%D8%AA%D8%AD%D9%82%D9%8A%D9%82%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%86%D8%A7%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D8%A7%D9%84%D8%A3%D9%84%D8%A8%D8%A7%D9%86%D9%8A.pdf",
+    pdfName: "مشكاة المصابيح تأليف الخطيب التبريزي تحقيق محمد ناصر الدين الألباني.pdf"
   },
   {
     id: "mawardi-al-ahkam-al-sultaniyya",
@@ -243,7 +322,11 @@ window.MADAR_LIBRARY = [
     category: "fiqh",
     summary: "كتاب في الفقه السياسي والإداري، يبحث في الإمامة والوزارة والولايات وأحكام الدواوين.",
     source: "https://archive.org/details/hm5515",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/hm5515/hm5515.pdf",
+    pdfName: "hm5515.pdf"
   },
   {
     id: "shafii-al-umm",
@@ -253,7 +336,9 @@ window.MADAR_LIBRARY = [
     category: "fiqh",
     summary: "كتاب الإمام الشافعي في الفقه والأصول، يجمع مسائل المذهب وأدلتها ومناظراته.",
     source: "https://archive.org/details/FiqhShafae",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "nawawi-al-majmu",
@@ -263,7 +348,9 @@ window.MADAR_LIBRARY = [
     category: "fiqh",
     summary: "أوسع شروح المهذب للشيرازي، يجمع الفقه الشافعي وأدلته وخلاف المذاهب.",
     source: "https://archive.org/details/217-3-1-27",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "malik-al-mudawwana",
@@ -273,7 +360,11 @@ window.MADAR_LIBRARY = [
     category: "fiqh",
     summary: "أصل من أصول الفقه المالكي، جمعت فيه مسائل مالك وأقواله على ترتيب الأبواب.",
     source: "https://archive.org/details/AAlexandrina-224181",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/AAlexandrina-224181/224181%20-%20%D8%A7%D9%84%D9%85%D8%AF%D9%88%D9%86%D8%A9%20%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89.pdf",
+    pdfName: "224181 - المدونة الكبرى.pdf"
   },
   {
     id: "ibn-qudama-al-mughni",
@@ -283,7 +374,12 @@ window.MADAR_LIBRARY = [
     category: "fiqh",
     summary: "أوسع كتب الفقه الحنبلي، يجمع المسائل وأدلتها وخلاف المذاهب، مرجع مقارن في الفقه.",
     source: "https://archive.org/details/01._20221011_202210",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء 1–6",
+    pdfUrl: "https://archive.org/download/01._20221011_202210/01.%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9.pdf",
+    pdfName: "01. كتاب الطهارة.pdf",
+    pdfFiles: ["https://archive.org/download/01._20221011_202210/01.%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9.pdf", "https://archive.org/download/01._20221011_202210/02.%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D8%AC1.pdf", "https://archive.org/download/01._20221011_202210/03.%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D8%AC2.pdf", "https://archive.org/download/01._20221011_202210/04.%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D8%AC3.pdf", "https://archive.org/download/01._20221011_202210/05.%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B2%D9%83%D8%A7%D8%A9.pdf", "https://archive.org/download/01._20221011_202210/06.%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AD%D8%AC.pdf", "https://archive.org/download/01._20221011_202210/07.%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%A8%D9%8A%D9%88%D8%B9.pdf", "https://archive.org/download/01._20221011_202210/08.%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B5%D9%84%D8%AD.pdf"]
   },
   {
     id: "marghinani-al-hidaya",
@@ -293,7 +389,12 @@ window.MADAR_LIBRARY = [
     category: "fiqh",
     summary: "متن فقهي حنفي مشهور يجمع المسائل وأدلتها، شرحه كثير من المتأخرين.",
     source: "https://archive.org/details/5_20200622_202006",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/5_20200622_202006/%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D9%8A%20%281%29.pdf",
+    pdfName: "الهداية شرح بداية المبتدي (1).pdf",
+    pdfFiles: ["https://archive.org/download/5_20200622_202006/%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D9%8A%20%281%29.pdf", "https://archive.org/download/5_20200622_202006/%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D9%8A%20%282%29.pdf", "https://archive.org/download/5_20200622_202006/%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D9%8A%20%283%29.pdf", "https://archive.org/download/5_20200622_202006/%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D9%8A%20%284%29.pdf", "https://archive.org/download/5_20200622_202006/%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D9%8A%20%285%29.pdf"]
   },
   {
     id: "ibn-abidin-radd-al-muhtar",
@@ -303,7 +404,12 @@ window.MADAR_LIBRARY = [
     category: "fiqh",
     summary: "حاشية فقهية حنفية جامعة، تُعدّ المرجع الأخير في المذهب عند المتأخرين.",
     source: "https://archive.org/details/3_20251123_20251123_2248",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء 1–6",
+    pdfUrl: "https://archive.org/download/3_20251123_20251123_2248/%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9%20%D8%B1%D8%AF%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%A7%D8%B1%20%D9%84%D8%A7%D8%A8%D9%86%20%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86%20%D9%88%D9%8A%D9%84%D9%8A%D9%87%20%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9%20%D9%82%D8%B1%D8%A9%20%D8%B9%D9%8A%D9%88%D9%86%20%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%A7%D8%B1%201.pdf",
+    pdfName: "حاشية رد المحتار لابن عابدين ويليه حاشية قرة عيون الأخيار 1.pdf",
+    pdfFiles: ["https://archive.org/download/3_20251123_20251123_2248/%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9%20%D8%B1%D8%AF%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%A7%D8%B1%20%D9%84%D8%A7%D8%A8%D9%86%20%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86%20%D9%88%D9%8A%D9%84%D9%8A%D9%87%20%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9%20%D9%82%D8%B1%D8%A9%20%D8%B9%D9%8A%D9%88%D9%86%20%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%A7%D8%B1%201.pdf", "https://archive.org/download/3_20251123_20251123_2248/%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9%20%D8%B1%D8%AF%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%A7%D8%B1%20%D9%84%D8%A7%D8%A8%D9%86%20%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86%20%D9%88%D9%8A%D9%84%D9%8A%D9%87%20%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9%20%D9%82%D8%B1%D8%A9%20%D8%B9%D9%8A%D9%88%D9%86%20%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%A7%D8%B1%202.pdf", "https://archive.org/download/3_20251123_20251123_2248/%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9%20%D8%B1%D8%AF%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%A7%D8%B1%20%D9%84%D8%A7%D8%A8%D9%86%20%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86%20%D9%88%D9%8A%D9%84%D9%8A%D9%87%20%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9%20%D9%82%D8%B1%D8%A9%20%D8%B9%D9%8A%D9%88%D9%86%20%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%A7%D8%B1%203.pdf", "https://archive.org/download/3_20251123_20251123_2248/%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9%20%D8%B1%D8%AF%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%A7%D8%B1%20%D9%84%D8%A7%D8%A8%D9%86%20%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86%20%D9%88%D9%8A%D9%84%D9%8A%D9%87%20%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9%20%D9%82%D8%B1%D8%A9%20%D8%B9%D9%8A%D9%88%D9%86%20%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%A7%D8%B1%204.pdf"]
   },
   {
     id: "nawawi-rawd-al-talibin",
@@ -313,7 +419,12 @@ window.MADAR_LIBRARY = [
     category: "fiqh",
     summary: "مختصر في الفقه الشافعي يحرر المسائل ويذكر الوجوه، من متون المذهب المعتمدة.",
     source: "https://archive.org/details/03-44492",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء 1–6",
+    pdfUrl: "https://archive.org/download/03-44492/00_44490.pdf",
+    pdfName: "00_44490.pdf",
+    pdfFiles: ["https://archive.org/download/03-44492/00_44490.pdf", "https://archive.org/download/03-44492/01_44490.pdf", "https://archive.org/download/03-44492/01_44490p.pdf", "https://archive.org/download/03-44492/02_44491.pdf"]
   },
   {
     id: "buhuti-kashshaf-al-qina",
@@ -323,7 +434,12 @@ window.MADAR_LIBRARY = [
     category: "fiqh",
     summary: "متن فقهي حنبلي جامع للمسائل والفروع، من المراجع المعتمدة في المذهب.",
     source: "https://archive.org/details/keame",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/keame/keame00.pdf",
+    pdfName: "keame00.pdf",
+    pdfFiles: ["https://archive.org/download/keame/keame00.pdf", "https://archive.org/download/keame/keame00p.pdf", "https://archive.org/download/keame/keame01.pdf", "https://archive.org/download/keame/keame02.pdf"]
   },
   {
     id: "zamakhshari-asas-al-balagha",
@@ -333,7 +449,9 @@ window.MADAR_LIBRARY = [
     category: "arabic",
     summary: "معجم لغوي في البلاغة، يبيّن المجاز والاستعارة والفرق بين المعاني الحقيقية والمجازية.",
     source: "https://archive.org/details/tahirkhan576-21568",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "ibn-malik-alfiyya",
@@ -343,7 +461,9 @@ window.MADAR_LIBRARY = [
     category: "arabic",
     summary: "أرجوزة ألفية في النحو والصرف، أصل من أصول تعليم العربية، شُرحت في مئات الشروح.",
     source: "https://archive.org/details/9_20260107_202601",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "ibn-hisham-awdah-al-masalik",
@@ -353,7 +473,12 @@ window.MADAR_LIBRARY = [
     category: "arabic",
     summary: "شرح على ألفية ابن مالك يجمع بين التوجيه النحوي والشواهد، من أوضح كتب النحو تعليمًا.",
     source: "https://archive.org/details/gs_20200124",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/gs_20200124/%D8%A3%D9%88%D8%B6%D8%AD%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%84%D9%83_BW.pdf",
+    pdfName: "أوضح المسالك_BW.pdf",
+    pdfFiles: ["https://archive.org/download/gs_20200124/%D8%A3%D9%88%D8%B6%D8%AD%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%84%D9%83_BW.pdf", "https://archive.org/download/gs_20200124/%D8%A3%D9%88%D8%B6%D8%AD%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%84%D9%83_C.pdf", "https://archive.org/download/gs_20200124/%D8%A3%D9%88%D8%B6%D8%AD%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%84%D9%83_FC.pdf", "https://archive.org/download/gs_20200124/%D8%A3%D9%88%D8%B6%D8%AD%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%84%D9%83_GS.pdf"]
   },
   {
     id: "firuzabadi-al-qamus",
@@ -363,7 +488,11 @@ window.MADAR_LIBRARY = [
     category: "arabic",
     summary: "معجم محرَّر جامع للغة، اختصره الفيروزآبادي من كتب اللغة، وشرحه الزبيدي في تاج العروس.",
     source: "https://archive.org/details/AAlexandrina-140355",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/AAlexandrina-140355/140355%20-%20%D8%A7%D9%84%D9%82%D8%A7%D9%85%D9%88%D8%B3%20%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7.pdf",
+    pdfName: "140355 - القاموس المحيط.pdf"
   },
   {
     id: "suyuti-al-muzhir",
@@ -373,7 +502,12 @@ window.MADAR_LIBRARY = [
     category: "arabic",
     summary: "كتاب في علوم اللغة العربية، يبحث في أصولها وفقهها وخصائصها وأثرها.",
     source: "https://archive.org/details/AlmuzhirS",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء 1، 2",
+    pdfUrl: "https://archive.org/download/AlmuzhirS/MuzhirS-00.pdf",
+    pdfName: "MuzhirS-00.pdf",
+    pdfFiles: ["https://archive.org/download/AlmuzhirS/MuzhirS-00.pdf", "https://archive.org/download/AlmuzhirS/MuzhirS-01.pdf", "https://archive.org/download/AlmuzhirS/MuzhirS-02.pdf"]
   },
   {
     id: "ibn-hisham-shudhur-al-dhahab",
@@ -383,7 +517,9 @@ window.MADAR_LIBRARY = [
     category: "arabic",
     summary: "شرح ماتن لغوي لابن هشام في النحو، يجمع القواعد بأمثلة وتدريبات، يستخدمه المتقدمون.",
     source: "https://archive.org/details/khaled_alridwany_182",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "khalil-al-ayn",
@@ -393,7 +529,11 @@ window.MADAR_LIBRARY = [
     category: "arabic",
     summary: "أول معجم عربي كامل، رُتّب على مخارج الحروف، وأصل من أصول المعاجم العربية.",
     source: "https://archive.org/details/hm4294",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/hm4294/hm4294.pdf",
+    pdfName: "hm4294.pdf"
   },
   {
     id: "abu-ubayda-majaz-al-quran",
@@ -403,7 +543,9 @@ window.MADAR_LIBRARY = [
     category: "arabic",
     summary: "أول كتاب في مجاز القرآن، يفسّر الألفاظ القرآنية من جهة اللغة والمجاز.",
     source: "https://archive.org/details/tahirkhan576-23630",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "none",
+    pdfLabel: "أجزاء متعددة"
   },
   {
     id: "ibn-kathir-al-bidaya",
@@ -414,7 +556,12 @@ window.MADAR_LIBRARY = [
     summary: "تاريخ عام يعتمد منهج المحدّثين في النقد، من بدء الخلق إلى عصر المصنف.",
     source: "https://archive.org/details/elshandawily14921",
     sourceLabel: "archive.org",
-    coverage: "الرابط يفتح الجزء السادس من العمل فقط."
+    coverage: "partial",
+    pdfLabel: "الجزء 6",
+    pdfUrl: "https://archive.org/download/elshandawily14921/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%20_%20%20%D8%A7%D9%84%D8%AD%D8%A7%D9%81%D8%B8%20%D8%A8%D9%86%20%D9%83%D8%AB%D9%8A%D8%B1%20%20_%20%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20.pdf",
+    pdfName: "البداية والنهاية  _  الحافظ بن كثير  _  الجزء السادس .pdf",
+    pdfFiles: ["https://archive.org/download/elshandawily14921/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%20_%20%20%D8%A7%D9%84%D8%AD%D8%A7%D9%81%D8%B8%20%D8%A8%D9%86%20%D9%83%D8%AB%D9%8A%D8%B1%20%20_%20%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20.pdf"],
+    coverage: "partial", coverageNote: "الرابط يفتح الجزء السادس من العمل فقط."
   },
   {
     id: "ibn-athir-al-kamil",
@@ -424,7 +571,12 @@ window.MADAR_LIBRARY = [
     category: "history",
     summary: "تاريخ عام من بدء الخليقة إلى العصر العباسي، جمع بين التاريخ والحوادث والتراجم.",
     source: "https://archive.org/details/kamilt09_202208",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء 1، 2، 3، 4، 7، 8",
+    pdfUrl: "https://archive.org/download/kamilt09_202208/%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%84%D8%A7%D8%A8%D9%86%20%D8%A7%D9%84%D8%A3%D8%AB%D9%8A%D8%B1/kamilt00.pdf",
+    pdfName: "الكامل في التاريخ لابن الأثير/kamilt00.pdf",
+    pdfFiles: ["https://archive.org/download/kamilt09_202208/%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%84%D8%A7%D8%A8%D9%86%20%D8%A7%D9%84%D8%A3%D8%AB%D9%8A%D8%B1/kamilt00.pdf", "https://archive.org/download/kamilt09_202208/%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%84%D8%A7%D8%A8%D9%86%20%D8%A7%D9%84%D8%A3%D8%AB%D9%8A%D8%B1/kamilt01.pdf", "https://archive.org/download/kamilt09_202208/%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%84%D8%A7%D8%A8%D9%86%20%D8%A7%D9%84%D8%A3%D8%AB%D9%8A%D8%B1/kamilt02.pdf", "https://archive.org/download/kamilt09_202208/%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%84%D8%A7%D8%A8%D9%86%20%D8%A7%D9%84%D8%A3%D8%AB%D9%8A%D8%B1/kamilt03.pdf"]
   },
   {
     id: "tabari-tarikh",
@@ -434,7 +586,12 @@ window.MADAR_LIBRARY = [
     category: "history",
     summary: "تاريخ الأمم والملوك، من أقدم المصادر التاريخية وأوسعها، يجمع الروايات بأسانيدها.",
     source: "https://archive.org/details/trm08_202504",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/trm08_202504/trm01.pdf",
+    pdfName: "trm01.pdf",
+    pdfFiles: ["https://archive.org/download/trm08_202504/trm01.pdf", "https://archive.org/download/trm08_202504/trm02.pdf", "https://archive.org/download/trm08_202504/trm03.pdf", "https://archive.org/download/trm08_202504/trm04.pdf"]
   },
   {
     id: "khatib-tarikh-baghdad",
@@ -444,7 +601,11 @@ window.MADAR_LIBRARY = [
     category: "history",
     summary: "تاريخ مدينة السلام، تراجم لعلماء بغداد ورواتها مع وصف للمدينة وحوادثها.",
     source: "https://archive.org/details/AAlexandrina-223771",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/AAlexandrina-223771/223771%20-%20%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%20%D8%A3%D9%88%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85.pdf",
+    pdfName: "223771 - تاريخ بغداد أو مدينة السلام.pdf"
   },
   {
     id: "dhahabi-siyar",
@@ -455,7 +616,12 @@ window.MADAR_LIBRARY = [
     summary: "تراجم أعلام النبلاء من الصحابة إلى عصر المصنف، من أوسع كتب التراجم وأجودها تحقيقًا.",
     source: "https://archive.org/details/BBib-Alex-08039",
     sourceLabel: "archive.org",
-    coverage: "الرابط يفتح الجزء السادس عشر من العمل فقط."
+    coverage: "partial",
+    pdfLabel: "الجزء 16",
+    pdfUrl: "https://archive.org/download/BBib-Alex-08039/%D8%B3%D9%8A%D8%B1_%D8%A3%D8%B9%D9%84%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D8%A8%D9%84%D8%A7%D8%A1_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_16_08039_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%B4%D9%85%D8%B3_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A8%D9%86.pdf",
+    pdfName: "سير_أعلام_النبلاء_الجزء_16_08039_الإمام_شمس_الدين_محمد_بن_أحمد_بن.pdf",
+    pdfFiles: ["https://archive.org/download/BBib-Alex-08039/%D8%B3%D9%8A%D8%B1_%D8%A3%D8%B9%D9%84%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D8%A8%D9%84%D8%A7%D8%A1_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_16_08039_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%B4%D9%85%D8%B3_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A8%D9%86.pdf"],
+    coverage: "partial", coverageNote: "الرابط يفتح الجزء السادس عشر من العمل فقط."
   },
   {
     id: "baladhuri-futuh-al-buldan",
@@ -465,7 +631,11 @@ window.MADAR_LIBRARY = [
     category: "history",
     summary: "كتاب في فتوح البلدان وخراجها وأحكامها، مصدر مبكر في تاريخ الفتح والجغرافيا الإدارية.",
     source: "https://archive.org/details/AAlexandrina-011858",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "complete",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/AAlexandrina-011858/011858%20-%20%D9%81%D8%AA%D9%88%D8%AD%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D8%A7%D9%86.pdf",
+    pdfName: "011858 - فتوح البلدان.pdf"
   },
   {
     id: "masudi-muruj-al-dhahab",
@@ -475,7 +645,12 @@ window.MADAR_LIBRARY = [
     category: "history",
     summary: "تاريخ جامع لأخبار الأمم والملوك والحضارات، من أهم المصادر التاريخية والاجتماعية.",
     source: "https://archive.org/details/003-004",
-    sourceLabel: "archive.org"
+    sourceLabel: "archive.org",
+    coverage: "partial",
+    pdfLabel: "أجزاء متعددة",
+    pdfUrl: "https://archive.org/download/003-004/001-002.pdf",
+    pdfName: "001-002.pdf",
+    pdfFiles: ["https://archive.org/download/003-004/001-002.pdf", "https://archive.org/download/003-004/003-004.pdf"]
   },
   {
     id: "ibn-khallikan-wafayat",
@@ -486,6 +661,10 @@ window.MADAR_LIBRARY = [
     summary: "تراجم للأعيان وأعلام الزمان مرتبة بالأسماء، من أهم كتب التراجم وأدقها.",
     source: "https://archive.org/details/ibn-khalkan-7",
     sourceLabel: "archive.org",
-    coverage: "الرابط يفتح الجزء السابع من العمل فقط."
+    coverage: "complete",
+    pdfLabel: "الجزء 7",
+    pdfUrl: "https://archive.org/download/ibn-khalkan-7/Ibn-Khalkan%207.pdf",
+    pdfName: "Ibn-Khalkan 7.pdf",
+    coverage: "partial", coverageNote: "الرابط يفتح الجزء السابع من العمل فقط."
   },
 ];
