@@ -118,7 +118,7 @@
     ]);
     var head = el("div", { class: "app-card__head" }, [
       iconBox,
-      el("div", {}, [title, el("p", { class: "app-card__dev", text: app.developer || "مطور مستقل" })])
+      el("div", {}, [title, el("p", { class: "app-card__dev", text: app.developer || "" })])
     ]);
 
     var tags = el("div", { class: "app-card__tags" }, [
@@ -357,7 +357,7 @@
     else heroIcon.appendChild(icon(platform.icon));
 
     root.querySelector("[data-detail-name]").textContent = app.name;
-    root.querySelector("[data-detail-dev]").textContent = app.developer || "مطور مستقل";
+    root.querySelector("[data-detail-dev]").textContent = app.developer || "";
     root.querySelector("[data-detail-summary]").textContent = app.summary || "";
     root.querySelector("[data-detail-badges]").appendChild(
       el("span", { class: "badge " + platform.badge }, [icon(platform.icon), platform.name])
