@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "0.4.4",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.4/madar-0.4.4.apk",
-  "size": 141538245,
-  "sha256": "2e33ede29ab63efd8aa0627034b44828ee68fda5e586ee3353d3de9e1acb1833",
+  "versionCode": 7,
+  "versionName": "0.4.3",
+  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/madar/madar.apk",
+  "size": 5798994,
+  "sha256": "152028fcdf735c5966a8d0d08506e5d634d48d59e13f9ac9dba5bbffd54a7cd3",
   "changelog": [
-    "التلاوات الكاملة مضمّنة داخل التطبيق، لتعمل بدون إنترنت"
+    "نسخة تشخيصية تُثبّت فوق 0.4.2 للتأكد من أن التطبيق يفتح"
   ]
 }
