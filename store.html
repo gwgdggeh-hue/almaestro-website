@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>المتجر — تطبيقات أندرويد وبرامج ويندوز | مَدار</title>
-<meta name="description" content="تصفّح تطبيقات أندرويد وبرامج ويندوز في مَدار، وابحث باسم التطبيق أو المطور، وصفِّ النتائج حسب النظام والتصنيف. كل تطبيق يُراجع قبل النشر.">
+<meta name="description" content="متجر مَدار: تطبيقات أندرويد وبرامج ويندوز تُراجع قبل النشر، مع بحث وتصفية حسب النظام والتصنيف.">
 <link rel="canonical" href="https://gwgdggeh-hue.github.io/almaestro-website/store.html">
 <meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c1d21" media="(prefers-color-scheme: dark)">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="مَدار | MADAR">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:title" content="المتجر — تطبيقات أندرويد وبرامج ويندوز | مَدار">
-<meta property="og:description" content="تصفّح تطبيقات أندرويد وبرامج ويندوز في مَدار، وابحث باسم التطبيق أو المطور، وصفِّ النتائج حسب النظام والتصنيف. كل تطبيق يُراجع قبل النشر.">
+<meta property="og:description" content="متجر مَدار: تطبيقات أندرويد وبرامج ويندوز تُراجع قبل النشر، مع بحث وتصفية حسب النظام والتصنيف.">
 <meta property="og:url" content="https://gwgdggeh-hue.github.io/almaestro-website/store.html">
 <meta property="og:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="مَدار — متجر التطبيقات والمكتبة التعليمية">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="المتجر — تطبيقات أندرويد وبرامج ويندوز | مَدار">
-<meta name="twitter:description" content="تصفّح تطبيقات أندرويد وبرامج ويندوز في مَدار، وابحث باسم التطبيق أو المطور، وصفِّ النتائج حسب النظام والتصنيف. كل تطبيق يُراجع قبل النشر.">
+<meta name="twitter:description" content="متجر مَدار: تطبيقات أندرويد وبرامج ويندوز تُراجع قبل النشر، مع بحث وتصفية حسب النظام والتصنيف.">
 <meta name="twitter:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -71,29 +71,63 @@
   </div>
 </header>
 <main id="main">
-  <div class="page-head">
+  <section class="store-hero">
     <div class="container">
-      <nav aria-label="مسار التنقل">
-        <ol class="breadcrumb">
-          <li><a href="index.html">الرئيسية</a></li>
-          <li aria-current="page">المتجر</li>
-        </ol>
-      </nav>
-      <h1>المتجر</h1>
-      <p>تطبيقات أندرويد وبرامج ويندوز راجعناها قبل النشر: لا روابط معطّلة، ولا محتوى مسروق، ولا وصف مبالغ فيه.</p>
+      <span class="eyebrow">المتجر</span>
+      <h1>تطبيقات وبرامج، <em>مراجَعة</em> قبل النشر</h1>
+      <p class="store-hero__lead">
+        لا نضيف كل ما يصلنا. نفتح التطبيق، نتأكد أن رابط التحميل يعمل وأن صاحبه يملك حق نشره، ثم ينشر هنا.
+      </p>
+      <form class="store-hero__search search search--lg" action="store.html" method="get" role="search">
+        <label class="sr-only" for="q">ابحث في المتجر</label>
+        <i class="fa-solid fa-magnifying-glass search__icon" aria-hidden="true"></i>
+        <input class="input" id="q" name="q" type="search" placeholder="ابحث باسم التطبيق أو المطور…" autocomplete="off" data-filter="q">
+      </form>
+      <div class="store-hero__trust">
+        <span><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> مراجعة قبل النشر</span>
+        <span><i class="fa-brands fa-android" aria-hidden="true"></i> أندرويد</span>
+        <span><i class="fa-brands fa-windows" aria-hidden="true"></i> ويندوز</span>
+      </div>
     </div>
-  </div>
+  </section>
 
-  <section class="section--tight" aria-labelledby="catalog-title">
-    <div class="container">
-      <h2 class="sr-only" id="catalog-title">قائمة التطبيقات</h2>
+  <div class="container">
+    <section class="featured" aria-labelledby="feat-title">
+      <div class="featured__head">
+        <h2 id="feat-title">مختارات المتجر</h2>
+        <span>أول ما يُعتمد يظهر هنا</span>
+      </div>
+      <div class="featured__body grid grid--apps" data-featured hidden></div>
+      <div class="featured__empty" data-featured-empty>
+        <span class="seal"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+        <h3>المكان محفوظ لأول تطبيق</h3>
+        <p>هذه المساحة للمختارات. تُملأ تلقائيًا حين يُعتمد أول تطبيق، دون أي تعديل على التصميم.</p>
+        <a class="btn btn--ghost btn--sm" href="https://docs.google.com/forms/d/e/1FAIpQLSflaHJIGbEhtZip6PhW0ZidCC1ifAKGcmTOhY6Q13h7xww1Qg/viewform?usp=sharing&ouid=100827571577331139700" target="_blank" rel="noopener noreferrer">قدّم تطبيقًا للاعتماد</a>
+      </div>
+    </section>
 
-      <div class="toolbar">
+    <div class="cat-strip">
+      <a class="cat-tile" href="store.html?platform=android">
+        <span class="cat-tile__icon"><i class="fa-brands fa-android" aria-hidden="true"></i></span>
+        <span><strong>تطبيقات أندرويد</strong><span data-count-android>لا يوجد بعد</span></span>
+      </a>
+      <a class="cat-tile" href="store.html?platform=windows">
+        <span class="cat-tile__icon"><i class="fa-brands fa-windows" aria-hidden="true"></i></span>
+        <span><strong>برامج ويندوز</strong><span data-count-windows>لا يوجد بعد</span></span>
+      </a>
+      <a class="cat-tile" href="library.html">
+        <span class="cat-tile__icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span>
+        <span><strong>المكتبة</strong><span>٦٤ عملًا بملفات PDF</span></span>
+      </a>
+    </div>
+
+    <section data-catalog-tools hidden aria-label="البحث والتصفية">
+      <div class="toolbar mt-8">
         <div class="toolbar__row">
           <div class="search">
-            <label class="sr-only" for="q">ابحث في المتجر</label>
+            <label class="sr-only" for="q2">ابحث في المتجر</label>
             <i class="fa-solid fa-magnifying-glass search__icon" aria-hidden="true"></i>
-            <input class="input" id="q" name="q" type="search" placeholder="ابحث باسم التطبيق أو المطور…" autocomplete="off" data-filter="q">
+            <input class="input" id="q2" type="search" placeholder="ابحث في التطبيقات…" autocomplete="off" data-filter="q2">
           </div>
           <label class="sr-only" for="sort">ترتيب النتائج</label>
           <select class="select" id="sort" data-filter="sort">
@@ -101,7 +135,6 @@
             <option value="name">الاسم (أ – ي)</option>
           </select>
         </div>
-
         <div class="toolbar__group">
           <span class="toolbar__label" id="platform-label">النظام</span>
           <div class="chips" role="group" aria-labelledby="platform-label" data-filter-group="platform">
@@ -110,7 +143,6 @@
             <button class="chip" type="button" data-value="windows" aria-pressed="false"><i class="fa-brands fa-windows" aria-hidden="true"></i> ويندوز</button>
           </div>
         </div>
-
         <div class="toolbar__group">
           <span class="toolbar__label" id="category-label">التصنيف</span>
           <div class="chips" role="group" aria-labelledby="category-label" data-filter-group="category"></div>
@@ -118,24 +150,10 @@
       </div>
 
       <div class="results-bar">
-        <p role="status" aria-live="polite" data-results-status>لا توجد تطبيقات منشورة بعد</p>
-        <a class="btn btn--ghost btn--sm" href="https://docs.google.com/forms/d/e/1FAIpQLSflaHJIGbEhtZip6PhW0ZidCC1ifAKGcmTOhY6Q13h7xww1Qg/viewform?usp=sharing&ouid=100827571577331139700" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-circle-plus" aria-hidden="true"></i> قدّم تطبيقك</a>
+        <p role="status" aria-live="polite" data-results-status></p>
       </div>
 
       <div class="grid grid--apps" data-app-grid></div>
-
-      <div class="empty" data-empty-store>
-        <div class="empty__icon"><i class="fa-solid fa-box-open" aria-hidden="true"></i></div>
-        <h3>لا توجد تطبيقات منشورة بعد</h3>
-        <p>
-          المتجر يعمل، لكن القائمة فارغة لأن كل تطبيق يمر بمراجعة قبل النشر.
-          قدّم تطبيقك أو برنامجك وسيظهر هنا بعد الموافقة.
-        </p>
-        <div class="empty__actions">
-          <a class="btn btn--accent" href="https://docs.google.com/forms/d/e/1FAIpQLSflaHJIGbEhtZip6PhW0ZidCC1ifAKGcmTOhY6Q13h7xww1Qg/viewform?usp=sharing&ouid=100827571577331139700" target="_blank" rel="noopener noreferrer">قدّم تطبيقك</a>
-          <a class="btn btn--ghost" href="index.html">العودة للرئيسية</a>
-        </div>
-      </div>
 
       <div class="empty" data-empty-filtered hidden>
         <div class="empty__icon"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></div>
@@ -145,15 +163,27 @@
           <button class="btn btn--ghost" type="button" data-reset-filters>إزالة التصفية</button>
         </div>
       </div>
+    </section>
 
-      <div class="ad-slot mt-10">
-        <span class="ad-slot__label">مساحة إعلانية</span>
-        <span class="ad-slot__note">تُفعّل بعد اعتماد شبكة إعلانات ومنطقة إعلانية معتمدة.</span>
+    <section class="store-empty" data-empty-store>
+      <span class="seal"><i class="fa-solid fa-box-open" aria-hidden="true"></i></span>
+      <h2>المتجر جاهز، والقائمة فارغة عمدًا</h2>
+      <p>
+        كل تطبيق يمر بمراجعة قبل ظهوره، ولهذا لا تجد أسماءً لم نتحقق منها.
+        حتى يصل أول تطبيق معتمد، المكتبة مفتوحة: ٦٤ عملًا في التفسير والحديث والفقه واللغة والأدب والتاريخ.
+      </p>
+      <div class="empty__actions">
+        <a class="btn btn--accent" href="https://docs.google.com/forms/d/e/1FAIpQLSflaHJIGbEhtZip6PhW0ZidCC1ifAKGcmTOhY6Q13h7xww1Qg/viewform?usp=sharing&ouid=100827571577331139700" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-circle-plus" aria-hidden="true"></i> قدّم تطبيقك</a>
+        <a class="btn btn--ghost" href="library.html">تصفّح المكتبة</a>
       </div>
-    </div>
-  </section>
-</main>
+    </section>
 
+    <div class="ad-slot mt-10">
+      <span class="ad-slot__label">مساحة إعلانية</span>
+      <span class="ad-slot__note">تُفعّل بعد اعتماد شبكة إعلانات ومنطقة إعلانية معتمدة.</span>
+    </div>
+  </div>
+</main>
 
 <footer class="site-footer">
   <div class="container">
