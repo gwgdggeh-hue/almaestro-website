@@ -1,10 +1,12 @@
 {
-  "versionCode": 8,
-  "versionName": "0.4.4",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.4b/madar-0.4.4b.apk",
-  "size": 141571369,
-  "sha256": "1f2a2aa89922810068f75775bb5268848a8f8d0b38c042f0ac84c240ec489dc5",
+  "versionCode": 9,
+  "versionName": "0.4.5",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.5/madar-0.4.5.apk",
+  "size": 215340400,
+  "sha256": "d6cbda552f77369b331c6d3d471a1d93b3c60b772479d148dce799230b589ac6",
   "changelog": [
-    "التلاوات الكاملة مضمّنة داخل التطبيق، لتعمل بدون إنترنت"
+    "مشغّل صوت جديد أُعيد بناؤه من الصفر",
+    "إعادة ترميز التلاوات بجودة أعلى",
+    "٤٤ سورة مختارة لكل قارئ، لخمسة قرّاء، تعمل بدون إنترنت"
   ]
 }
