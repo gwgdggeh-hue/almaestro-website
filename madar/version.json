@@ -1,13 +1,13 @@
 {
-  "versionCode": 5,
-  "versionName": "0.4.1",
+  "versionCode": 6,
+  "versionName": "0.4.2",
   "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/madar/madar.apk",
-  "size": 5765684,
-  "sha256": "d8955fb30d4b4af887d4aa0a6b1cb33bb60fbb94cfec9e627a15a5b41cf4019a",
+  "size": 5747334,
+  "sha256": "4d29bf9d5694dd0e18dfe2f676c9c5de4269339469a05f0f69eaed1f5fd18d5b",
   "changelog": [
     "إصلاح توقّف التطبيق عند أول تشغيل",
     "مظهر جديد مستوحى من الخلفيات: لكل قسم جوّه، ليل وفجر وزمرّد وغروب",
     "المصحف والأذكار على ورق فاتح لقراءة أوضح",
-    "تحديث التطبيق من داخل التطبيق"
+    "التحديث يقرأ البيان طازجًا ويتحقق من بصمة الملف قبل التثبيت"
   ]
 }
