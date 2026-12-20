@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تقديم تطبيق | مَدار</title>
+<meta name="description" content="قدّم تطبيق أندرويد أو برنامج ويندوز أو تطبيق ويب لنشره في مَدار: املأ بيانات التطبيق، ثم أرفق الملف في البريد وأرسله.">
+<link rel="canonical" href="https://gwgdggeh-hue.github.io/almaestro-website/submit.html">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1d21" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مَدار | MADAR">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="تقديم تطبيق | مَدار">
+<meta property="og:description" content="قدّم تطبيق أندرويد أو برنامج ويندوز أو تطبيق ويب لنشره في مَدار: املأ بيانات التطبيق، ثم أرفق الملف في البريد وأرسله.">
+<meta property="og:url" content="https://gwgdggeh-hue.github.io/almaestro-website/submit.html">
+<meta property="og:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="مَدار — متجر التطبيقات والمكتبة التعليمية">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تقديم تطبيق | مَدار">
+<meta name="twitter:description" content="قدّم تطبيق أندرويد أو برنامج ويندوز أو تطبيق ويب لنشره في مَدار: املأ بيانات التطبيق، ثم أرفق الملف في البريد وأرسله.">
+<meta name="twitter:image" content="https://gwgdggeh-hue.github.io/almaestro-website/assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>
+  /* Apply the saved theme before the first paint so dark mode never flashes. */
+  (function () {
+    var stored = null;
+    try { stored = localStorage.getItem("madar-theme"); } catch (e) {}
+    var dark = stored ? stored === "dark" : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    if (dark) document.documentElement.classList.add("dark-mode");
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/submit.css">
+</head>
+<body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html" aria-label="مَدار — الصفحة الرئيسية">
+      <span class="brand__cartouche">
+        <span class="brand__text">
+          <span class="brand__name">مَدار</span>
+          <span class="brand__latin">MADAR</span>
+        </span>
+      </span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="store.html">المتجر</a></li>
+        <li><a href="library.html">المكتبة</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="تفعيل الوضع الليلي" title="الوضع الليلي">
+        <i class="fa-solid fa-moon" data-theme-icon aria-hidden="true"></i>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="فتح القائمة">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="store-hero store-hero--submit">
+    <div class="container">
+      <nav aria-label="مسار التنقل">
+        <ol class="breadcrumb">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="store.html">المتجر</a></li>
+          <li aria-current="page">تقديم تطبيق</li>
+        </ol>
+      </nav>
+      <span class="eyebrow">تقديم تطبيق</span>
+      <h1>قدّم تطبيقك إلى <em>مَدار</em></h1>
+      <p class="store-hero__lead">
+        املأ بيانات تطبيقك هنا، ثم أرفق ملفه في البريد وأرسله. نفتح كل طلب ونتأكد أنه يعمل كما وصفته وأن صاحبه يملك حق نشره، ثم يُنشر في المتجر.
+      </p>
+      <div class="store-hero__trust">
+        <span><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> مراجعة قبل النشر</span>
+        <span><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> أندرويد وويندوز والويب</span>
+        <span><i class="fa-solid fa-envelope" aria-hidden="true"></i> الطلب يذهب إلى بريد المتجر</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container submit-layout">
+      <form class="submit-form panel" id="submit-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label class="field__label" for="app-name">اسم التطبيق أو البرنامج <span class="req">مطلوب</span></label>
+            <input class="input" id="app-name" name="appName" type="text" autocomplete="off" placeholder="مثال: El maestro">
+          </div>
+          <div class="field">
+            <label class="field__label" for="app-dev">اسم المطوّر أو صاحب التطبيق <span class="req">مطلوب</span></label>
+            <input class="input" id="app-dev" name="developer" type="text" autocomplete="name" placeholder="الاسم الذي يظهر تحت اسم التطبيق">
+          </div>
+
+          <fieldset class="field field--wide">
+            <legend class="field__label">نوع التطبيق أو البرنامج</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="type" value="أندرويد" checked><span><i class="fa-brands fa-android" aria-hidden="true"></i> أندرويد</span></label>
+              <label class="choice"><input type="radio" name="type" value="ويندوز"><span><i class="fa-brands fa-windows" aria-hidden="true"></i> ويندوز</span></label>
+              <label class="choice"><input type="radio" name="type" value="ويب"><span><i class="fa-solid fa-globe" aria-hidden="true"></i> ويب</span></label>
+              <label class="choice"><input type="radio" name="type" value="أخرى"><span><i class="fa-solid fa-ellipsis" aria-hidden="true"></i> أخرى</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field field--wide">
+            <label class="field__label" for="app-desc">وصف التطبيق أو البرنامج <span class="req">مطلوب</span></label>
+            <textarea class="input textarea" id="app-desc" name="description" rows="6" maxlength="1200" placeholder="ما الذي يفعله التطبيق؟ لمن هو؟ ما الذي يميّزه؟"></textarea>
+            <p class="field__hint">هذا الوصف يظهر في صفحة التطبيق داخل المتجر. الحد الأقصى ١٢٠٠ حرف.</p>
+          </div>
+
+          <div class="field field--wide">
+            <label class="field__label" for="app-email">بريد مقدّم الطلب <span class="req">مطلوب</span></label>
+            <input class="input" id="app-email" name="email" type="email" inputmode="email" dir="ltr" autocomplete="email" placeholder="name@example.com">
+            <p class="field__hint">نرد على هذا العنوان إن احتجنا سؤالًا قبل النشر.</p>
+          </div>
+        </div>
+
+        <div class="form-status" id="attach-note">
+          <strong>قبل الإرسال:</strong> سيفتح تطبيق البريد عندك وفيه كل إجاباتك جاهزة. أرفق ملف التطبيق (APK أو المثبّت) داخل البريد نفسه قبل أن تضغط إرسال.
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn--accent" type="submit">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            أرسل الطلب بالبريد
+          </button>
+          <p class="form-actions__note">
+            لا يحدث شيء على الموقع نفسه: الطلب يُرسل من بريدك إلى بريد المتجر.
+          </p>
+        </div>
+
+        <p class="form-status" id="status" role="status" hidden></p>
+      </form>
+
+      <aside class="submit-aside" aria-label="ما الذي نحتاجه منك">
+        <div class="panel">
+          <h2 class="aside-title"><i class="fa-solid fa-list-check" aria-hidden="true"></i> ما الذي نحتاجه منك</h2>
+          <ul class="checklist">
+            <li><i class="fa-solid fa-paperclip" aria-hidden="true"></i><span>أن تُرفق ملف التطبيق نفسه في البريد: APK لأندرويد، أو المثبّت لويندوز، أو رابط التطبيق إن كان ويب.</span></li>
+            <li><i class="fa-solid fa-copyright" aria-hidden="true"></i><span>أنك تملك حق نشر التطبيق أو البرنامج.</span></li>
+            <li><i class="fa-solid fa-align-right" aria-hidden="true"></i><span>وصف يشرح ما يفعله التطبيق فعلًا، بلا مبالغة ولا وعود.</span></li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h2 class="aside-title"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> كيف نراجع الطلب</h2>
+          <ol class="steps">
+            <li><span>نفتح الملف ونتأكد أنه يعمل كما وصفته.</span></li>
+            <li><span>نتأكد أن صاحب الطلب يملك حق النشر.</span></li>
+            <li><span>ننشره في المتجر ونضيفه إلى صفحته.</span></li>
+          </ol>
+          <p class="field__hint mt-4">لا نضيف كل ما يصلنا، وقد يُرفض طلب لا يستوفي هذه الشروط.</p>
+        </div>
+
+        <div class="panel panel--quiet">
+          <h2 class="aside-title"><i class="fa-solid fa-envelope" aria-hidden="true"></i> إن لم يفتح تطبيق البريد</h2>
+          <p class="mailto-fallback">
+            <span>أرسل نفس البيانات إلى:</span>
+            <a href="mailto:gwgdggeh@gmail.com?subject=%D8%AA%D9%82%D8%AF%D9%8A%D9%85%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82">gwgdggeh@gmail.com</a>
+          </p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <span class="brand__name">مَدار</span>
+        <p>متجر عربي للتطبيقات والبرامج المراجَعة، ومكتبة للمحتوى التعليمي.</p>
+      </div>
+      <div class="site-footer__cols">
+        <div>
+          <h3>المنصة</h3>
+          <ul>
+            <li><a href="store.html">المتجر</a></li>
+            <li><a href="library.html">المكتبة</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>المساهمة</h3>
+          <ul>
+            <li><a href="submit.html">تقديم تطبيق</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>قانوني</h3>
+          <ul>
+            <li><a href="privacy.html">سياسة الخصوصية</a></li>
+            <li><a href="contact.html">الإبلاغ عن محتوى</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© <span data-year>2026</span> مَدار. جميع الحقوق محفوظة.</p>
+      <p>تطوير وإشراف: محمود كليب</p>
+    </div>
+  </div>
+</footer>
+
+<a id="mail-link" href="mailto:gwgdggeh@gmail.com" hidden></a>
+<script src="assets/apps.js"></script>
+<script src="assets/library.js"></script>
+<script src="assets/app.js"></script>
+<script>
+  (function () {
+    var TO = "gwgdggeh@gmail.com";
+    var MAX_BODY = 1800;               /* some mail clients cut long mailto links */
+    var form = document.getElementById("submit-form");
+    var status = document.getElementById("status");
+    var link = document.getElementById("mail-link");
+    if (!form || !status || !link) return;
+
+    var fields = {
+      appName: document.getElementById("app-name"),
+      developer: document.getElementById("app-dev"),
+      description: document.getElementById("app-desc"),
+      email: document.getElementById("app-email")
+    };
+
+    function say(message, kind) {
+      status.textContent = message;
+      status.hidden = false;
+      status.className = "form-status" + (kind ? " form-status--" + kind : "");
+    }
+
+    function clearErrors() {
+      Object.keys(fields).forEach(function (k) {
+        fields[k].removeAttribute("aria-invalid");
+      });
+    }
+
+    function fail(field, message) {
+      field.setAttribute("aria-invalid", "true");
+      say(message, "error");
+      field.focus();
+      return false;
+    }
+
+    function typeValue() {
+      var checked = form.querySelector('input[name="type"]:checked');
+      return checked ? checked.value : "";
+    }
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      clearErrors();
+
+      var name = fields.appName.value.trim();
+      var dev = fields.developer.value.trim();
+      var desc = fields.description.value.trim();
+      var mail = fields.email.value.trim();
+
+      if (!name) return fail(fields.appName, "اكتب اسم التطبيق أو البرنامج.");
+      if (!dev) return fail(fields.developer, "اكتب اسم المطوّر أو صاحب التطبيق.");
+      if (!desc) return fail(fields.description, "اكتب وصفًا قصيرًا يشرح ما يفعله التطبيق.");
+      if (!mail || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) {
+        return fail(fields.email, "اكتب بريدًا إلكترونيًا صحيحًا للتواصل.");
+      }
+
+      var lines = [
+        "اسم التطبيق أو البرنامج: " + name,
+        "اسم المطوّر أو صاحب التطبيق: " + dev,
+        "نوع التطبيق أو البرنامج: " + (typeValue() || "غير محدد"),
+        "",
+        "وصف التطبيق أو البرنامج:",
+        desc,
+        "",
+        "بريد مقدّم الطلب: " + mail,
+        "",
+        "ملاحظة: أرفق ملف التطبيق (APK أو المثبّت) في هذا البريد قبل الإرسال."
+      ];
+
+      var body = lines.join("\n");
+      if (body.length > MAX_BODY) {
+        say("الوصف طويل على البريد. اختصره قليلًا ثم أعد المحاولة.", "error");
+        fields.description.focus();
+        return;
+      }
+
+      var url = "mailto:" + TO +
+        "?subject=" + encodeURIComponent("تقديم تطبيق: " + name) +
+        "&body=" + encodeURIComponent(body);
+
+      link.setAttribute("href", url);
+      link.click();
+
+      say("فُتح تطبيق البريد عندك وفيه كل الإجابات. لا تنسَ إرفاق ملف التطبيق قبل الإرسال.", "ok");
+    });
+  })();
+</script>
+</body>
+</html>
