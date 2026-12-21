@@ -542,7 +542,7 @@
       grid.hidden = list.length === 0;
       if (emptyAll) emptyAll.hidden = all.length > 0;
       if (emptyNone) emptyNone.hidden = all.length === 0 || list.length > 0;
-      if (status) status.textContent = all.length === 0 ? "لا توجد كتب بعد" : (list.length ? list.length + " عملًا" : "لا توجد نتائج مطابقة");
+      if (status) status.textContent = all.length === 0 ? "لا توجد روابط بعد" : (list.length ? list.length + " رابطًا" : "لا توجد نتائج مطابقة");
       var next = new URLSearchParams();
       if (state.q) next.set("q", state.q);
       if (state.category !== "all") next.set("category", state.category);
@@ -662,6 +662,103 @@
     });
   }
 
+  /* ---------- reader (full texts) ---------- */
+  function textBooks() {
+    var list = window.MADAR_TEXTS;
+    return Array.isArray(list) ? list : [];
+  }
+
+  function initReader() {
+    var root = document.querySelector("[data-reader-detail]");
+    if (!root) return;
+    var params = new URLSearchParams(window.location.search);
+    var id = params.get("id") || "";
+    var book = textBooks().filter(function (b) { return b && b.id === id; })[0];
+    var missing = document.querySelector("[data-reader-missing]");
+    var article = document.querySelector("[data-reader]");
+    if (!book) {
+      root.hidden = true;
+      if (missing) missing.hidden = false;
+      document.title = "النص غير موجود | مَدار";
+      return;
+    }
+    if (missing) missing.hidden = true;
+
+    var total = book.chunks || 1;
+    var n = parseInt(params.get("c") || "1", 10);
+    if (!(n >= 1 && n <= total)) n = 1;
+
+    document.title = book.title + " — " + book.author + " | مَدار";
+    var setText = function (sel, value) {
+      var node = document.querySelector(sel);
+      if (node) node.textContent = value;
+    };
+    setText("[data-reader-title]", book.title);
+    setText("[data-reader-meta]", book.author + (book.death ? " (ت " + book.death + ")" : "") + " · " + book.category);
+    setText("[data-reader-crumb]", book.title);
+    var src = document.querySelector("[data-reader-source]");
+    if (src && book.source) src.setAttribute("href", book.source);
+    var note = document.querySelector("[data-reader-note]");
+    if (note) {
+      if (book.note) { note.textContent = book.note; note.hidden = false; }
+      else { note.hidden = true; }
+    }
+
+    var position = total > 1 ? "الجزء " + n + " من " + total : "";
+    setText("[data-reader-position]", position);
+    setText("[data-reader-position-bottom]", position);
+    if (total > 1) {
+      ["[data-reader-nav-top]", "[data-reader-nav-bottom]"].forEach(function (sel) {
+        var nav = document.querySelector(sel);
+        if (nav) nav.hidden = false;
+      });
+    }
+    var link = function (sel, target) {
+      var a = document.querySelector(sel);
+      if (!a) return;
+      if (!target) { a.hidden = true; return; }
+      a.setAttribute("href", target);
+      a.hidden = false;
+    };
+    var base = "read.html?id=" + encodeURIComponent(id) + "&c=";
+    var prev = n > 1 ? base + (n - 1) : "";
+    var next = n < total ? base + (n + 1) : "";
+    link("[data-reader-prev]", prev);
+    link("[data-reader-prev-bottom]", prev);
+    link("[data-reader-next]", next);
+    link("[data-reader-next-bottom]", next);
+
+    var file = "assets/library-text/" + id + "/chunk-" + ("000" + n).slice(-3) + ".txt";
+    var showError = function (message) {
+      article.textContent = "";
+      var p = document.createElement("p");
+      p.className = "reader__status";
+      p.textContent = message;
+      article.appendChild(p);
+    };
+    if (!window.fetch) {
+      showError("تعذّر تحميل النص في هذا المتصفح. جرّب متصفحًا أحدث.");
+      return;
+    }
+    window.fetch(file).then(function (res) {
+      if (!res.ok) throw new Error("http " + res.status);
+      return res.text();
+    }).then(function (text) {
+      article.textContent = "";
+      var frag = document.createDocumentFragment();
+      text.split(/\n{2,}/).forEach(function (block) {
+        var value = block.trim();
+        if (!value) return;
+        var p = document.createElement("p");
+        p.textContent = value;
+        frag.appendChild(p);
+      });
+      article.appendChild(frag);
+    }).catch(function () {
+      showError("تعذّر تحميل النص. أعد تحميل الصفحة، وإن تكرر الأمر أبلغنا عبر صفحة التواصل.");
+    });
+  }
+
   /* ---------- boot ---------- */
   function boot() {
     initTheme();
@@ -671,6 +768,7 @@
     initDetail();
     initLibrary();
     initBook();
+    initReader();
     initSupport();
     document.querySelectorAll("[data-year]").forEach(function (node) {
       node.textContent = String(new Date().getFullYear());

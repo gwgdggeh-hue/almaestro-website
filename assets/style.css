@@ -1291,3 +1291,115 @@ html.dark-mode .cat-tile__icon { color: var(--gold-400); background: color-mix(i
   color: var(--text-muted);
   max-width: 62ch;
 }
+
+/* Library texts (full texts from Wikisource) -------------------------------- */
+.grid--texts { grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+.text-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  padding: var(--s-4);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+}
+.text-card__body { display: grid; gap: var(--s-2); }
+.text-card h3 { font-family: var(--font-display); font-size: var(--fs-lg); line-height: 1.5; margin: 0; }
+.text-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+.text-card__note { margin: 0; font-size: var(--fs-xs); color: var(--text-muted); line-height: var(--lh-snug); }
+.text-card .btn { align-self: flex-start; margin-block-start: auto; }
+
+.license-block {
+  display: flex;
+  gap: var(--s-3);
+  margin-block-start: var(--s-6);
+  padding: var(--s-4) var(--s-5);
+  border-radius: var(--r-lg);
+  background: color-mix(in srgb, var(--accent-500) 10%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent-500) 30%, var(--border));
+  font-size: var(--fs-sm);
+  line-height: var(--lh-snug);
+  text-align: start;
+}
+.license-block i { color: var(--accent-ink); margin-block-start: 0.25rem; }
+.license-block p { margin: 0 0 var(--s-2); }
+.license-block p:last-child { margin-block-end: 0; }
+.license-block__note { color: var(--text-muted); }
+
+/* Reader ------------------------------------------------------------------- */
+.container--reader { max-width: 46rem; }
+
+.reader-head { margin-block-end: var(--s-5); text-align: start; }
+.reader-head h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  line-height: 1.45;
+  margin: 0 0 var(--s-2);
+}
+.reader-head__meta { margin: 0 0 var(--s-2); color: var(--text-muted); font-size: var(--fs-sm); }
+.reader-head__links { margin: 0 0 var(--s-2); font-size: var(--fs-sm); }
+.reader-head__note {
+  margin: 0 0 var(--s-2);
+  padding: var(--s-3) var(--s-4);
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  background: var(--surface-2);
+  border-radius: var(--r-md);
+}
+.reader-head__licence {
+  margin: var(--s-3) 0 0;
+  padding: var(--s-3) var(--s-4);
+  font-size: var(--fs-xs);
+  line-height: 1.9;
+  color: var(--text-muted);
+  background: var(--surface-2);
+  border-radius: var(--r-md);
+}
+
+.reader {
+  font-family: "Amiri", "Noto Naskh Arabic", "Scheherazade New", "Traditional Arabic", "Times New Roman", serif;
+  font-size: clamp(1.15rem, 1.02rem + 0.5vw, 1.4rem);
+  line-height: 2.1;
+  text-align: justify;
+  text-align-last: right;
+  color: var(--text);
+  padding-block: var(--s-4);
+  overflow-wrap: break-word;
+  hyphens: none;
+}
+.reader p { margin: 0 0 1.05em; }
+.reader p:last-child { margin-block-end: 0; }
+.reader__status {
+  font-family: var(--font-ui);
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.reader-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  padding: var(--s-3) 0;
+  border-block: 1px solid var(--border);
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+.reader-nav--bottom { margin-block-start: var(--s-4); }
+.reader-nav__links { display: flex; gap: var(--s-2); }
+
+/* Licence name stays whole, and long-form text is not justified on phones ---- */
+.licence-name { white-space: nowrap; unicode-bidi: isolate; }
+@media (max-width: 40rem) {
+  .reader { text-align: start; text-align-last: auto; line-height: 2; }
+}
