@@ -1,12 +1,12 @@
 {
-  "versionCode": 10,
-  "versionName": "0.4.6",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.6/madar-0.4.6.apk",
-  "size": 215479664,
-  "sha256": "f26ca54fe935cb9c8ccb6af1826e98f70f0c3255f718ddcade2cd3690f7a2840",
+  "versionCode": 11,
+  "versionName": "0.4.7",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.7/madar-0.4.7.apk",
+  "size": 215615186,
+  "sha256": "59fa85e867ab3c3ec50a5e4c898367842926649e348e69ec5f2e146a984ac96d",
   "changelog": [
-    "أزرار التشغيل والتنقل تعمل الآن بشكل موثوق",
-    "تحسين الاستجابة عند التنقل بين السور وتغيير موضع التشغيل",
-    "إصلاح توقّف الصوت أثناء التشغيل"
+    "قفل السجادة: تُفتح الشاشة عند وقت الصلاة وتُغلق بعد تصوير سجادتك",
+    "إعدادات جديدة للقفل مع تنبيه واضح عند نقص الإذن",
+    "إصلاحات في شاشة الإعدادات"
   ]
 }
