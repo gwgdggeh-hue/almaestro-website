@@ -90,5 +90,28 @@ window.MADAR_TEXTS = [
     "chunks": 54,
     "bytes": 10738580,
     "indexUrl": "assets/library-text/majma-al-zawaid/index.json"
+  },
+  {
+    "id": "tahfat-al-atfal",
+    "title": "تحفة الأطفال في تجويد القرآن",
+    "author": "سليمان بن حسين الجمزوري",
+    "death": "1208هـ",
+    "category": "تجويد",
+    "source": "https://ar.wikisource.org/wiki/%D8%AA%D8%AD%D9%81%D8%A9_%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84",
+    "chunks": 1,
+    "bytes": 10576,
+    "indexUrl": "assets/library-text/tahfat-al-atfal/index.json",
+    "note": "نظم كامل: المقدمة والأبواب والخاتمة"
+  },
+  {
+    "id": "al-kalim-al-tayyib",
+    "title": "الكلم الطيب",
+    "author": "أحمد بن تيمية",
+    "death": "728هـ",
+    "category": "أذكار",
+    "source": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%83%D9%84%D9%85_%D8%A7%D9%84%D8%B7%D9%8A%D8%A8",
+    "chunks": 1,
+    "bytes": 106376,
+    "indexUrl": "assets/library-text/al-kalim-al-tayyib/index.json"
   }
 ];
