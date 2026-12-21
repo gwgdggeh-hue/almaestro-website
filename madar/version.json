@@ -1,11 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "0.4.13",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.13/madar-0.4.13.apk",
-  "size": 247188802,
-  "sha256": "9309f03ce0e7aa06adc2110fe0db0e292f11b329d4b444507804800ae44b9958",
+  "versionCode": 19,
+  "versionName": "0.4.15",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.15/madar-0.4.15.apk",
+  "size": 247220119,
+  "sha256": "3805655e5f5c6cb9c60fa4d9f48523b665e9c5905b0d1d7d1b06656c185d5f74",
   "changelog": [
-    "تلاوة مع مراجعة: يتابع التطبيق تلاوتك كلمة بكلمة ويحدد ما يحتاج مراجعة",
-    "يعمل بالكامل بدون إنترنت"
+    "عند أول تشغيل: التطبيق يطلب كل الأذونات واحدة واحدة، ولا يفتح قبل منحها"
   ]
 }
