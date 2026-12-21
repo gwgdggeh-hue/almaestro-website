@@ -1,12 +1,12 @@
 {
-  "versionCode": 15,
-  "versionName": "0.4.11",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.11/madar-0.4.11.apk",
-  "size": 216312433,
-  "sha256": "646bf5a98a162213f81145bb89434f8a1613d5937ac2bd2f84e370e7d028a627",
+  "versionCode": 16,
+  "versionName": "0.4.12",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.12/madar-0.4.12.apk",
+  "size": 216427189,
+  "sha256": "c5d1195bb5adeb8f734707ef04621c21fea7fa875b942312513dca0abd1b2071",
   "changelog": [
-    "أيقونة جديدة للتطبيق",
-    "إصلاح العلامة المائية في شاشة البداية",
+    "أيقونة جديدة بصورة شخصية",
+    "شاشة ترحيب جديدة بآية وشعار مَدار وزر «ابدأ الآن»، بدون علامة مائية",
     "إضافة قسم الرقية الشرعية وقسم الأحاديث"
   ]
 }
