@@ -615,6 +615,53 @@
     }
   }
 
+  /* ---------- support / copy ---------- */
+  function legacyCopy(text) {
+    return new Promise(function (resolve, reject) {
+      try {
+        var box = document.createElement("textarea");
+        box.value = text;
+        box.setAttribute("readonly", "");
+        box.style.position = "fixed";
+        box.style.top = "-1000px";
+        box.style.opacity = "0";
+        document.body.appendChild(box);
+        box.select();
+        box.setSelectionRange(0, text.length);
+        var ok = document.execCommand("copy");
+        document.body.removeChild(box);
+        ok ? resolve() : reject(new Error("copy failed"));
+      } catch (e) { reject(e); }
+    });
+  }
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+    }
+    return legacyCopy(text);
+  }
+
+  function initSupport() {
+    var buttons = document.querySelectorAll("[data-copy-btn]");
+    if (!buttons.length) return;
+    buttons.forEach(function (btn) {
+      var original = btn.innerHTML;
+      var timer = null;
+      btn.addEventListener("click", function () {
+        var value = String(btn.getAttribute("data-copy-btn") || "").replace(/\D/g, "");
+        if (!value) return;
+        copyText(value).then(function () {
+          btn.innerHTML = '<i class="fa-solid fa-check" aria-hidden="true"></i> تم النسخ';
+        }).catch(function () {
+          btn.innerHTML = "تعذّر النسخ";
+        }).then(function () {
+          if (timer) clearTimeout(timer);
+          timer = setTimeout(function () { btn.innerHTML = original; }, 2000);
+        });
+      });
+    });
+  }
+
   /* ---------- boot ---------- */
   function boot() {
     initTheme();
@@ -624,6 +671,7 @@
     initDetail();
     initLibrary();
     initBook();
+    initSupport();
     document.querySelectorAll("[data-year]").forEach(function (node) {
       node.textContent = String(new Date().getFullYear());
     });

@@ -1250,3 +1250,44 @@ html.dark-mode .cat-tile__icon { color: var(--gold-400); background: color-mix(i
 .store-empty .btn { margin-block-start: var(--s-2); }
 .store-hero .eyebrow, .page-head .eyebrow { color: var(--gold-400); }
 .store-hero .eyebrow::before { background: var(--gold-400); }
+
+/* Support / donation ------------------------------------------------------- */
+.support-list {
+  list-style: none;
+  margin: var(--s-5) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-3);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+}
+.support-item {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+  padding: var(--s-3) var(--s-4);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+.support-item__label {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+.support-item__number {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 1.0625rem;
+  letter-spacing: 0.05em;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  unicode-bidi: isolate;
+  padding-block: 0.1rem;
+}
+.support-item .btn { margin-inline-start: auto; }
+.support-note {
+  margin-block-start: var(--s-4);
+  text-align: start;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  max-width: 62ch;
+}
