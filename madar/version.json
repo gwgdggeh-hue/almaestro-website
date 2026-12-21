@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "0.4.15",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.15/madar-0.4.15.apk",
-  "size": 247220119,
-  "sha256": "3805655e5f5c6cb9c60fa4d9f48523b665e9c5905b0d1d7d1b06656c185d5f74",
+  "versionCode": 20,
+  "versionName": "0.4.16",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.16/madar-0.4.16.apk",
+  "size": 247200225,
+  "sha256": "c3f4c3258d91de8a4a98110a545d0d85dde4342143c839c96dfe2b5bdddafcf8",
   "changelog": [
-    "عند أول تشغيل: التطبيق يطلب كل الأذونات واحدة واحدة، ولا يفتح قبل منحها"
+    "قسم «عن المطوّر» في الإعدادات: الاسم والنسخة وزر تواصل على الرقم"
   ]
 }
