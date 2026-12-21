@@ -50,13 +50,13 @@ window.MADAR_APPS = [
     developer: "محمود كليب",
     platform: "android",
     category: "education",
-    summary: "تطبيق تعليمي في التاريخ",
-    description: "تطبيق تعليمي متاح للتحميل من مَدار.",
+    summary: "تطبيق تعليمي عربي في التاريخ للطلاب والمدرسين، مع متابعة الامتحانات والنتائج.",
+    description: "تطبيق تعليمي عربي في التاريخ: تجربة سهلة للطلاب والمدرسين، ومتابعة للامتحانات والنتائج، وأدوات تعليمية مساعدة.\n\nالإصدار الأول من تطبيق المايسترو.",
     version: "89.24.1",
-    size: "21.6 MB",
+    size: "21.7 MB",
+    updated: "2026-12-20",
     license: "مجاني",
     icon: "assets/icons/el-maestro.png",
-    updated: "2026-12-20",
     downloadUrl: "assets/apps/el-maestro.apk"
   }
 ];
