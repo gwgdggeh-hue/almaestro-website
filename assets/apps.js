@@ -18,6 +18,9 @@
      icon          optional  path or https URL, square image
      screenshots   optional  array of paths or https URLs
      downloadUrl   optional  https link; the card shows "التفاصيل" without it
+     manifest      optional  path to a live version.json; version, size and
+                             downloadUrl are read from it at page load, so the
+                             card never carries a version number typed by hand
      featured      optional  true to pin on the home page later
      hidden        optional  true to keep an entry unpublished
 
@@ -58,5 +61,17 @@ window.MADAR_APPS = [
     license: "مجاني",
     icon: "assets/icons/el-maestro.png",
     downloadUrl: "assets/apps/el-maestro.apk"
+  },
+  {
+    id: "madar",
+    name: "مدار",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "education",
+    summary: "القرآن والأذكار والصلوات في مكان واحد، يعمل دون إنترنت، ويصحّح تلاوتك كلمة بكلمة.",
+    description: "تطبيق مدار: المصحف والأذكار والصلوات في تطبيق واحد، يعمل دون اتصال بالإنترنت.\n\nفيه تصحيح التلاوة: تقرأ فيتبعك التطبيق كلمة بكلمة، ويعلّم بالخطأ إن غلطت أو نسيت.\n\nالإصدار والحجم ورابط التحميل تُقرأ من ملف الإصدار الحالي، فالكارت يعطي دائمًا أحدث نسخة.",
+    license: "مجاني",
+    icon: "assets/icons/madar.png",
+    manifest: "madar/version.json"
   }
 ];

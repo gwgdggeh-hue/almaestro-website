@@ -52,6 +52,31 @@
     var list = window.MADAR_APPS;
     return Array.isArray(list) ? list.filter(function (a) { return a && a.id && a.name && !a.hidden; }) : [];
   }
+  /* Decimal megabytes, the same unit the hand-written sizes use (21.7 MB). */
+  function formatSize(bytes) {
+    if (typeof bytes !== "number" || !isFinite(bytes) || bytes <= 0) return "";
+    return (bytes / 1000000).toFixed(1) + " MB";
+  }
+  /* An entry may point at a live version.json instead of carrying a version.
+     Its version, size and download link are read from that file at page load,
+     so publishing a build updates the card with nothing edited here. If the
+     file cannot be read the entry keeps no link rather than a stale one. */
+  function loadLiveApps() {
+    var jobs = apps().filter(function (a) { return a.manifest; }).map(function (app) {
+      return fetch(app.manifest, { cache: "no-cache" })
+        .then(function (res) { return res.ok ? res.json() : null; })
+        .then(function (data) {
+          if (!data) return;
+          if (data.versionName) app.version = String(data.versionName);
+          var size = formatSize(data.size);
+          if (size) app.size = size;
+          var url = safeUrl(data.apkUrl);
+          if (url) app.downloadUrl = url;
+        })
+        .catch(function () {});
+    });
+    return Promise.all(jobs);
+  }
 
   /* ---------- theme ---------- */
   function syncTheme() {
@@ -763,15 +788,18 @@
   function boot() {
     initTheme();
     initNav();
-    initHome();
-    initCatalog();
-    initDetail();
     initLibrary();
     initBook();
     initReader();
     initSupport();
     document.querySelectorAll("[data-year]").forEach(function (node) {
       node.textContent = String(new Date().getFullYear());
+    });
+    /* Catalog, home and detail read the live manifests first. */
+    loadLiveApps().then(function () {
+      initHome();
+      initCatalog();
+      initDetail();
     });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
