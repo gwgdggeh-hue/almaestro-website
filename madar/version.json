@@ -1,12 +1,12 @@
 {
-  "versionCode": 11,
-  "versionName": "0.4.7",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.7/madar-0.4.7.apk",
-  "size": 215615186,
-  "sha256": "59fa85e867ab3c3ec50a5e4c898367842926649e348e69ec5f2e146a984ac96d",
+  "versionCode": 13,
+  "versionName": "0.4.9",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.9/madar-0.4.9.apk",
+  "size": 215665065,
+  "sha256": "a74b40f6186d4fff2c7e627a5c4bc26103b5b92812c2f2d2e0076dd4d6176bd9",
   "changelog": [
-    "قفل السجادة: تُفتح الشاشة عند وقت الصلاة وتُغلق بعد تصوير سجادتك",
-    "إعدادات جديدة للقفل مع تنبيه واضح عند نقص الإذن",
-    "إصلاحات في شاشة الإعدادات"
+    "أيقونة جديدة",
+    "شاشة ترحيب بآية",
+    "التطبيق يطلب أذوناته بنفسه أول ما تفتحه"
   ]
 }
