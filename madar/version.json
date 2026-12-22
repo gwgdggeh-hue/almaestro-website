@@ -1,10 +1,10 @@
 {
-  "versionCode": 22,
-  "versionName": "0.4.18",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.18/madar-0.4.18.apk",
-  "size": 248673437,
-  "sha256": "aa8ac004b6888c3507a1539b40f3bce67422d0d3b4c5ad8473579f0c5b3b6fa2",
+  "versionCode": 23,
+  "versionName": "0.4.19",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.19/madar-0.4.19.apk",
+  "size": 248695889,
+  "sha256": "67072d878a9fe841beba33a44149d5c5a00ef3e17945ee11c44dcd636e5c2c7b",
   "changelog": [
-    "الأذان بثلاثة مؤذنين تختار بينهم وتسمعهم قبل ما تختار، وآية ثابتة على شاشة القفل تتغير كل يوم وتفتح على الآية نفسها"
+    "زرار تخطي في شاشة الأذونات، وإصلاح الشاشة اللي كانت تعلّق أو تفضل فاضية أول ما التطبيق يفتح"
   ]
 }
