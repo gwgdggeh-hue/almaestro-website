@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "0.4.16",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.16/madar-0.4.16.apk",
-  "size": 247200225,
-  "sha256": "c3f4c3258d91de8a4a98110a545d0d85dde4342143c839c96dfe2b5bdddafcf8",
+  "versionCode": 21,
+  "versionName": "0.4.17",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.17/madar-0.4.17.apk",
+  "size": 247245940,
+  "sha256": "81f6f7b32f85ab95e92ec774151bf426405be32a48cb89f91dd898ce1c24cc51",
   "changelog": [
-    "قسم «عن المطوّر» في الإعدادات: الاسم والنسخة وزر تواصل على الرقم"
+    "تحديث جديد من مدار"
   ]
 }
