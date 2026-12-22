@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "0.4.19",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.19/madar-0.4.19.apk",
-  "size": 248695889,
-  "sha256": "67072d878a9fe841beba33a44149d5c5a00ef3e17945ee11c44dcd636e5c2c7b",
+  "versionCode": 24,
+  "versionName": "0.4.20",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.20/madar-0.4.20.apk",
+  "size": 250171071,
+  "sha256": "f73e80d62109547fbd9bfcae333ac674edd50c335dd23bb440914f52ee2a052f",
   "changelog": [
-    "زرار تخطي في شاشة الأذونات، وإصلاح الشاشة اللي كانت تعلّق أو تفضل فاضية أول ما التطبيق يفتح"
+    "أزرار التخطي والإيقاف في الأذان، والأقسام بقت كلها في الصفحة الرئيسية، و١٠ كتب جديدة بدل الكتاب اللي مكان يعمل حاجة، وإصلاح تشغيل السور الطويلة"
   ]
 }
