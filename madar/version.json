@@ -1,10 +1,10 @@
 {
-  "versionCode": 28,
-  "versionName": "0.4.24",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.24/madar-0.4.24.apk",
-  "size": 252506474,
-  "sha256": "8efda0c1d24cb618d1a9a198aaa48c1a17c2eaf682201f5b3a3a2f7e28493854",
+  "versionCode": 29,
+  "versionName": "0.4.25",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.25/madar-0.4.25.apk",
+  "size": 252508105,
+  "sha256": "980f680ed5e8363b2f69eeeb3e83e0136700ff3cdc5685252238fbfa29921f99",
   "changelog": [
-    "ساعة المشغّل اتظبطت، ونشيد جديد في الأناشيد"
+    "إصلاح البقرة والسور الطويلة: بقت تشتغل بعد ما كانت تعلّق عند التحميل"
   ]
 }
