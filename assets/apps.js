@@ -73,16 +73,5 @@ window.MADAR_APPS = [
     license: "مجاني",
     icon: "assets/icons/madar.png",
     manifest: "madar/version.json"
-  },
-  {
-    id: "hayat",
-    name: "حياة",
-    developer: "محمود كليب",
-    platform: "android",
-    category: "games",
-    summary: "لعبة محاكاة حياة بالعربية: تبني حياتك قرار ورا قرار، وكل قرار بيغيّر اللي جاي.",
-    description: "لعبة محاكاة حياة بالعربية. بتبدأ من أول الطريق، وكل قرار بتاخده بيغيّر اللي جاي، وبتشوف نتيجته قدامك.\n\nالإصدار والحجم ورابط التحميل بتتقرا من ملف الإصدار الحالي، فالكارت بيدي دايمًا أحدث نسخة.",
-    icon: "assets/icons/hayat.png",
-    manifest: "hayat/version.json"
   }
 ];

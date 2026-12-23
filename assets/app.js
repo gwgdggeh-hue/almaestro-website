@@ -13,8 +13,7 @@
     { slug: "tools", name: "أدوات", icon: "fa-screwdriver-wrench" },
     { slug: "design", name: "تصميم", icon: "fa-palette" },
     { slug: "development", name: "برمجة", icon: "fa-code" },
-    { slug: "media", name: "صوت وفيديو", icon: "fa-play" },
-    { slug: "games", name: "ألعاب", icon: "fa-gamepad" }
+    { slug: "media", name: "صوت وفيديو", icon: "fa-play" }
   ];
   var PLATFORMS = {
     android: { name: "أندرويد", icon: "fa-brands fa-android", badge: "badge--android" },
