@@ -1,10 +1,10 @@
 {
-  "versionCode": 30,
-  "versionName": "0.4.26",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.26/madar-0.4.26.apk",
-  "size": 252525236,
-  "sha256": "6a7c78334950750e64c8034a78152ffa31587fc2847be7d03d7846502087fad8",
+  "versionCode": 33,
+  "versionName": "0.4.29",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.29/madar-0.4.29.apk",
+  "size": 270773073,
+  "sha256": "6fff0a11f7f596cebffd713bb8b4ab5b4fc2cc7dcd217abfd9e815cbf2a689d6",
   "changelog": [
-    "إصلاح البقرة والسور الطويلة، و١٠٠ خلفية جديدة مرسومة داخل التطبيق، وقسم أناشيد أوضح"
+    "فارس عباد اتضاف قارئ بخمسة عشر سورة جوّه التطبيق، واتظبط اتجاه شريط التقدّم، ورأس القايمة بقى ثابت"
   ]
 }
