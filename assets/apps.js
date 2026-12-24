@@ -73,5 +73,18 @@ window.MADAR_APPS = [
     license: "مجاني",
     icon: "assets/icons/madar.png",
     manifest: "madar/version.json"
+  },
+  {
+    id: "taadilati",
+    name: "تعديلاتي",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "tools",
+    summary: "مدير ملفات عربي ومحرر APK: تفتح التطبيقات وتعدّل ملفاتها وتوقّعها من الموبايل.",
+    description: "تعديلاتي مدير ملفات عربي كامل، ومحرر APK في نفس التطبيق.\n\nفي الملفات: عرض بشبكة أو قائمة، وبحث، وتحديد متعدد مع نسخ ونقل وإعادة تسمية وحذف، وإعادة تسمية بالجملة بمعاينة قبل التنفيذ، وفتح أرشيف zip و rar و 7z، وعارض ومحرر hex.\n\nوفي التطبيقات: تفتح ملف الـ APK وتشوف اللي جواه، وتفتح AndroidManifest.xml والتخطيطات كـ XML مقروء وتعدّلها، والتطبيق يعيد الترميز والتوقيع. وفيه كمان شاشة نصوص التطبيق ومفتش التطبيق.\n\nالإصدار والحجم ورابط التحميل تُقرأ من ملف الإصدار الحالي، فالكارت يعطي دائمًا أحدث نسخة.",
+    updated: "2026-12-25",
+    license: "مجاني",
+    icon: "assets/icons/taadilati.png",
+    manifest: "taadilati/version.json"
   }
 ];

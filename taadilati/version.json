@@ -1,0 +1,10 @@
+{
+  "versionCode": 30,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/taadilati-1.1.0/taadilati-1.1.0.apk",
+  "size": 3945926,
+  "sha256": "d6766d1487b8142ef8b3beb0785e4089336188088f1ee00a55dd09fe589c99b6",
+  "changelog": [
+    "مدير ملفات كامل: تحديد متعدد ونسخ ونقل وإعادة تسمية بالجملة، وعارض hex، ومحرر APK بيفتح المانيفست والتخطيطات ويعدّلها ويعيد توقيعها"
+  ]
+}
