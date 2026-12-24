@@ -85,6 +85,12 @@ window.MADAR_APPS = [
     updated: "2026-12-25",
     license: "مجاني",
     icon: "assets/icons/taadilati.png",
+    screenshots: [
+      "assets/screenshots/taadilati-1-files.png",
+      "assets/screenshots/taadilati-2-hex.png",
+      "assets/screenshots/taadilati-3-xml.png",
+      "assets/screenshots/taadilati-4-rar.png"
+    ],
     manifest: "taadilati/version.json"
   }
 ];
