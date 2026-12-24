@@ -1,10 +1,10 @@
 {
-  "versionCode": 37,
-  "versionName": "0.4.34",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.34/madar-0.4.34.apk",
-  "size": 271379398,
-  "sha256": "98332bfbe923bc1fb44e3313ff6afe791088e299233b7b373dea7c3d08d21ee1",
+  "versionCode": 35,
+  "versionName": "0.4.32",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.32/madar-0.4.32.apk",
+  "size": 270761805,
+  "sha256": "581b8f968b5db2b270aa6cc94f2f5a7ddc1ff9091c2b0bbf586d1a4248338e6c",
   "changelog": [
-    "قفل السجادة بقى يقولك لو مش هيظهر وليه، ومواعيده بقت شهر كامل، وفيه أول أنشودة في القسم"
+    "شاشة قفل السجادة: الكلام العربي بقى يظهر صح بدل المربعات الفاضية"
   ]
 }
