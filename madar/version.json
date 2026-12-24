@@ -1,10 +1,10 @@
 {
-  "versionCode": 34,
-  "versionName": "0.4.30",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.30/madar-0.4.30.apk",
-  "size": 270710661,
-  "sha256": "202ae7f9726f68c4e292c89334467ebab9c11c67d6e8002f1ee32593c72e2dbd",
+  "versionCode": 35,
+  "versionName": "0.4.32",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.32/madar-0.4.32.apk",
+  "size": 270761805,
+  "sha256": "581b8f968b5db2b270aa6cc94f2f5a7ddc1ff9091c2b0bbf586d1a4248338e6c",
   "changelog": [
-    "قفل السجادة بقى شاشة زرقاء فيها صورة السجادة. مفيش تأجيل ولا فتح تلقائي بعد خمس دقايق: التليفون ما يتفتحش غير لما تصوّر سجادتك بالكاميرا، وأول ما تصوّرها يتفتح على طول."
+    "شاشة قفل السجادة: الكلام العربي بقى يظهر صح بدل المربعات الفاضية"
   ]
 }
