@@ -72,6 +72,9 @@ window.MADAR_APPS = [
     description: "تطبيق مدار: المصحف والأذكار والصلوات في تطبيق واحد، يعمل دون اتصال بالإنترنت.\n\nفيه تصحيح التلاوة: تقرأ فيتبعك التطبيق كلمة بكلمة، ويعلّم بالخطأ إن غلطت أو نسيت.\n\nالإصدار والحجم ورابط التحميل تُقرأ من ملف الإصدار الحالي، فالكارت يعطي دائمًا أحدث نسخة.",
     license: "مجاني",
     icon: "assets/icons/madar.png",
+    screenshots: [
+      "assets/screenshots/madar-1-settings.png"
+    ],
     manifest: "madar/version.json"
   },
   {
