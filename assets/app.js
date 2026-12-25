@@ -544,7 +544,7 @@
         btn.addEventListener("click", function () { state.category = value; render(); });
         return btn;
       };
-      chips.appendChild(mk("all", "كل الأقسام", all.length));
+      chips.appendChild(mk("all", "كل الروابط", all.length));
       BOOK_CATEGORIES.forEach(function (cat) { chips.appendChild(mk(cat.slug, cat.name, counts[cat.slug] || 0)); });
     }
     if (searchInput) searchInput.addEventListener("input", function () { state.q = searchInput.value.trim(); render(); });
