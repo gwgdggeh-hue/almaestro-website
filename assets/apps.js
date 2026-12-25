@@ -165,6 +165,7 @@ window.MADAR_APPS = [
     description: "خطّي تطبيق لتصميم الخط العربي.\n\nملاحظة: البناء ده اتبنى واتوقّع واتفحص، لكنه لسه ما اتجرّبش على موبايل حقيقي، فلو حصلت مشكلة في التشغيل بلّغنا من صفحة التواصل.",
     updated: "2026-12-25",
     license: "مجاني",
+    icon: "assets/icons/khatti.png",
     manifest: "khatti/version.json"
   }
 ];
