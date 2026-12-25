@@ -128,5 +128,18 @@ window.MADAR_APPS = [
     license: "مجاني",
     icon: "assets/icons/safi.png",
     manifest: "safi/version.json"
+  },
+  {
+    id: "mafatih",
+    name: "مفاتيح وتوقيع",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "tools",
+    summary: "توقيع التطبيقات وإدارة مفاتيح التوقيع من الموبايل، من غير أي صلاحيات.",
+    description: "مفاتيح وتوقيع تطبيق لتوقيع التطبيقات وإدارة مفاتيح التوقيع من الموبايل.\n\nالتطبيق ما بيطلبش أي صلاحيات، وجواه شاشة تشخيص.\n\nملاحظة: البناء ده اتبنى واتوقّع واتفحص، لكنه لسه ما اتجرّبش على موبايل حقيقي، فلو حصلت مشكلة في التشغيل بلّغنا من صفحة التواصل.",
+    updated: "2026-12-25",
+    license: "مجاني",
+    icon: "assets/icons/mafatih.png",
+    manifest: "mafatih/version.json"
   }
 ];

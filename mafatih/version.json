@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/mafatih-1.0.0/mafatih-1.0.0.apk",
+  "size": 5341147,
+  "sha256": "19460d3210d5910a3b1e4ebadbf1bccddb6e94e49322f72bbc694f3944cdccd6",
+  "changelog": [
+    "الإصدار الأول: توقيع التطبيقات وإدارة مفاتيح التوقيع من الموبايل، من غير أي صلاحيات، ومعاه شاشة تشخيص"
+  ]
+}
