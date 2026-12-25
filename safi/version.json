@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/safi-1.0.0/safi-1.0.0.apk",
+  "size": 6073590,
+  "sha256": "ad62de89ade4decaaba7b95eebd5bd16f3effdab978e392fdc05f6d107a00679",
+  "changelog": [
+    "الإصدار الأول: تحسين تلقائي للصور، و١٨ فلتر، وقص وتدوير، وحفظ بجودة عالية، ويعمل بدون إنترنت"
+  ]
+}

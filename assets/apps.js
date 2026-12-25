@@ -115,5 +115,18 @@ window.MADAR_APPS = [
       "assets/screenshots/tomwar-4-password.png"
     ],
     manifest: "tomwar/version.json"
+  },
+  {
+    id: "safi",
+    name: "صافي",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "design",
+    summary: "حسّن جودة صورك وعدّلها: تحسين تلقائي، و١٨ فلتر، وقص وتدوير، وحفظ بجودة عالية.",
+    description: "صافي تطبيق لتحسين الصور وتعديلها: تحسين تلقائي للصورة بضغطة، و١٨ فلتر، وقص وتدوير، وحفظ بجودة عالية.\n\nبيعمل بدون إنترنت، وصورك ما بتخرجش من التليفون.\n\nملاحظة: البناء ده اتبنى واتوقّع واتفحص، لكنه لسه ما اتجرّبش على موبايل حقيقي، فلو حصلت مشكلة في التشغيل بلّغنا من صفحة التواصل.",
+    updated: "2026-12-25",
+    license: "مجاني",
+    icon: "assets/icons/safi.png",
+    manifest: "safi/version.json"
   }
 ];
