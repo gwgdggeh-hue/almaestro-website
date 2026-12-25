@@ -1,0 +1,10 @@
+{
+  "versionCode": 150,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/tomwar-1.5.0/tomwar-1.5.0.apk",
+  "size": 600539,
+  "sha256": "aa9f99be02973d5510ad0a9d62ed2dcf533f17a6d685aaef3d13f8279daba106",
+  "changelog": [
+    "ماسح مستندات كامل: تصوير بتصحيح الميل، وترتيب الصفحات، وتوقيع بالقلم، وحفظ PDF بمقاس A4 مع حماية بكلمة سر"
+  ]
+}

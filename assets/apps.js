@@ -92,5 +92,24 @@ window.MADAR_APPS = [
       "assets/screenshots/taadilati-4-rar.png"
     ],
     manifest: "taadilati/version.json"
+  },
+  {
+    id: "tomwar",
+    name: "طومار",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "productivity",
+    summary: "ماسح مستندات عربي: تصوّر الورقة، يصلّح الميل ويشيل الظل، وتطلع PDF نضيف.",
+    description: "طومار ماسح مستندات عربي: تصوّر الورقة بكاميرا الموبايل، والتطبيق يصلّح الميل ويشيل الظل ويبيّض الورق، وتطلع PDF نضيف.\n\nفي التحكم في الصورة: السطوع والتباين وبياض الورق وسواد الحبر، وألوان للورق والحبر. وفي ترتيب الصفحات وإضافة صفحات جديدة.\n\nوفي التوقيع: توقّع بالقلم على الصفحة قبل الحفظ، وتحفظ الملف PDF بمقاس A4، وتحميه بكلمة سر لو حبيت.\n\nالإصدار والحجم ورابط التحميل تُقرأ من ملف الإصدار الحالي، فالكارت يعطي دائمًا أحدث نسخة.",
+    updated: "2026-12-25",
+    license: "مجاني",
+    icon: "assets/icons/tomwar.png",
+    screenshots: [
+      "assets/screenshots/tomwar-1-home.png",
+      "assets/screenshots/tomwar-2-pages.png",
+      "assets/screenshots/tomwar-3-signature.png",
+      "assets/screenshots/tomwar-4-password.png"
+    ],
+    manifest: "tomwar/version.json"
   }
 ];
