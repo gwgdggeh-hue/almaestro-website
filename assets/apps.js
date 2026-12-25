@@ -185,5 +185,21 @@ window.MADAR_APPS = [
     manifest: "zakirat/version.json",
     featured: false,
     hidden: false
+  },
+  {
+    id: "hikayati",
+    name: "حكايتي",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "productivity",
+    summary: "بيسألك أسئلة عن حياتك بالصوت، ويحوّل حكايتك لكتاب تقدر تطبعه وتديه لأهلك.",
+    description: "«حكايتي» بيسألك ٣٦ سؤال عن حياتك، سؤال سؤال، بصوت مسموع. تحكي إجابتك، والتطبيق يحوّل كلامك نص تقدر تعدّله، وتسجّل صوتك كمان لو حبيت يفضل معاك.\n\n٩ فصول: من أنا، الطفولة، البيت والعيلة، المدرسة، الشغل والفلوس، الناس، أصعب يوم، أحلى يوم، اللي جاي.\n\nولما تخلص، بيجمع كل حاجة في كتاب: غلاف باسمك، وإهداء، وفهرس، وفصول. تطبعه أو تحفظه PDF وتديه لأهلك.\n\nكل حاجة على تليفونك: مفيش حساب، ومفيش رفع لأي سيرفر، والنسخ الاحتياطي مقفول.\n\nالإصدار 1.0.0، وهذا أول بناء يُنشر منه. تنبيه مهم: البناء اتبنى واتوقّع واتفحص، لكنه ما اتشغّلش على هاتف حقيقي بعد. لو ثبّتته وظهرت مشكلة، أبلغنا من صفحة التواصل.",
+    version: "1.0.0",
+    size: "630 KB",
+    updated: "2026-12-26",
+    license: "مجاني",
+    icon: "assets/icons/hikayati.png",
+    screenshots: ["assets/screenshots/hikayati-1-home.png", "assets/screenshots/hikayati-2-ask.png", "assets/screenshots/hikayati-3-book.png"],
+    manifest: "hikayati/version.json"
   }
 ];
