@@ -1,10 +1,11 @@
 {
-  "versionCode": 41,
-  "versionName": "0.4.38",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.38/madar-0.4.38.apk",
-  "size": 271386093,
-  "sha256": "c6fab63416f96319f2d6388b02dfb1687e4a7053e0b5abc7cdb8d737bf6e4f37",
+  "versionCode": 42,
+  "versionName": "0.4.39",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.39/madar-0.4.39.apk",
+  "size": 271778525,
+  "sha256": "dae8c81d142250d57aa64465b1b3ec0cff746c070001f2a3d20c93c4fb33f542",
   "changelog": [
+    "كارت المطور في الإعدادات: صورته واسمه وزرار تواصل معاه",
     "قفل السجادة بقى يقولك من الأول ليه مش شغال، بدل ما يسكت. لو مش هيشتغل هتعرف السبب على طول"
   ]
 }
