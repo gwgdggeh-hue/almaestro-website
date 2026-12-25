@@ -141,5 +141,30 @@ window.MADAR_APPS = [
     license: "مجاني",
     icon: "assets/icons/mafatih.png",
     manifest: "mafatih/version.json"
+  },
+  {
+    id: "cinema",
+    name: "سينما",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "media",
+    summary: "مشغّل فيديو بتحكم كامل.",
+    description: "سينما مشغّل فيديو بتحكم كامل.\n\nملاحظة: البناء ده اتبنى واتوقّع واتفحص، لكنه لسه ما اتجرّبش على موبايل حقيقي، فلو حصلت مشكلة في التشغيل بلّغنا من صفحة التواصل.",
+    updated: "2026-12-25",
+    license: "مجاني",
+    icon: "assets/icons/cinema.png",
+    manifest: "cinema/version.json"
+  },
+  {
+    id: "khatti",
+    name: "خطّي",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "design",
+    summary: "تصميم الخط العربي على الموبايل.",
+    description: "خطّي تطبيق لتصميم الخط العربي.\n\nملاحظة: البناء ده اتبنى واتوقّع واتفحص، لكنه لسه ما اتجرّبش على موبايل حقيقي، فلو حصلت مشكلة في التشغيل بلّغنا من صفحة التواصل.",
+    updated: "2026-12-25",
+    license: "مجاني",
+    manifest: "khatti/version.json"
   }
 ];
