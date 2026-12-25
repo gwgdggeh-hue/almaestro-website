@@ -1,10 +1,11 @@
 {
-  "versionCode": 30,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/taadilati-1.1.0/taadilati-1.1.0.apk",
-  "size": 3945926,
-  "sha256": "d6766d1487b8142ef8b3beb0785e4089336188088f1ee00a55dd09fe589c99b6",
+  "versionCode": 31,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/taadilati-1.1.1/taadilati-1.1.1.apk",
+  "size": 4306442,
+  "sha256": "2611b1da0a9f03fc70c07ee455de5ead7641c488b4246eae65147234d5312641",
   "changelog": [
+    "كارت المطور في الإعدادات: صورته واسمه وزرار تواصل بيفتح الاتصال على طول",
     "مدير ملفات كامل: تحديد متعدد ونسخ ونقل وإعادة تسمية بالجملة، وعارض hex، ومحرر APK بيفتح المانيفست والتخطيطات ويعدّلها ويعيد توقيعها"
   ]
 }
