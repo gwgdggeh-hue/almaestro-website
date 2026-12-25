@@ -184,7 +184,7 @@ window.MADAR_APPS = [
     screenshots: [],
     manifest: "zakirat/version.json",
     featured: false,
-    hidden: false
+    hidden: true
   },
   {
     id: "hikayati",
@@ -200,7 +200,8 @@ window.MADAR_APPS = [
     license: "مجاني",
     icon: "assets/icons/hikayati.png",
     screenshots: ["assets/screenshots/hikayati-1-home.png", "assets/screenshots/hikayati-2-ask.png", "assets/screenshots/hikayati-3-book.png"],
-    manifest: "hikayati/version.json"
+    manifest: "hikayati/version.json",
+    hidden: true
   },
   {
     id: "qofl",
@@ -213,6 +214,7 @@ window.MADAR_APPS = [
     license: "مجاني",
     icon: "assets/icons/qofl.png",
     screenshots: ["assets/screenshots/qofl-1.png", "assets/screenshots/qofl-2.png", "assets/screenshots/qofl-3.png"],
-    manifest: "qofl/version.json"
+    manifest: "qofl/version.json",
+    hidden: true
   },
 ];
