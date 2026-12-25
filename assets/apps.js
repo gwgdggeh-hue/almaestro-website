@@ -167,5 +167,23 @@ window.MADAR_APPS = [
     license: "مجاني",
     icon: "assets/icons/khatti.png",
     manifest: "khatti/version.json"
+  },
+  {
+    id: "zakirat",
+    name: "ذاكرة المكان",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "media",
+    summary: "سجّل صوتك وانت واقف في مكان، والتطبيق يسمّعك الذكرى لما ترجع المكان ده.",
+    description: "المكان بيحفظ اللي حصل فيه. تسجّل صوتك وانت واقف في مكان بتحبه، والصوت يفضل معلّق بالمكان بنطاق تحدده.\n\nلما ترجع المكان، التطبيق يحس إنك دخلت النطاق ويشغّل الصوت لوحده أو ينبهك. الخريطة جواه، والتسجيلات كلها على تليفونك من غير حساب ولا سيرفر.\n\nتقدر تصدّر أي ذكرى كبطاقة وتبعتها لحد، وهو يستوردها وتظهر على خريطته.",
+    version: "1.0.0",
+    size: "183 KB",
+    updated: "2026-12-26",
+    license: "مجاني",
+    icon: "assets/icons/zakirat.png",
+    screenshots: [],
+    manifest: "zakirat/version.json",
+    featured: false,
+    hidden: false
   }
 ];
