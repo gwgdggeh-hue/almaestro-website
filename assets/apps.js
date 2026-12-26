@@ -322,6 +322,7 @@ window.MADAR_APPS = [
     size: "18.4 MB",
     updated: "2026-12-26",
     license: "مجاني",
+    icon: "assets/icons/soutelbeit.png",
     screenshots: [],
     manifest: "soutelbeit/version.json",
     developerNote: "التطبيق بيدي رد اكتشاف غير مشفّر، فوجود الغرفة والبورت بيتشاف على الواي فاي. كود الاقتران بيتحفظ من غير تشفير على التليفون اللي بيسمع. ومفيش حاجة من دي اتجرّبت على جهاز حقيقي لسه.",
