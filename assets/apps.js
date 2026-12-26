@@ -267,5 +267,25 @@ window.MADAR_APPS = [
     screenshots: ["assets/screenshots/microbus-1-menu.png", "assets/screenshots/microbus-2-play.png", "assets/screenshots/microbus-3-haggle.png", "assets/screenshots/microbus-4-over.png"],
     manifest: "microbus/version.json",
     hidden: true
-  }
+  },
+  {
+    id: "emtaheni",
+    name: "امتحنّي",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "education",
+    summary: "صوّر صفحة من أي كتاب، والتطبيق يقراها ويكتب لك أسئلة تختبر نفسك بيها.",
+    description: "امتحنّي تطبيق مذاكرة: تصوّر صفحة من أي كتاب، والتطبيق يقرا النص العربي منها ويكتب لك أسئلة عليها، تجاوبها سؤال ورا سؤال، وتشوف نتيجتك وليه كل إجابة صح أو غلط.\n\nفيه كمان مكتبة نماذج: ٧٨ صفحة جاهزة في الأحياء والفيزياء والكيمياء والتاريخ واللغة العربية وغيرها، كل واحدة بأسئلتها، وتشتغل من غير إنترنت ومن غير أي إعداد.\n\nوفيه مولّد أسئلة محلي: الصق نص أي صفحة وهو يطلع لك أسئلة منها من غير مفتاح ومن غير إنترنت.\n\nقراءة الصورة بتحتاج مفتاح مجاني من جوجل (Gemini) تحطه مرة واحدة في الإعدادات، ويفضل على تليفونك. من غير المفتاح، المكتبة ولصق النص شغالين عادي.\n\nبلا إعلانات، وبلا حساب. الإصدار الحالي 1.0.1.\n\nتنبيه: البناء ده اتبنى واتوقّع واتفحص، لكنه ما اتشغّلش على هاتف حقيقي بعد.",
+    updated: "2026-12-26",
+    license: "مجاني",
+    icon: "assets/icons/emtaheni.png",
+    screenshots: [
+      "assets/screenshots/emtaheni-1-home.png",
+      "assets/screenshots/emtaheni-2-review.png",
+      "assets/screenshots/emtaheni-3-quiz.png",
+      "assets/screenshots/emtaheni-4-result.png"
+    ],
+    manifest: "emtaheni/version.json",
+    hidden: true
+  },
 ];
