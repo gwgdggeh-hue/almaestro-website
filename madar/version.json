@@ -1,11 +1,11 @@
 {
-  "versionCode": 42,
-  "versionName": "0.4.39",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.39/madar-0.4.39.apk",
-  "size": 271778525,
-  "sha256": "dae8c81d142250d57aa64465b1b3ec0cff746c070001f2a3d20c93c4fb33f542",
+  "versionCode": 43,
+  "versionName": "0.4.40",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/madar-0.4.40/madar-0.4.40.apk",
+  "size": 271744352,
+  "sha256": "13335f46aa1e10b40923ad0a8b1ea8b1e043ec516a31c3f5fe0d43e82ddc2ec9",
   "changelog": [
-    "كارت المطور في الإعدادات: صورته واسمه وزرار تواصل معاه",
-    "قفل السجادة بقى يقولك من الأول ليه مش شغال، بدل ما يسكت. لو مش هيشتغل هتعرف السبب على طول"
+    "إصلاحات في قفل الصلوات: بيتسلّح صح لما مفيش مدينة محفوظة، والمفتاح مبقى يقول شغّال على جدول فاضي، واللي ما ظبّطش القفل بقى بيتقاله إنه محتاج يظبّطه.",
+    "كارت الإعدادات بقى بيقول إذا كان المنبّه الدقيق مسموح على التليفون."
   ]
 }
