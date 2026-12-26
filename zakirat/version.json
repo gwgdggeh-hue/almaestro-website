@@ -1,8 +1,10 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/zakirat-1.0.0/zakirat-1.0.0.apk",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/zakirat-1.0.1/zakirat-1.0.1.apk",
   "size": 187351,
-  "sha256": "0cd58505580d25d1a584debdd1c4518735e17c953849d922882ec91d3175f0c1",
-  "changelog": ["الإصدار الأول: سجّل صوتك وانت واقف في مكان، والتطبيق يشغّل الذكرى لما ترجع المكان"]
+  "sha256": "aaaa0a6c21dc097d1ccdb7a36dbc82963f2e3b5f303a4f90f1dd04d172c903ff",
+  "changelog": [
+    "الإصدار 1.0.1: طلبات الخريطة بقت باسم التطبيق ورابط المتجر بدل أي اسم شخصي، وشيلنا إذن WAKE_LOCK اللي مش مستخدم"
+  ]
 }
