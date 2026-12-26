@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/alwaraq-1.0.0/alwaraq-1.0.0.apk",
+  "size": 1320772,
+  "sha256": "d619bd4e240b81a7a9622d82653d3b090e0a8eacf82ed7d2ec1d632b8734ba1b",
+  "changelog": [
+    "الإصدار الأول: ١٦ ورقة حكومية، لكل واحدة مستنداتها وخطواتها ومكانها ومدتها ورسومها بالتفصيل ومصادرها بتاريخ المراجعة، وشغّال أوفلاين بالكامل."
+  ]
+}
