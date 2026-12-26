@@ -201,7 +201,7 @@ window.MADAR_APPS = [
     updated: "2026-12-26",
     license: "مجاني",
     icon: "assets/icons/hikayati.png",
-    screenshots: ["assets/screenshots/hikayati-1-home.png", "assets/screenshots/hikayati-2-ask.png", "assets/screenshots/hikayati-3-book.png"],
+    screenshots: ["assets/screenshots/hikayati-2-ask.png", "assets/screenshots/hikayati-3-book.png"],
     manifest: "hikayati/version.json",
     hidden: true
   },
