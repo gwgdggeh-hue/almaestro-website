@@ -304,7 +304,7 @@ window.MADAR_APPS = [
     icon: "assets/icons/idealab.png",
     screenshots: [],
     manifest: "idealab/version.json",
-    developerNote: "المخطط بيطلب إذن android.permission.DUMP، وهو إذن نظام ما بيتوهبش لتطبيق عادي — مش بيأثر على التشغيل، والمفروض يتشال في البناء الجاي. وبيطلب كمان INTERNET و ACCESS_NETWORK_STATE عشان خدمة الذكاء الاصطناعي الاختيارية اللي بتتظبط من الإعدادات.",
+    developerNote: "الأذونات في البناء ده، متأكدة من المانيفست نفسه: INTERNET و ACCESS_NETWORK_STATE و POST_NOTIFICATIONS و RECEIVE_BOOT_COMPLETED و DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION و READ_GSERVICES. مفيش أي إذن نظام زي DUMP.",
     hidden: true
   }
 ];
