@@ -283,7 +283,8 @@ window.MADAR_APPS = [
       "assets/screenshots/emtaheni-1-home.png",
       "assets/screenshots/emtaheni-2-review.png",
       "assets/screenshots/emtaheni-3-quiz.png",
-      "assets/screenshots/emtaheni-4-result.png"
+      "assets/screenshots/emtaheni-4-result.png",
+      "assets/screenshots/emtaheni-5-library.png"
     ],
     manifest: "emtaheni/version.json",
     hidden: true
