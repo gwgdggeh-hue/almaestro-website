@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/mindspace-1.0.0/mindspace-1.0.0.apk",
+  "size": 19144081,
+  "sha256": "1f70ed845040c2f84a9c9390ed9692aba576cccc16e0d0a658b03005311a4342",
+  "changelog": [
+    "الإصدار الأول: مكتبة معرفة شخصية بالعربي — تستورد PDF وورد وصور، تقرأ بخط عربي تختاره، تنظيم بمجلدات وتصنيفات ووسوم وروابط، بحث في النص، خريطة معرفة وخرائط ذهن، ملخص وكلمات مفتاحية وأسئلة، وتصدير PDF. كله على تليفونك."
+  ]
+}
