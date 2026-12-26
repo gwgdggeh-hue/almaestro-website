@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/microbus-1.0.0/microbus-1.0.0.apk",
+  "size": 20604131,
+  "sha256": "db9959f0fb8aafe8a414d08ed59e8f25094b8713853d77724731cc46e2c67032",
+  "changelog": [
+    "الإصدار الأول: جولة ميكروباص في شارع مصري — لمّ ركاب، فاصل في الأجرة، خطوط بتتفتح كل ٤ ركاب، وراديو بـ٦ محطات، كله من غير إنترنت."
+  ]
+}
