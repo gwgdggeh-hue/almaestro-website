@@ -217,6 +217,7 @@ window.MADAR_APPS = [
     icon: "assets/icons/qofl.png",
     screenshots: ["assets/screenshots/qofl-1.png", "assets/screenshots/qofl-2.png", "assets/screenshots/qofl-3.png"],
     manifest: "qofl/version.json",
+    developerNote: "التطبيق بيفتح بالتصميم لو حصلت مشكلة: لو الواجهة اللي بتغطي الشاشة ما اتبنتش، مفيش قفل بيظهر، وإعادة تشغيل عادية مش بترجّع قفل كان شغّال. ده مقصود عشان ما يقفلش عليه تليفونه. القفل اللي بيتشغّل مع البوت بيتخطّى بعد force-stop أو خروج غير نظيف، وزرار الطوارئ بيحوّل القفل لغير مجدول ويلغي منبّهاته نهائيًا.",
     hidden: true
   },
   {
