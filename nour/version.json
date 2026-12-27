@@ -1,10 +1,11 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/nour/nour-1.0.0.apk",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/nour/nour-1.0.1.apk",
   "size": 735491,
-  "sha256": "e9346842e1fb5645c031c8d6b0a7263c16f675f21a68f95699ba8d40a8f9011e",
+  "sha256": "4046a2836234339461f738cd98167a9a36f2647522fc32f67d9f71a90b0e44ae",
   "changelog": [
+    "1.0.1: تخطيط بيقف سليم على الشاشات القصيرة زي 360×640، وشاشة عربية بدل الشاشة البيضا لو نسخة Android System WebView على التليفون قديمة — بتقوله يحدّثها من Google Play، وبتلمّ أي كراش في الـ WebView وسط اللعب بدل ما التطبيق يقفل. مفيش أي تغيير في اللعب أو الكلام أو الأرقام.",
     "الإصدار الأول: ١٥ يوم في مكتب كهربا الحي، ٢٣ مكان تختار مين ياخد النور النهاردة، ٥ نهايات، أوفلاين بالكامل ومن غير أي صلاحية."
   ]
 }
