@@ -186,7 +186,7 @@ window.MADAR_APPS = [
     manifest: "zakirat/version.json",
     featured: false,
     developerNote: "الأذونات: الميك للتسجيل. الموقع عشان يعرف إنه دخل نطاق ذكرى؛ المراقبة في الخلفية اختيارية ومقفولة افتراضيًا، ولما تتشغّل بيظهر إشعار ثابت طول ما هي شغالة. الإنترنت للخريطة واسم المكان بس (tile.openstreetmap.org و nominatim.openstreetmap.org)، ومفيش صوت ولا بيانات عن المستخدم بيتبعت.",
-    hidden: true
+    hidden: false
   },
   {
     id: "hikayati",
@@ -203,7 +203,7 @@ window.MADAR_APPS = [
     icon: "assets/icons/hikayati.png",
     screenshots: ["assets/screenshots/hikayati-1-home.png", "assets/screenshots/hikayati-2-ask.png", "assets/screenshots/hikayati-3-book.png"],
     manifest: "hikayati/version.json",
-    hidden: true
+    hidden: false
   },
   {
     id: "qofl",
@@ -218,7 +218,7 @@ window.MADAR_APPS = [
     screenshots: ["assets/screenshots/qofl-1.png", "assets/screenshots/qofl-2.png", "assets/screenshots/qofl-3.png"],
     manifest: "qofl/version.json",
     developerNote: "التطبيق بيفتح بالتصميم لو حصلت مشكلة: لو الواجهة اللي بتغطي الشاشة ما اتبنتش، مفيش قفل بيظهر، وإعادة تشغيل عادية مش بترجّع قفل كان شغّال. ده مقصود عشان ما يقفلش عليه تليفونه. القفل اللي بيتشغّل مع البوت بيتخطّى بعد force-stop أو خروج غير نظيف، وزرار الطوارئ بيحوّل القفل لغير مجدول ويلغي منبّهاته نهائيًا.",
-    hidden: true
+    hidden: false
   },
   {
     id: "alwaraq",
@@ -235,7 +235,7 @@ window.MADAR_APPS = [
     icon: "assets/icons/alwaraq.png",
     screenshots: ["assets/screenshots/alwaraq-1-home.png"],
     manifest: "alwaraq/version.json",
-    hidden: true
+    hidden: false
   },
   {
     id: "mindspace",
@@ -252,7 +252,7 @@ window.MADAR_APPS = [
     icon: "assets/icons/mindspace.png",
     screenshots: [],
     manifest: "mindspace/version.json",
-    hidden: true
+    hidden: false
   },
   {
     id: "microbus",
@@ -269,7 +269,7 @@ window.MADAR_APPS = [
     icon: "assets/icons/microbus.png",
     screenshots: ["assets/screenshots/microbus-1-menu.png", "assets/screenshots/microbus-2-play.png", "assets/screenshots/microbus-3-haggle.png", "assets/screenshots/microbus-4-over.png"],
     manifest: "microbus/version.json",
-    hidden: true
+    hidden: false
   },
   {
     id: "emtaheni",
@@ -290,7 +290,7 @@ window.MADAR_APPS = [
       "assets/screenshots/emtaheni-5-library.png"
     ],
     manifest: "emtaheni/version.json",
-    hidden: true
+    hidden: false
   },
   {
     id: "idealab",
@@ -308,7 +308,7 @@ window.MADAR_APPS = [
     screenshots: [],
     manifest: "idealab/version.json",
     developerNote: "الأذونات في البناء ده، متأكدة من المانيفست نفسه: INTERNET و ACCESS_NETWORK_STATE و POST_NOTIFICATIONS و RECEIVE_BOOT_COMPLETED و DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION و READ_GSERVICES. مفيش أي إذن نظام زي DUMP.",
-    hidden: true
+    hidden: false
   },
   {
     id: "soutelbeit",
@@ -326,6 +326,6 @@ window.MADAR_APPS = [
     screenshots: [],
     manifest: "soutelbeit/version.json",
     developerNote: "التطبيق بيدي رد اكتشاف غير مشفّر، فوجود الغرفة والبورت بيتشاف على الواي فاي. كود الاقتران بيتحفظ من غير تشفير على التليفون اللي بيسمع. ومفيش حاجة من دي اتجرّبت على جهاز حقيقي لسه.",
-    hidden: true
+    hidden: false
   }
 ];
