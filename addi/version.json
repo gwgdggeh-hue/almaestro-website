@@ -1,10 +1,11 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/addi/addi-1.1.0.apk",
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/addi/addi-1.1.1.apk",
   "size": 107688,
-  "sha256": "2a6438cc40b7e1a8a5c011536f0c180868179784a8e24fe5b03cd68c8b2a4d95",
+  "sha256": "21034d343509bf34b7f00734f3de759338381c8685b0892a1c7894c0c0fce81b",
   "changelog": [
+    "1.1.1: المشّاية بقى ليه حافة كريمي حواليه ومؤشر صغير فوق دماغه، تشوفه بسرعة في شارع مليان عربيات. مفيش أي حاجة تانية اتغيّرت.",
     "الإصدار الأول على المتجر: عبور شارع القاهرة بإيد واحدة، ١٠ أنواع عربيات منهم اللي بيكدب عليك، ٥ مراحل للشارع، إشارة وشاي، أوفلاين ومن غير أي صلاحية."
   ]
 }
