@@ -364,9 +364,10 @@ window.MADAR_APPS = [
     license: "مجاني",
     icon: "assets/icons/dakkana.png",
     screenshots: [
-      "assets/screenshots/dakkana-1-title.png",
-      "assets/screenshots/dakkana-2-shop.png",
-      "assets/screenshots/dakkana-3-prices.png"
+      "assets/screenshots/dakkana-1-shop.png",
+      "assets/screenshots/dakkana-2-title.png",
+      "assets/screenshots/dakkana-3-day.png",
+      "assets/screenshots/dakkana-4-prices.png"
     ],
     manifest: "dakkana/version.json",
     developerNote: "الأذونات في البناء ده، متأكدة من المانيفست نفسه: مفيش ولا إذن واحد — لا INTERNET ولا أي إذن نظام. التوقيع v2 و v3، واللعبة كلها ملفات محلية جوه التطبيق.",
@@ -392,6 +393,52 @@ window.MADAR_APPS = [
       "assets/screenshots/addi-4-rain.png"
     ],
     manifest: "addi/version.json",
+    developerNote: "الأذونات في البناء ده، متأكدة من المانيفست نفسه: مفيش ولا إذن واحد — لا INTERNET ولا أي إذن نظام. اللعبة كلها ملفات محلية جوه التطبيق.",
+    hidden: false
+  },
+  {
+    id: "warsha",
+    name: "الورشة",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "games",
+    summary: "ورشة تصليح في الحارة: تسمع العطل من كلام الزبون، تفك، تقيس بالأفوميتر، تقارن بدليل الأعطال، وتسمّي القطعة — وبعدها تفاصل في السعر.",
+    description: "«الورشة» لعبة تصليح في ورشة حارة مصرية. ٨ أيام، وكل يوم زبون داخل من الباب وحاجة مكسورة في إيده.\n\nالشغل مش تخمين. بتسمع العطل من كلام الزبون الأول، بعدين تفك الجهاز بإيدك، وتقيس نقاط القياس من TP1 لـ TP4 بالأفوميتر، وتقارن القراية اللي طلعتلك بـ«دليل الأعطال» — النقطة اللي قرايتها غلط هي اللي بتقولك القطعة. تسمّي القطعة، تصلّحها، ولما الجهاز يشتغل ييجي وقت الفصال.\n\nلو غلطت في القطعة، بتدفع تمنها من جيبك والسمعة بتنزل. وكل زبون ليه سقف خفي مش هيقوله، واللعبة بتقولك هو معاه لحد كام، وبتقولك كمان إنه مش عارف إنك عارف.\n\nوالفصال لعبة تانية: السعر العالي بيكسب فلوس بس بيقلع من سمعتك، والسعر القليل بيعمل العكس. السمعة بتخلي الزبون يقبل سعر أعلى، والفلوس بتشتري أدوات أحسن من السوق.\n\nالرسم والمزيكا كلهم متولّدين جوه اللعبة نفسها، مفيش أي أصل من بره، فمفيش أي حاجة تتعلق بتراخيص.\n\nاللعبة أوفلاين بالكامل: من غير إنترنت، ومن غير أي صلاحية على التليفون.\n\nتنبيه: البناء ده اتبنى واتوقّع واتفحص، لكنه ما اتشغّلش على هاتف حقيقي بعد.",
+    version: "1.0.0",
+    size: "0.4 MB",
+    updated: "2026-12-27",
+    license: "مجاني",
+    icon: "assets/icons/warsha.png",
+    screenshots: [
+      "assets/screenshots/warsha-1-hub.png",
+      "assets/screenshots/warsha-2-bench.png",
+      "assets/screenshots/warsha-3-haggle.png"
+    ],
+    manifest: "warsha/version.json",
+    developerNote: "الأذونات في البناء ده، متأكدة من المانيفست نفسه: مفيش ولا إذن واحد — لا INTERNET ولا أي إذن نظام. الصور والأصوات كلها بتتعمل جوه اللعبة، ومفيش أي ملف صوت أو صورة من مصدر خارجي.",
+    hidden: false
+  },
+  {
+    id: "bawwab",
+    name: "البوّاب",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "games",
+    summary: "بوّاب عمارة في القاهرة، وكل ساكن عنده سر.",
+    description: "«البوّاب» حكاية تفاعلية في عمارة سكنية في القاهرة، وانت البوّاب اللي واقف على الباب. ٢١ يوم، ٧٠ مشهد، وكل ساكن في العمارة عنده سر.\n\nاليوم بيعدّي على الباب: أم صابر اللي واقفة عند الباب بالشنطة، ومدام سعاد اللي بتنزل تتكلم معاك لوحدها، ورمزي اللي بيخرج الصبح ويرجع بالليل، والحاج عبد العال اللي بيبيع عفشه في السر. انت اللي تسمع وتقرر: تسكت، تتكلم، تحمي، أو تبيع.\n\nأربع عدادات بتحكم الحكاية: الكلام، والفلوس، والسمعة، والأسرار اللي عرفتها. ودفتر الأسرار بيتسجل فيه كل حاجة عرفتها عن كل ساكن، وكل حاجة بتحكيها بتفتح باب وتقفل باب.\n\n٨ نهايات مختلفة على حسب اللي عملته في ٢١ يوم، وفيه نهاية مبكرة لو مشيت من الباب قبل الوقت.\n\nاللعبة أوفلاين بالكامل: من غير إنترنت، ومن غير أي صلاحية على التليفون.\n\nتنبيه: البناء ده اتبنى واتوقّع واتفحص، لكنه ما اتشغّلش على هاتف حقيقي بعد.",
+    version: "1.0.0",
+    size: "2.2 MB",
+    updated: "2026-12-27",
+    license: "مجاني",
+    icon: "assets/icons/bawwab.png",
+    screenshots: [
+      "assets/screenshots/bawwab-1-title.png",
+      "assets/screenshots/bawwab-2-day1.png",
+      "assets/screenshots/bawwab-3-lobby.png",
+      "assets/screenshots/bawwab-4-notebook.png",
+      "assets/screenshots/bawwab-5-ending.png"
+    ],
+    manifest: "bawwab/version.json",
     developerNote: "الأذونات في البناء ده، متأكدة من المانيفست نفسه: مفيش ولا إذن واحد — لا INTERNET ولا أي إذن نظام. اللعبة كلها ملفات محلية جوه التطبيق.",
     hidden: false
   }
