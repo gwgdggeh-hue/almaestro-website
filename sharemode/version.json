@@ -1,0 +1,11 @@
+{
+  "versionCode": 9,
+  "versionName": "4.3.0",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/sharemode-4.3.0/sharemode-4.3.0.apk",
+  "size": 5896528,
+  "sha256": "4acbe0b346b8ca992d8d3aec38bcbba03cba3a152e09a536860194cb16687393",
+  "changelog": [
+    "الإصدار الأول على المتجر: نقل ملفات بين الموبايلات بسرعة الواي فاي، من غير كابل.",
+    "شريط إعلان صغير تحت في الشاشة الرئيسية من 4.3.0، وبيحتاج إنترنت عشان يظهر. النقل نفسه ما بيحتاجش إنترنت."
+  ]
+}
