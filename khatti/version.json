@@ -1,11 +1,12 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/khatti-1.1.0/khatti-1.1.0.apk",
-  "size": 6310339,
-  "sha256": "60e8efd0a01a07ee8ab7fb683e5a3f5e640da8c2858ae5e38f2a730306a10cd2",
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/khatti-1.1.2/khatti-1.1.2.apk",
+  "size": 6314435,
+  "sha256": "6f24fb292a1ffe6775c4840c68f6544338338847d72b7a8aaaa20fe89ddb51c7",
   "changelog": [
-    "المحرّر بقى أشكال ومنحنيات بدل المربعات، مع تعديل النقاط وقلم حر.",
-    "مهم: مفتاح التوقيع اتغيّر في الإصدار ده، فاللي عنده النسخة القديمة لازم يمسحها الأول قبل ما يثبّت 1.1.0."
+    "إصلاح انهيار عند الفتح.",
+    "المحرّر بيفتح على وضع التعديل، وأي دوسة جوّه الحرف بتحطّ نقطة.",
+    "اللي عنده نسخة 1.0.0 لازم يمسحها الأول لأن مفتاح التوقيع اتغيّر؛ اللي على 1.1.0 أو 1.1.1 بيتحدّث عادي."
   ]
 }
