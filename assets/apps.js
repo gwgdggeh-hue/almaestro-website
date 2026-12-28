@@ -335,11 +335,18 @@ window.MADAR_APPS = [
     platform: "android",
     category: "design",
     summary: "تصميم الخط العربي على الموبايل.",
-    description: "خطّي تطبيق لتصميم الخط العربي على الهاتف.\n\nالإصدار 1.0.0، أول بناء منشور، وأيقونته حرف الخاء بنقطته.\n\nتنبيه: البناء ده اتبنى واتوقّع واتفحص، لكنه ما اتشغّلش على هاتف حقيقي بعد. إن واجهت مشكلة في التشغيل أبلغنا من صفحة التواصل.",
-    updated: "2026-12-25",
+    description: "خطّي تطبيق لتصميم الخط العربي على الهاتف.\n\nالإصدار 1.1.0: المحرّر بقى أشكال ومنحنيات بدل المربعات، وتعديل للنقاط، وقلم حر.\n\nمهم: مفتاح توقيع الإصدار ده اتغيّر، فاللي عنده النسخة القديمة لازم يمسحها الأول قبل ما يثبّت 1.1.0.\n\nتنبيه: البناء ده اتبنى واتوقّع واتفحص، لكنه ما اتشغّلش على هاتف حقيقي بعد. إن واجهت مشكلة في التشغيل أبلغنا من صفحة التواصل.",
+    updated: "2026-12-28",
     license: "مجاني",
     icon: "assets/icons/khatti.png",
-    manifest: "khatti/version.json"
+    screenshots: [
+      "assets/screenshots/khatti-1-letter.png",
+      "assets/screenshots/khatti-2-nodes.png",
+      "assets/screenshots/khatti-3-freehand.png"
+    ],
+    manifest: "khatti/version.json",
+    version: "1.1.0",
+    size: "6.3 MB"
   },
   {
     id: "zakirat",
