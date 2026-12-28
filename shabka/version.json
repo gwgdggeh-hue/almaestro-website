@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/shabka/shbka-1.2.apk",
-  "size": 7008562,
-  "sha256": "c192fbd6d1cbf86f1c98fe1e920b295e2491fec333a0ba31f245c6539b300529",
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/shabka/shbka-1.2.1.apk",
+  "size": 7369078,
+  "sha256": "03ea4ad14f955ef515b5c6ef33ef4c0854a4f111d6e1bf98534c872e28353590",
   "changelog": [
     "الإصدار الأول على المتجر. الرسايل بقت اتنين بالكتير والباقي في الدور، وكل واحدة بتقعد ١.٧ ثانية بدل ٣. ولافتة اليوم بقت شريط بعرض الشاشة تحت الشريط العلوي، ما بتغطّي غير حد اللافتة. والزبون بيقوم ويمشي للباب في حوالي ثانية لما يدفع، أو يتطرد، أو الجلسة تقع مع قطع النور."
   ]

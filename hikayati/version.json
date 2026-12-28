@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/hikayati-1.0.2/hikayati-1.0.2.apk",
-  "size": 22279938,
-  "sha256": "9c6d81363773966ba31d5ac2f1c27726ddd67ff0d048166c354ef871e1be35fe",
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/hikayati-1.0.3/hikayati-1.0.3.apk",
+  "size": 22636354,
+  "sha256": "59c9503c9f6ccfa94929bce0e8493420ee3614817ac482d3809c3c18a77c633d",
   "changelog": [
     "الإصدار 1.0.2: التطبيق مبقاش بيطلب إذن إنترنت — الإذن الوحيد الباقي للتسجيل، والتحويل الصوتي بيتم بخدمة التحويل اللي على تليفونك",
     "اختيار غلاف الكتاب من ١٨ غلاف وخطه من ٦ خطوط عربية قبل الطباعة أو الحفظ PDF"

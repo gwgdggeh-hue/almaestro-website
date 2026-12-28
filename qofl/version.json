@@ -1,12 +1,11 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/qofl-1.0.0/qofl-1.0.0.apk",
-  "size": 21231922,
-  "sha256": "8757c5434627ef823d5776b41f0a92a75110522ab0fde2f1e80811767ce7ea3b",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/qofl-1.0.2/qofl-1.0.2.apk",
+  "size": 21588338,
+  "sha256": "843d0b915b1690e6a06ca619627a3d381167367d31e2ec51f256ce19f8ecd123",
   "changelog": [
-    "الإصدار الأول: التليفون يقفل على صورة حاجة حقيقية — سجادة، كتاب، شنطة جيم — وما يفتحش غير لما تصوّرها.",
-    "٥٢ خلفية زخرفية لشاشة القفل، و١٩ خط عربي تختار منهم.",
-    "آية أو ذكر أو تذكير كل يوم على شاشة القفل."
+    "رجوع سلوك 1.0.0: زرار «المتجر» بيفتح المتصفح، ومن غير إذن إنترنت.",
+    "كارت المطور وكارت «لو القفل حبسك» رجعوا للسورس."
   ]
 }

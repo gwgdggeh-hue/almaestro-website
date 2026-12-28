@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/zakirat-1.0.1/zakirat-1.0.1.apk",
-  "size": 187351,
-  "sha256": "aaaa0a6c21dc097d1ccdb7a36dbc82963f2e3b5f303a4f90f1dd04d172c903ff",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/zakirat-1.0.2/zakirat-1.0.2.apk",
+  "size": 547859,
+  "sha256": "5d7b27e0b769b3149b097ace9a699aecbb711ad97c72579563f0e6e4d6bdbbb2",
   "changelog": [
     "الإصدار 1.0.1: طلبات الخريطة بقت باسم التطبيق ورابط المتجر بدل أي اسم شخصي، وشيلنا إذن WAKE_LOCK اللي مش مستخدم"
   ]

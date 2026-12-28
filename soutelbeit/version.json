@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/soutelbeit-1.0.1/soutelbeit-1.0.1.apk",
-  "size": 18369093,
-  "sha256": "bd3292a8a93aa8fbfd1ed1b885769ba66a2465f7c1dbd041c0d3cb6c28e5172d",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/soutelbeit-1.0.2/soutelbeit-1.0.2.apk",
+  "size": 18729601,
+  "sha256": "cb328035e62695aa907cc91754f4f9abc6cd1126a29b0c633fd857f3b40c4322",
   "changelog": [
     "الإصدار الأول: سماعة لغرفة تانية على نفس الواي فاي — كود ٨ حروف، وصوت مشفّر، والصوت مش بيبدأ غير بعد ما الكود يعدّي."
   ]

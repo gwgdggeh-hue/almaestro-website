@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/idealab-1.0.0/idealab-1.0.0.apk",
-  "size": 12567194,
-  "sha256": "1a4f03669b2fda0e55c27493d5a8274f7ba304fa0b9f00fd42416437201fb2cf",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/idealab-1.0.1/idealab-1.0.1.apk",
+  "size": 12924998,
+  "sha256": "a6d64d0a9aad364948b5d919003643ec61d67dd81ac59e275618ea11b95b0b7c",
   "changelog": [
     "الإصدار الأول: مشاريع وأفكار ومهام ومراحل وملاحظات ومرفقات، محلل أفكار بوضع تخطيط يدوي أوفلاين، تقارير وتصدير PDF بالعربي، نسخ احتياطي واستيراد."
   ]
