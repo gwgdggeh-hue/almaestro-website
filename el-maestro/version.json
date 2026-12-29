@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
+  "versionCode": 6,
   "versionName": "1.2.2",
   "apkUrl": "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/el-maestro-1.2.2/el-maestro-1.2.2.apk",
   "size": 25541042,
-  "sha256": "dfc4cb1423dc2506816e6987019367dfdb6f18f5595f00a41bad5f0700f216cb",
+  "sha256": "4fd1b551ad94ae41498f2da52b1cd56053992c7ba708f348058f709baef8c1c2",
   "changelog": [
     "أيقونة «أنا مدرس» بقت سبورة واضحة بدل النجمة، وأيقونة «درجاتي» بقت ميدالية.",
     "زراير «أنا طالب / أنا مدرس» بقت بلاطات كبيرة، والشريط السفلي بقى بلاطات مربعات بأيقونات كبيرة.",
