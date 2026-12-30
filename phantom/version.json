@@ -1,0 +1,10 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/phantom/phantom-1.0.1.apk",
+  "size": 661184,
+  "sha256": "650160614d4c7589ed932ea61f35248ef2eeea8ec4a12439431e6d907383fe06",
+  "changelog": [
+    "الإصدار الأول: مركز خصوصية بدليل صلاحيات كامل، من غير أي صلاحية ومن غير إنترنت."
+  ]
+}

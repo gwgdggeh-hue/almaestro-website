@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/apkvision/apkvision-1.0.0.apk",
+  "size": 762874,
+  "sha256": "6d2de26b1494540a07ea95be53d368a7387e0af3611e67a2bc88ef93dbec7ed7",
+  "changelog": [
+    "الإصدار الأول: تحليل ملفات APK وقراءة المانيفست والتوقيع، من غير صلاحية إنترنت."
+  ]
+}

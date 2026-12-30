@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/vaultos/vaultos-1.0.0.apk",
+  "size": 804097,
+  "sha256": "bc13d29cc8281f2374c8acb67e253dc3762d3e5c3df86f9fd09f765f71718fb9",
+  "changelog": [
+    "الإصدار الأول: خزنة محلية بتشفير AES-GCM وفتح بالبصمة، من غير إنترنت."
+  ]
+}

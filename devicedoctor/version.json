@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/devicedoctor/devicedoctor-1.0.0.apk",
+  "size": 771474,
+  "sha256": "41f3636732cd7bf0d618e112ce4c299c95dbef4f1d785851d117aa376b363b62",
+  "changelog": [
+    "الإصدار الأول: فحص لمكونات الجهاز المتاحة لأندرويد، من غير صلاحية إنترنت."
+  ]
+}
