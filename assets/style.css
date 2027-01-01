@@ -1406,3 +1406,135 @@ html.dark-mode .cat-tile__icon { color: var(--gold-400); background: color-mix(i
 @media (max-width: 40rem) {
   .reader { text-align: start; text-align-last: auto; line-height: 2; }
 }
+
+/* ==========================================================================
+   Platform sections and section pages (أندرويد / ويندوز / قسم)
+   Added January 2027 with the two-level store structure.
+   ========================================================================== */
+.hub-grid {
+  display: grid;
+  gap: var(--s-5);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+}
+.hub-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  padding: var(--s-5);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+.hub-card::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  height: 3px;
+  background: linear-gradient(270deg, var(--gold-500), transparent 75%);
+}
+.hub-card--windows::before { background: linear-gradient(270deg, #4aa3e0, transparent 75%); }
+.hub-card__head { display: flex; align-items: center; gap: var(--s-3); }
+.hub-card__icon {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  display: grid;
+  place-items: center;
+  border-radius: var(--r-lg);
+  background: color-mix(in srgb, var(--lapis-800) 8%, transparent);
+  color: var(--lapis-700);
+  font-size: 1.4rem;
+}
+.hub-card--windows .hub-card__icon {
+  background: color-mix(in srgb, #4aa3e0 12%, transparent);
+  color: #1d5f8a;
+}
+html.dark-mode .hub-card__icon {
+  color: var(--gold-400);
+  background: color-mix(in srgb, var(--gold-400) 14%, transparent);
+}
+html.dark-mode .hub-card--windows .hub-card__icon {
+  color: #7cc2f0;
+  background: color-mix(in srgb, #4aa3e0 20%, transparent);
+}
+.hub-card__title h3 { font-size: var(--fs-xl); }
+.hub-card__meta { color: var(--text-muted); font-size: var(--fs-xs); margin-block-start: 0.15rem; }
+.hub-card__cats { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.hub-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: var(--r-pill);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  line-height: 1.2;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.hub-chip:hover { border-color: var(--gold-500); text-decoration: none; }
+.hub-chip i { color: var(--accent-ink); font-size: 0.8rem; }
+.hub-chip__count {
+  color: var(--text-muted);
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  background: var(--surface);
+  border-radius: var(--r-pill);
+  padding: 0 0.35rem;
+  min-width: 1.35rem;
+  text-align: center;
+}
+.hub-card__empty { color: var(--text-muted); font-size: var(--fs-sm); line-height: 1.8; }
+.hub-card__cta { align-self: flex-start; margin-block-start: auto; }
+
+.hub-section + .hub-section {
+  border-block-start: 1px solid var(--border);
+  margin-block-start: var(--s-8);
+  padding-block-start: var(--s-6);
+}
+.hub-section .section-head { align-items: flex-end; }
+.hub-section__icon { color: var(--accent-ink); font-size: 0.7em; margin-inline-end: 0.45rem; vertical-align: 0.08em; }
+
+.page-head .search .input {
+  background: #fffdf7;
+  color: var(--ink);
+  border-color: transparent;
+  box-shadow: var(--shadow-md);
+}
+.page-head__meta { color: var(--gold-400); font-size: var(--fs-sm); font-weight: 600; margin-block-start: var(--s-2); }
+.page-head .breadcrumb { margin-block-end: var(--s-3); }
+
+.section-head h1 { font-size: var(--fs-3xl); }
+.chip.is-active,
+.chip[aria-current="page"] {
+  background: var(--accent-500);
+  border-color: var(--accent-500);
+  color: var(--brand-900);
+}
+.badge--soft {
+  background: color-mix(in srgb, var(--gold-500) 14%, var(--surface));
+  color: var(--accent-ink);
+  border-color: color-mix(in srgb, var(--gold-500) 32%, var(--border));
+}
+@media (max-width: 40rem) {
+  .hub-card { padding: var(--s-4); }
+  .hub-card__icon { width: 2.5rem; height: 2.5rem; font-size: 1.15rem; }
+  .hub-card__title h3 { font-size: var(--fs-lg); }
+  .page-head .search .input { font-size: var(--fs-md); }
+}
+
+/* Section tiles: two columns on a phone so the seven sections stay scannable. */
+.cat-strip--sections { grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); }
+.cat-strip--sections .cat-tile { padding: var(--s-3); gap: var(--s-2); align-items: center; }
+.cat-strip--sections .cat-tile__icon { width: 2rem; height: 2rem; font-size: 0.9rem; }
+.cat-strip--sections .cat-tile strong { font-size: var(--fs-xs); }
+.cat-strip--sections .cat-tile span span { font-size: var(--fs-2xs); }
+@media (max-width: 24rem) {
+  .cat-strip--sections { grid-template-columns: 1fr; }
+}

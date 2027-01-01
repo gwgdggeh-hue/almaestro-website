@@ -7,15 +7,23 @@
   "use strict";
 
   var THEME_KEY = "madar-theme";
+  /* The store is split into two platforms first, then into these sections
+     (الشعب). Only sections that hold real apps are shown on each platform. */
   var CATEGORIES = [
+    { slug: "islamic", name: "إسلاميات", icon: "fa-mosque" },
+    { slug: "design", name: "تصميم", icon: "fa-palette" },
+    { slug: "tools", name: "أدوات", icon: "fa-screwdriver-wrench" },
+    { slug: "games", name: "ألعاب", icon: "fa-gamepad" },
     { slug: "education", name: "تعليم", icon: "fa-graduation-cap" },
     { slug: "productivity", name: "إنتاجية", icon: "fa-list-check" },
-    { slug: "tools", name: "أدوات", icon: "fa-screwdriver-wrench" },
-    { slug: "design", name: "تصميم", icon: "fa-palette" },
-    { slug: "development", name: "برمجة", icon: "fa-code" },
-    { slug: "media", name: "صوت وفيديو", icon: "fa-play" },
-    { slug: "games", name: "ألعاب", icon: "fa-gamepad" }
+    { slug: "media", name: "صوت وفيديو", icon: "fa-play" }
   ];
+  /* Kept for old links and for tags that are no longer a section of their own. */
+  var CATEGORY_NAMES = {
+    islamic: "إسلاميات", design: "تصميم", tools: "أدوات", games: "ألعاب",
+    education: "تعليم", productivity: "إنتاجية", media: "صوت وفيديو",
+    development: "برمجة"
+  };
   var PLATFORMS = {
     android: { name: "أندرويد", icon: "fa-brands fa-android", badge: "badge--android" },
     windows: { name: "ويندوز", icon: "fa-brands fa-windows", badge: "badge--windows" }
@@ -46,8 +54,20 @@
     return /^(https?:\/\/|\/|\.\/|assets\/)/i.test(trimmed) ? trimmed : "";
   }
   function categoryName(slug) {
-    for (var i = 0; i < CATEGORIES.length; i++) if (CATEGORIES[i].slug === slug) return CATEGORIES[i].name;
-    return slug || "";
+    return CATEGORY_NAMES[slug] || slug || "";
+  }
+  function categoryIcon(slug) {
+    for (var i = 0; i < CATEGORIES.length; i++) if (CATEGORIES[i].slug === slug) return CATEGORIES[i].icon;
+    return "fa-solid fa-folder";
+  }
+  function appsOnPlatform(list, platform) {
+    return list.filter(function (a) { return a.platform === platform; });
+  }
+  /* Sections that actually hold apps on this platform, in the store's order. */
+  function sectionsOf(list) {
+    return CATEGORIES.filter(function (cat) {
+      return list.some(function (a) { return a.category === cat.slug; });
+    });
   }
   function apps() {
     var list = window.MADAR_APPS;
@@ -328,6 +348,172 @@
     render();
   }
 
+  /* Arabic counting for the section pages: 1 تطبيق واحد, 2 تطبيقان, 3-10 تطبيقات, 11+ تطبيقًا. */
+  function countText(n, kind) {
+    var one = kind === "windows" ? "برنامج" : "تطبيق";
+    var two = kind === "windows" ? "برنامجان" : "تطبيقان";
+    var few = kind === "windows" ? "برامج" : "تطبيقات";
+    var many = kind === "windows" ? "برنامجًا" : "تطبيقًا";
+    if (n === 1) return one + " واحد";
+    if (n === 2) return two;
+    if (n >= 3 && n <= 10) return n + " " + few;
+    return n + " " + many;
+  }
+  /* ---------- platform sections (أندرويد / ويندوز) ---------- */
+  function platformCard(platform, all) {
+    var meta = PLATFORMS[platform] || { name: platform, icon: "fa-solid fa-cube" };
+    var mine = appsOnPlatform(all, platform);
+    var sections = sectionsOf(mine);
+    var card = el("article", { class: "hub-card hub-card--" + platform });
+
+    card.appendChild(el("header", { class: "hub-card__head" }, [
+      el("span", { class: "hub-card__icon" }, [icon(meta.icon)]),
+      el("div", { class: "hub-card__title" }, [
+        el("h3", { text: platform === "windows" ? "برامج ويندوز" : "تطبيقات أندرويد" }),
+        el("p", {
+          class: "hub-card__meta",
+          text: mine.length
+            ? countText(mine.length, platform) + " · " + sections.length + " أقسام"
+            : "لسه مفيش " + (platform === "windows" ? "برنامج" : "تطبيق") + " منشور هنا"
+        })
+      ])
+    ]));
+
+    if (sections.length) {
+      var chips = el("div", { class: "hub-card__cats" });
+      sections.forEach(function (cat) {
+        var n = mine.filter(function (a) { return a.category === cat.slug; }).length;
+        chips.appendChild(el("a", {
+          class: "hub-chip",
+          href: "category.html?platform=" + platform + "&cat=" + cat.slug
+        }, [
+          icon("fa-solid " + cat.icon),
+          el("span", { class: "hub-chip__name", text: cat.name }),
+          el("span", { class: "hub-chip__count", text: String(n) })
+        ]));
+      });
+      card.appendChild(chips);
+    } else {
+      card.appendChild(el("p", {
+        class: "hub-card__empty",
+        text: "أول " + (platform === "windows" ? "برنامج" : "تطبيق") + " يوصل للمراجعة يفتح قسمه هنا، وبعده تظهر الأقسام بالشعبة تلقائيًا."
+      }));
+    }
+
+    card.appendChild(el("a", { class: "btn btn--ghost btn--sm hub-card__cta", href: platform + ".html" }, [
+      el("span", { text: "افتح قسم " + meta.name }),
+      icon("fa-solid fa-arrow-left")
+    ]));
+    return card;
+  }
+
+  /* android.html / windows.html — the platform page: its sections, then the apps. */
+  function initPlatformHub() {
+    var root = document.querySelector("[data-platform-hub]");
+    if (!root) return;
+    var platform = root.getAttribute("data-platform-hub");
+    var meta = PLATFORMS[platform] || { name: platform };
+    var all = apps();
+    var mine = appsOnPlatform(all, platform);
+    var sections = sectionsOf(mine);
+    var count = document.querySelector("[data-hub-count]");
+    if (count) {
+      count.textContent = mine.length
+        ? countText(mine.length, platform) + " في " + sections.length + " أقسام"
+        : "";
+    }
+
+    var tiles = document.querySelector("[data-hub-categories]");
+    if (tiles) {
+      sections.forEach(function (cat) {
+        var n = mine.filter(function (a) { return a.category === cat.slug; }).length;
+        tiles.appendChild(el("a", {
+          class: "cat-tile",
+          href: "category.html?platform=" + platform + "&cat=" + cat.slug
+        }, [
+          el("span", { class: "cat-tile__icon" }, [icon("fa-solid " + cat.icon)]),
+          el("span", {}, [
+            el("strong", { text: cat.name }),
+            el("span", { text: countText(n, platform) })
+          ])
+        ]));
+      });
+    }
+
+    var host = document.querySelector("[data-hub-sections]");
+    if (host) {
+      sections.forEach(function (cat) {
+        var list = mine.filter(function (a) { return a.category === cat.slug; })
+          .sort(function (a, b) { return String(b.updated || "").localeCompare(String(a.updated || "")); });
+        var grid = el("div", { class: "grid grid--apps" });
+        list.forEach(function (app) { grid.appendChild(appCard(app)); });
+        var block = el("section", { class: "section--tight hub-section", id: "cat-" + cat.slug }, [
+          el("div", { class: "section-head" }, [
+            el("div", {}, [
+              el("h2", {}, [icon("fa-solid " + cat.icon + " hub-section__icon"), cat.name]),
+              el("p", { text: countText(list.length, platform) })
+            ]),
+            el("a", {
+              class: "btn btn--ghost btn--sm",
+              href: "category.html?platform=" + platform + "&cat=" + cat.slug
+            }, ["افتح القسم"])
+          ]),
+          grid
+        ]);
+        host.appendChild(block);
+      });
+    }
+
+    var empty = document.querySelector("[data-hub-empty]");
+    if (empty) empty.hidden = mine.length > 0;
+  }
+
+  /* category.html?platform=&cat= — one section of one platform. */
+  function initCategoryPage() {
+    var grid = document.querySelector("[data-cat-grid]");
+    if (!grid) return;
+    var params = new URLSearchParams(window.location.search);
+    var platform = params.get("platform") === "windows" ? "windows" : "android";
+    var slug = params.get("cat") || "";
+    var meta = PLATFORMS[platform] || { name: platform };
+    var name = categoryName(slug);
+    var all = apps();
+    var list = all.filter(function (a) { return a.platform === platform && a.category === slug; })
+      .sort(function (a, b) { return String(b.updated || "").localeCompare(String(a.updated || "")); });
+
+    document.title = name + " — " + meta.name + " | مَدار";
+    var h1 = document.querySelector("[data-cat-title]");
+    if (h1) h1.textContent = name;
+    var crumb = document.querySelector("[data-cat-crumb]");
+    if (crumb) crumb.textContent = name;
+    var pcrumb = document.querySelector("[data-cat-platform-crumb]");
+    if (pcrumb) { pcrumb.textContent = meta.name; pcrumb.setAttribute("href", platform + ".html"); }
+    var count = document.querySelector("[data-cat-count]");
+    if (count) {
+      count.textContent = list.length
+        ? countText(list.length, platform) + " في قسم " + name
+        : "لسه مفيش تطبيقات في القسم ده";
+    }
+
+    var chips = document.querySelector("[data-cat-chips]");
+    if (chips) {
+      sectionsOf(appsOnPlatform(all, platform)).forEach(function (cat) {
+        var active = cat.slug === slug;
+        var chip = el("a", {
+          class: "chip" + (active ? " is-active" : ""),
+          href: "category.html?platform=" + platform + "&cat=" + cat.slug
+        }, [icon("fa-solid " + cat.icon), cat.name]);
+        if (active) chip.setAttribute("aria-current", "page");
+        chips.appendChild(chip);
+      });
+    }
+
+    list.forEach(function (app) { grid.appendChild(appCard(app)); });
+    grid.hidden = list.length === 0;
+    var empty = document.querySelector("[data-cat-empty]");
+    if (empty) empty.hidden = list.length > 0;
+  }
+
   /* ---------- home page ---------- */
   function initHome() {
     var grid = document.querySelector("[data-home-grid]");
@@ -343,17 +529,10 @@
     var count = document.querySelector("[data-home-count]");
     if (count) count.textContent = all.length ? all.length + " تطبيق" : "";
 
-    var cats = document.querySelector("[data-home-categories]");
-    if (cats) {
-      CATEGORIES.forEach(function (cat) {
-        var n = all.filter(function (a) { return a.category === cat.slug; }).length;
-        cats.appendChild(el("a", { class: "cat-card", href: "store.html?category=" + cat.slug }, [
-          el("span", { class: "cat-card__icon" }, [icon("fa-solid " + cat.icon)]),
-          el("span", {}, [
-            el("strong", { text: cat.name }),
-            el("span", { text: n ? n + " تطبيق" : "لا يوجد بعد" })
-          ])
-        ]));
+    var hubs = document.querySelector("[data-platform-cards]");
+    if (hubs) {
+      ["android", "windows"].forEach(function (platform) {
+        hubs.appendChild(platformCard(platform, all));
       });
     }
   }
@@ -388,10 +567,31 @@
     root.querySelector("[data-detail-badges]").appendChild(
       el("span", { class: "badge " + platform.badge }, [icon(platform.icon), platform.name])
     );
+    var badges = root.querySelector("[data-detail-badges]");
     if (app.category) {
-      root.querySelector("[data-detail-badges]").appendChild(
-        el("span", { class: "badge", text: categoryName(app.category) })
-      );
+      badges.appendChild(el("span", { class: "badge", text: categoryName(app.category) }));
+    }
+    if (Array.isArray(app.tags)) {
+      app.tags.forEach(function (slug) {
+        if (!slug || slug === app.category) return;
+        var label = CATEGORY_NAMES[slug];
+        if (!label) return;
+        badges.appendChild(el("span", { class: "badge badge--soft", text: "وسم: " + label }));
+      });
+    }
+    var platformCrumb = document.querySelector("[data-detail-platform-crumb]");
+    if (platformCrumb) {
+      platformCrumb.textContent = platform.name;
+      platformCrumb.setAttribute("href", app.platform + ".html");
+    }
+    var catCrumb = document.querySelector("[data-detail-cat-crumb]");
+    if (catCrumb) {
+      if (app.category) {
+        catCrumb.textContent = categoryName(app.category);
+        catCrumb.setAttribute("href", "category.html?platform=" + app.platform + "&cat=" + app.category);
+      } else {
+        catCrumb.hidden = true;
+      }
     }
 
     var crumb = document.querySelector("[data-detail-crumb]");
@@ -510,6 +710,8 @@
     /* Catalog, home and detail read the live manifests first. */
     loadLiveApps().then(function () {
       initHome();
+      initPlatformHub();
+      initCategoryPage();
       initCatalog();
       initDetail();
     });
