@@ -1,0 +1,11 @@
+{
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/minbar/minbar-1.0.8.apk",
+  "size": 3520237,
+  "sha256": "2f19b5804534a21082113f8ce66d6cc41a4698c30b898ae83355b57bdd382fd2",
+  "changelog": [
+    "تصحيح الخط العربي: حرف الميم بعد الكاف كان بيندمج ويختفي في بعض الكلمات (عليكم، كما، أكمل).",
+    "تحسين عرض النصوص في كل الشاشات."
+  ]
+}

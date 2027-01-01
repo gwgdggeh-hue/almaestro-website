@@ -1,0 +1,11 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/midad/midad-1.0.1.apk",
+  "size": 1267949,
+  "sha256": "d5c3a30b0b9115d1f44f42f69c6143f9fd018e78d68821c8d7318513dcf9fec8",
+  "changelog": [
+    "تصحيح الخط العربي: حرف الميم بعد الكاف كان بيندمج ويختفي في بعض الكلمات (عليكم، كما، أكمل).",
+    "تحسين عرض النصوص في كل الشاشات."
+  ]
+}
