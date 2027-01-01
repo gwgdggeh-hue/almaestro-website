@@ -508,7 +508,7 @@ window.MADAR_APPS = [
     updated: "2026-12-25",
     license: "مجاني",
     icon: "assets/icons/safi.png",
-    screenshots: ["assets/screenshots/safi-1.png"],
+    screenshots: ["assets/screenshots/safi-1.png", "assets/screenshots/safi-2.png"],
     manifest: "safi/version.json"
   },
   {
