@@ -1,0 +1,11 @@
+{
+  "versionCode": 6,
+  "versionName": "1.1.2",
+  "apkUrl": "https://gwgdggeh-hue.github.io/almaestro-website/isnad/isnad-1.1.2.apk",
+  "size": 12150439,
+  "sha256": "3653e983f22c74b4396bbec9ac2a221898d7dba3b22f8761ce95cb808d8040f5",
+  "changelog": [
+    "أول إصدار على المتجر.",
+    "تصحيح الخط العربي: الميم بعد الكاف كانت بتندمج وتختفي في بعض الكلمات."
+  ]
+}
