@@ -508,6 +508,7 @@ window.MADAR_APPS = [
     updated: "2026-12-25",
     license: "مجاني",
     icon: "assets/icons/safi.png",
+    screenshots: ["assets/screenshots/safi-1.png"],
     manifest: "safi/version.json"
   },
   {
@@ -644,7 +645,7 @@ window.MADAR_APPS = [
     updated: "2026-12-28",
     license: "مجاني",
     icon: "assets/icons/mindspace.png",
-    screenshots: [],
+    screenshots: ["assets/screenshots/mindspace-1.png"],
     manifest: "mindspace/version.json",
     hidden: false
   },
@@ -717,7 +718,7 @@ window.MADAR_APPS = [
     updated: "2026-12-28",
     license: "مجاني",
     icon: "assets/icons/soutelbeit.png",
-    screenshots: [],
+    screenshots: ["assets/screenshots/soutelbeit-1.png"],
     manifest: "soutelbeit/version.json",
     developerNote: "التطبيق بيدي رد اكتشاف غير مشفّر، فوجود الغرفة والبورت بيتشاف على الواي فاي. كود الاقتران بيتحفظ من غير تشفير على التليفون اللي بيسمع. ومفيش حاجة من دي اتجرّبت على جهاز حقيقي لسه.",
     hidden: false
