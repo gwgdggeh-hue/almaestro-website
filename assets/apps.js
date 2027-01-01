@@ -432,7 +432,7 @@ window.MADAR_APPS = [
  updated: "2026-12-30",
  license: "مجاني",
  icon: "assets/icons/el-maestro.png",
- screenshots: [],
+ screenshots: ["assets/screenshots/el-maestro-1.png", "assets/screenshots/el-maestro-2.png"],
  downloadUrl: "https://github.com/gwgdggeh-hue/almaestro-website/releases/download/el-maestro-1.3.0/el-maestro-1.3.0.apk",
  manifest: "el-maestro/version.json",
  featured: false,
