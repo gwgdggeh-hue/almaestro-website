@@ -1232,7 +1232,7 @@ window.MADAR_APPS = [
     updated: "2027-01-01",
     license: "مجاني",
     icon: "assets/icons/system-x.png",
-    screenshots: ["assets/screenshots/system-x-1.png"],
+    screenshots: ["assets/screenshots/system-x-1.png", "assets/screenshots/system-x-2.png"],
     manifest: "system-x/version.json",
     hidden: false
   }
