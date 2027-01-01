@@ -700,7 +700,7 @@ window.MADAR_APPS = [
     updated: "2026-12-28",
     license: "مجاني",
     icon: "assets/icons/idealab.png",
-    screenshots: [],
+    screenshots: ["assets/screenshots/idealab-1.png"],
     manifest: "idealab/version.json",
     developerNote: "الأذونات في البناء ده، متأكدة من المانيفست نفسه: INTERNET و ACCESS_NETWORK_STATE و POST_NOTIFICATIONS و RECEIVE_BOOT_COMPLETED و DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION و READ_GSERVICES. مفيش أي إذن نظام زي DUMP.",
     hidden: false
