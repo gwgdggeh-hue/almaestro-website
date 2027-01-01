@@ -1249,7 +1249,7 @@ window.MADAR_APPS = [
     updated: "2027-01-01",
     license: "مجاني",
     icon: "assets/icons/isnad.png",
-    screenshots: ["assets/screenshots/isnad-1.png", "assets/screenshots/isnad-2.png"],
+    screenshots: ["assets/screenshots/isnad-2.png", "assets/screenshots/isnad-1.png"],
     manifest: "isnad/version.json",
     hidden: false
   }
