@@ -1423,5 +1423,22 @@ window.MADAR_APPS = [
     screenshots: ["assets/screenshots/saheh-1.png", "assets/screenshots/saheh-2.png"],
     manifest: "saheh/version.json",
     hidden: false
+  },
+  {
+    id: "imlaa",
+    name: "إملاء",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "education",
+    summary: "التطبيق يملي عليك والانت بتكتب في الدفتر، وهو يصحح حرف حرف ويشرح القاعدة من غلطتك.",
+    description: "إملاء بيقوي الكتابة العربية. تختار مستوى، التطبيق ينطق الجملة، وانت تكتبها في دفتر مسطّر زي كراسة الإملاء، وبعدها تصحّح.\n\nالتصحيح حرف حرف: الحرف الغلط بيتلوّن أحمر، الناقص بيتسطّر، الزيادة بتتشطب، وتحت كل غلطة بيطلعلك شرح القاعدة (التاء المربوطة والمفتوحة، الهمزة، الألف اللينة، التنوين، الحروف المتشابهة) بمثال من غلطتك انت.\n\nخمس مستويات و٦٨ جملة، والجملة اللي تغلط فيها ترجعلك تاني في نفس الجلسة. وفي إحصائية: الجلسات، والدقة، والأيام المتتالية، وأكتر قاعدة بتغلط فيها، وأفضل نتيجة لكل مستوى.\n\nصفر صلاحيات، صفر إنترنت، وكل حاجة على جهازك.\n\nملاحظة صريحة: الصوت بيستخدم محرك النطق اللي على تليفونك، مش ملفات صوت جوّه التطبيق. التطبيق بيتحقق إن الصوت العربي متاح، ولو مش متحمّل بيقولك وبيوديك على إعدادات النطق. والحركات (التشكيل) بتتجاهل في المقارنة.",
+    version: "1.0.0",
+    size: "0.4 MB",
+    updated: "2027-01-02",
+    license: "مجاني",
+    icon: "assets/icons/imlaa.png",
+    screenshots: ["assets/screenshots/imlaa-1.png", "assets/screenshots/imlaa-2.png", "assets/screenshots/imlaa-3.png", "assets/screenshots/imlaa-4.png", "assets/screenshots/imlaa-5.png", "assets/screenshots/imlaa-6.png"],
+    manifest: "imlaa/version.json",
+    hidden: false
   }
 ];
