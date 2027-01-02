@@ -1440,5 +1440,22 @@ window.MADAR_APPS = [
     screenshots: ["assets/screenshots/imlaa-1.png", "assets/screenshots/imlaa-2.png", "assets/screenshots/imlaa-3.png", "assets/screenshots/imlaa-4.png", "assets/screenshots/imlaa-5.png", "assets/screenshots/imlaa-6.png"],
     manifest: "imlaa/version.json",
     hidden: false
+  },
+  {
+    id: "montag",
+    name: "مونتاج بالكلام",
+    developer: "محمود كليب",
+    platform: "android",
+    category: "video",
+    summary: "افتح فيديو، التطبيق يقسّم الكلام لجمل بتوقيتها، تمسح الجملة اللي مش عايزها والفيديو يتقص في نفس اللحظة.",
+    description: "مونتاج بالكلام بيخليك تقص الفيديو من الكلام نفسه. تفتح فيديو من تليفونك، التطبيق يستخرج الصوت ويقسّمه لجمل حسب السكوت، وكل جملة بتظهر بتوقيتها ونصها على الخط الزمني.\n\nتمسح الجملة اللي مش عايزها أو تعيدها، تعدّل نص الجملة، تقص عند المؤشر، تدمج جملتين، وتسحب حدود الجملة على الموجة مع زوم. فيه معاينة للمقطع المحدد، وفي الآخر تصدّر MP4 بالقص الجديد وتحفظه أو تشاركه.\n\nصفر صلاحيات: مفيش كاميرا ولا تخزين ولا إنترنت ولا ميكروفون، والملفات بتتفتح من منتقي ملفات النظام.\n\nالصدق في الحدود: التقسيم بيجي من الصوت والسكوت، مش من معنى الكلام، فممكن جملتين يبقوا مقطع واحد لو مفيش سكوتة بينهم. وتحويل الكلام لنص بيستخدم خدمة الكلام اللي على تليفونك، وأندرويد مش بيضمن إنها تقبل ملف صوتي جاهز، فلو مشتغلتش التطبيق بيقولك كده والنص بتكتبه بنفسك والتقسيم والقص شغالين عادي. ومفيش كابشن محروق على الفيديو ولا تأثيرات انتقال، والتصدير بيعيد ترميز الفيديو.",
+    version: "1.0.0",
+    size: "6.5 MB",
+    updated: "2027-01-02",
+    license: "مجاني",
+    icon: "assets/icons/montag.png",
+    screenshots: ["assets/screenshots/montag-1.png", "assets/screenshots/montag-2.png"],
+    manifest: "montag/version.json",
+    hidden: false
   }
 ];
