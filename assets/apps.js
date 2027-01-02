@@ -1386,7 +1386,7 @@ window.MADAR_APPS = [
     updated: "2027-01-02",
     license: "مجاني",
     icon: "assets/icons/fasl.png",
-    screenshots: ["assets/screenshots/fasl-1.png", "assets/screenshots/fasl-2.png", "assets/screenshots/fasl-3.png"],
+    screenshots: ["assets/screenshots/fasl-1.png", "assets/screenshots/fasl-2.png", "assets/screenshots/fasl-3.png", "assets/screenshots/fasl-4.png"],
     manifest: "fasl/version.json",
     hidden: false
   }
